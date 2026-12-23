@@ -252,7 +252,7 @@ def reachable(url):
             if error.code not in (404, 405, 410, 501):
                 return ''
             problem = f'HTTP {error.code}'
-        except (urllib.error.URLError, OSError, ValueError) as error:
+        except banner.NOT_OPENED as error:
             problem = str(getattr(error, 'reason', error))[:120]
             if 'timed out' in problem.lower():
                 return ''

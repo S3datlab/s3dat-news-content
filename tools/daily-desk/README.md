@@ -27,7 +27,8 @@ to the desk over a loopback address.
    which asks the office (`NEWS_OFFICE_URL`, set in a drop-in of the service) for the day: `ready`
    with drafts, `wait`, `nothing`, or `open` when nobody could write.
 5. For a ready draft, `banner.py` picks the template that was used longest ago, takes the logo from
-   simple-icons, `logos/` or the brand's own site, and lists the pictures. Codex draws the pictures;
+   simple-icons, `logos/`, the brand's own site or its app (else its name in plain type), and lists
+   the pictures. Codex draws them;
    when that fails, an image-free banner is used.
 6. `desk.py` (not a model) checks everything once more, commits the story folder and pushes.
    `publish.yml` renders and publishes as before. The desk waits until the page opens.

@@ -42,6 +42,15 @@ class Banner(unittest.TestCase):
         self.assertIsNone(spec)
         self.assertEqual(len(problems), 4)
 
+    def test_a_maker_without_a_logo_gets_its_name_in_plain_type(self):
+        try:
+            from PIL import Image
+        except ModuleNotFoundError:
+            self.skipTest('Pillow is not installed')
+        with tempfile.TemporaryDirectory() as room, mock.patch.object(banner, 'public', lambda url: True), mock.patch.object(banner, 'fetch', side_effect=OSError('403')):
+            self.assertEqual(banner.logo('https://example.com', 'Some Very Long Name', Path(room), 'logo-1.png'), ('logo-1.png', 'generated'))
+            self.assertEqual(Image.open(Path(room) / 'logo-1.png').size, (400, 400))
+
     def test_never_opens_our_own_machines(self):
         for url in ('https://127.0.0.1/x', 'https://localhost', 'https://169.254.169.254/', 'http://example.com', 'https://[::1]/', 'https://10.0.0.1', 'https://a:b@example.com', 'https://example.com:8788/', 'file:///etc/passwd', ''):
             self.assertFalse(banner.public(url), url)

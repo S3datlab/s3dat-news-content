@@ -3,12 +3,16 @@
 A writer in the office cannot see the engine's icon list or attach files, so it names the brands with
 their official site and describes the pictures in words.
 """
-import io, ipaddress, json, re, socket, urllib.error, urllib.request
+import http.client, io, ipaddress, json, re, socket, urllib.error, urllib.request
 from html.parser import HTMLParser
-from urllib.parse import urljoin, urlsplit
+from pathlib import Path
+from urllib.parse import quote, urljoin, urlsplit
 
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0 Safari/537.36'
 WITH_HERO, PLAIN = ('cutout', 'portrait', 'collage'), ('paper', 'poster', 'brand', 'ink')
+http.client._MAXHEADERS = 1000  # some makers' sites send more than the 100 Python allows
+FONT = Path(__file__).resolve().parent.parent / 'news-banner-v2/fonts/Anton.ttf'
+NOT_OPENED = (OSError, ValueError, http.client.HTTPException)
 STYLE = ('Bold flat editorial illustration, thick dark outlines, four or five flat colours, clean shapes, one subject, '
          'fully transparent background, no text, no letters, no numbers, no logos. ')
 
@@ -58,26 +62,61 @@ class Icons(HTMLParser):
             self.found.append((size, a['href']))
 
 
-def logo(site, folder, name):
-    """The brand's own app icon from its official site, saved as a PNG. Returns (file, address)."""
-    page, base = fetch(site, 3_000_000)
-    from PIL import Image
-    reader = Icons()
-    reader.feed(page.decode('utf-8', 'replace'))
-    guesses = [urljoin(base, href) for _, href in sorted(reader.found, key=lambda x: -x[0])] + [urljoin(base, '/apple-touch-icon.png')]
-    for address in list(dict.fromkeys(guesses))[:4]:
+def in_store(site, brand):
+    """The icon of the maker's own app: only one whose developer page is on the brand's site."""
+    owner = lambda url: '.'.join((urlsplit(url or '').hostname or '').split('.')[-2:])
+    found = json.loads(fetch(f'https://itunes.apple.com/search?term={quote(brand)}&entity=software&limit=10', 1_000_000)[0])['results']
+    return [app['artworkUrl512'] for app in found if app.get('artworkUrl512') and owner(app.get('sellerUrl')) == owner(site)][:1]
+
+
+def logo(site, brand, folder, name):
+    """The brand's own app icon from its official site or its app, else its name in plain type. Returns (file, source)."""
+    if not public(site):
+        raise ValueError('not a public https address')
+    guesses = []
+    try:
+        page, base = fetch(site, 3_000_000)
+        reader = Icons()
+        reader.feed(page.decode('utf-8', 'replace'))
+        guesses = [urljoin(base, href) for _, href in sorted(reader.found, key=lambda x: -x[0])][:3] + [urljoin(base, '/apple-touch-icon.png')]
+    except NOT_OPENED:
+        pass
+    from PIL import Image, ImageDraw
+    for find in (lambda: list(dict.fromkeys(guesses)), lambda: in_store(site, brand)):
         try:
-            data, _ = fetch(address, 2_000_000)
-            picture = Image.open(io.BytesIO(data))
-            if min(picture.size) < 96 or max(picture.size) > 4096 or max(picture.size) > 1.3 * min(picture.size):
-                continue
-            picture = picture.convert('RGBA')
-            picture.thumbnail((400, 400))
-            picture.save(folder / name, 'PNG', optimize=True)
-            return name, address
-        except (OSError, ValueError, Image.DecompressionBombError):
+            addresses = find()
+        except (*NOT_OPENED, KeyError):
             continue
-    raise ValueError('no usable app icon')
+        for address in addresses:
+            try:
+                picture = Image.open(io.BytesIO(fetch(address, 2_000_000)[0]))
+                if min(picture.size) < 96 or max(picture.size) > 4096 or max(picture.size) > 1.3 * min(picture.size):
+                    continue
+                picture = picture.convert('RGBA')
+                picture.thumbnail((400, 400))
+                if picture.getpixel((0, 0))[3] == 255:  # a full square gets the round corners a phone gives it
+                    mask = Image.new('L', picture.size, 0)
+                    ImageDraw.Draw(mask).rounded_rectangle((0, 0, picture.width - 1, picture.height - 1), picture.width * 22 // 100, fill=255)
+                    picture.putalpha(mask)
+                picture.save(folder / name, 'PNG', optimize=True)
+                return name, address
+            except (*NOT_OPENED, Image.DecompressionBombError):
+                continue
+    return plate(brand, folder, name), 'generated'
+
+
+def plate(brand, folder, name):
+    """The brand's name in plain type on a dark tile, for a maker whose logo we cannot get. Not a drawn logo."""
+    from PIL import Image, ImageDraw, ImageFont
+    font = lambda size: ImageFont.truetype(str(FONT), size)
+    tile = Image.new('RGBA', (400, 400), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(tile)
+    draw.rounded_rectangle((0, 0, 399, 399), 88, fill='#141414', outline='#ffffff', width=6)
+    text = '\n'.join(brand.split()[:3])
+    size = next((n for n in range(170, 20, -4) if (lambda b: b[2] - b[0] <= 316 and b[3] - b[1] <= 300)(draw.multiline_textbbox((0, 0), text, font=font(n)))), 20)
+    draw.multiline_text((200, 200), text, font=font(size), fill='#ffffff', anchor='mm', align='center')
+    tile.save(folder / name, 'PNG', optimize=True)
+    return name
 
 
 def build(wish, folder, icons, recent, pictures=True):
@@ -106,12 +145,12 @@ def build(wish, folder, icons, recent, pictures=True):
             brands.append({'name': name, 'icon': icon})
             continue
         try:
-            file, address = logo(str(brand.get('site') or ''), folder, f'logo-{i + 1}.png')
+            file, address = logo(str(brand.get('site') or ''), name, folder, f'logo-{i + 1}.png')
             brands.append({'name': name, 'logo': file})
             sources[file] = address
-        except (OSError, ValueError) as error:
-            problems.append(f'banner.brands[{i}]: no logo for {name} ({str(error)[:80]}). Give "site", the home page of the '
-                            'product or company with https://, or use the other brand of this story')
+        except NOT_OPENED as error:
+            problems.append(f'banner.brands[{i}]: no logo for {name} ({str(error)[:80]}). Give the https home page of the '
+                            'product or its company in "site"')
     stat = wish.get('stat')
     if stat is not None and not (isinstance(stat, dict) and re.search(r'\d', str(stat.get('value', ''))) and len(str(stat['value'])) <= 10
                                  and 1 <= len(str(stat.get('label', ''))) <= 28):
