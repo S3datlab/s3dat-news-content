@@ -51,6 +51,16 @@ class Banner(unittest.TestCase):
             self.assertEqual(banner.logo('https://example.com', 'Some Very Long Name', Path(room), 'logo-1.png'), ('logo-1.png', 'generated'))
             self.assertEqual(Image.open(Path(room) / 'logo-1.png').size, (400, 400))
 
+    def test_another_product_of_the_maker_does_not_lend_its_icon(self):
+        app = lambda name, seller, site: {'trackName': name, 'sellerName': seller, 'sellerUrl': site, 'artworkUrl512': name}
+        store = json.dumps({'results': [app('Grok Build', 'X Corp.', 'https://grok.com/build'), app('Grok Bot', 'X Corp.', 'https://x.ai/bot'),
+                                        app('Pika - AI Video', 'Pika Labs', 'https://pika.art'), app('Suno', 'Somebody else', 'https://suno.example')]}).encode()
+        with mock.patch.object(banner, 'fetch', return_value=(store, '')):
+            self.assertEqual(banner.in_store('https://grok.com/product/bot', 'Grok Bot'), ['Grok Bot'])
+            self.assertEqual(banner.in_store('https://pika.art', 'Pika AI'), ['Pika - AI Video'])
+            self.assertEqual(banner.in_store('https://grok.com', 'Grok'), [])
+            self.assertEqual(banner.in_store('https://suno.com', 'Suno'), [])
+
     def test_never_opens_our_own_machines(self):
         for url in ('https://127.0.0.1/x', 'https://localhost', 'https://169.254.169.254/', 'http://example.com', 'https://[::1]/', 'https://10.0.0.1', 'https://a:b@example.com', 'https://example.com:8788/', 'file:///etc/passwd', ''):
             self.assertFalse(banner.public(url), url)

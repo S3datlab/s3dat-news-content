@@ -63,10 +63,14 @@ class Icons(HTMLParser):
 
 
 def in_store(site, brand):
-    """The icon of the maker's own app: only one whose developer page is on the brand's site."""
+    """The icon of the maker's own app: it must carry the brand's own name, and its maker must have an app on the brand's site.
+    A maker's other product (Grok Build for Grok Bot) has another icon, so the site alone proves nothing."""
     owner = lambda url: '.'.join((urlsplit(url or '').hostname or '').split('.')[-2:])
+    plain = lambda name: re.sub(r'\s+(ai|app)$', '', ' '.join(re.findall(r'\w+', re.split(r'\s[-–—|]\s|[:(]', name.lower())[0])))
     found = json.loads(fetch(f'https://itunes.apple.com/search?term={quote(brand)}&entity=software&limit=10', 1_000_000)[0])['results']
-    return [app['artworkUrl512'] for app in found if app.get('artworkUrl512') and owner(app.get('sellerUrl')) == owner(site)][:1]
+    makers = {app.get('sellerName') for app in found if owner(app.get('sellerUrl')) == owner(site)} - {None}
+    return [app['artworkUrl512'] for app in found
+            if app.get('artworkUrl512') and app.get('sellerName') in makers and plain(app.get('trackName') or '') == plain(brand)][:1]
 
 
 def logo(site, brand, folder, name):
