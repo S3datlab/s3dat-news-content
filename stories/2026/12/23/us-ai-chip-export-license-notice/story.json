@@ -1,0 +1,155 @@
+{
+  "format": 2,
+  "slug": "us-ai-chip-export-license-notice",
+  "kind": "story",
+  "topic": "policy",
+  "title": "US chip export bill would give Congress 15 days’ notice before approvals",
+  "titleAccent": "15 days’ notice",
+  "dek": "The enrolled bill sets a notice period for covered chip shipments and gives Commerce 60 days after enactment to publish rules for remote access.",
+  "eventDate": "2026-12-22",
+  "publishedAt": "2026-12-23T01:37:36Z",
+  "lede": "The US Government Publishing Office posted the final text of Congress’s AI chip export bill on December 22, a day after the House passed it 331–0. The bill would put a waiting period on certain chip export licenses and require new rules for customers who rent access to the same hardware.",
+  "facts": [
+    {
+      "label": "Bill",
+      "value": "S. 6088, Export Controls Modernization Act of 2026"
+    },
+    {
+      "label": "House vote",
+      "value": "331–0 on December 21"
+    },
+    {
+      "label": "Status",
+      "value": "Enrolled bill dated December 22"
+    },
+    {
+      "label": "Congressional notice",
+      "value": "At least 15 days before covered transfer licenses are approved"
+    },
+    {
+      "label": "Remote access rule",
+      "value": "Due within 60 days of enactment"
+    },
+    {
+      "label": "Chip security rule",
+      "value": "Due within one year of enactment"
+    }
+  ],
+  "body": [
+    {
+      "heading": "Commerce would have to show its work",
+      "text": "The Senate passed the package on December 20. For transfers that trigger congressional notice, Commerce would send the House Foreign Affairs and Senate Banking committees the application and proposed license at least 15 days before approval. The paperwork would identify the ultimate consignee or the end user and show how many units of that chip had already shipped to US end users. Applicants would also have to show that filling the export order would leave domestic orders on schedule. Commerce would still make the licensing decision."
+    },
+    {
+      "heading": "The buyer’s parent company matters",
+      "text": "The bill’s transfer license requirement would apply from enactment. It covers buyers located or headquartered in a country of concern, as well as buyers whose ultimate parent is headquartered there. Commerce would have to deny licenses for chips in the bill’s more powerful restricted category when the buyer is located in a country of concern. The same denial rule would reach designated Chinese military companies and certain subsidiaries outside those countries. The restricted category includes covered chips with at least 6,500 gigabytes per second of DRAM bandwidth."
+    },
+    {
+      "heading": "Cloud licenses would follow a separate rule",
+      "text": "Commerce’s November 19 rule already limits remote access in certain cases, including at overseas data centers that supply large amounts of computing power to customers headquartered in designated destinations. The bill would give Commerce 60 days from enactment to publish final licensing rules. Those rules would cover customers based in a country of concern and customers whose ultimate parent is headquartered there. The text includes internet and cloud access to chips under US jurisdiction. Commerce would set the combined computing-power threshold that triggers licensing."
+    },
+    {
+      "heading": "Exported chips would need safeguards against illegal diversion",
+      "text": "A separate provision gives Commerce one year from enactment to require safeguards that can verify whether covered data center products were illegally diverted to destinations of concern. The bill lists on-site audits and inventories among the ways to verify this. On November 30, Nvidia said it would require specialist GPU cloud providers outside the US to use Fleet Intelligence, its tool for verifying GPU identity and location in Commerce audits. The bill leaves Commerce room to require different safeguards by region or customer."
+    },
+    {
+      "heading": "The equipment rules reach US allies",
+      "text": "The bill also calls for new controls on key chipmaking equipment and licenses for servicing certain tools at covered facilities. It would extend US controls to equipment from allies in some cases if their rules fail to align. European Council President António Costa said EU members make their own export-control decisions and called for talks with Washington. China’s Commerce Ministry said on December 22 that it would take countermeasures if the US proceeded."
+    }
+  ],
+  "buildersNote": "If you sell dedicated GPU capacity across borders, keep each customer’s headquarters and ultimate parent in the account record. Track capacity allocated to that customer across linked facilities so you can compare it against Commerce’s eventual threshold if the bill becomes law.",
+  "claims": [
+    {
+      "text": "The House passed S. 6088 by 331 votes to zero on December 21.",
+      "status": "confirmed",
+      "source": 2
+    },
+    {
+      "text": "The enrolled bill calls for a minimum of 15 days’ notice to congressional committees before approval of covered transfer licenses.",
+      "status": "confirmed",
+      "source": 0
+    },
+    {
+      "text": "The computing-power threshold for the bill’s remote-access rule is still open. The bill assigns that decision to Commerce.",
+      "status": "unclear",
+      "source": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "S. 6088, Export Controls Modernization Act of 2026, enrolled text",
+      "publisher": "US Government Publishing Office",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "S. 6088 enrolled bill record",
+      "publisher": "US Government Publishing Office",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Roll call 382 on passage of S. 6088",
+      "publisher": "Clerk of the US House of Representatives",
+      "url": "https://clerk.house.gov/Votes/2026382",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Warren statement on House passage of export control bills",
+      "publisher": "US Senate Committee on Banking, Housing, and Urban Affairs",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-house-passage-of-export-control-bills/",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Addressing Remote Access to Advanced Semiconductors",
+      "publisher": "Bureau of Industry and Security, Federal Register",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Statement by President Costa on the adoption by the US Congress of the MATCH Act",
+      "publisher": "European Council",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Commerce Ministry response to US congressional passage of the export controls bill",
+      "publisher": "Ministry of Commerce of the People’s Republic of China",
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html",
+      "date": "2026-12-22"
+    }
+  ],
+  "social": {
+    "hook": "Chip export rules can reach rented computing power.",
+    "voiceover": "[matter-of-fact] Chip export rules can reach rented computing power. Congress passed a bill giving Commerce sixty days after enactment to set licensing rules for remote access to advanced chips, including through cloud services.",
+    "short": "Congress passed a chip export bill that would give lawmakers at least 15 days’ notice before covered licenses are approved. The final text also calls for rules on cloud access.",
+    "long": "The final text of the US chip export bill is out after the House voted 331–0. It would give two congressional committees at least 15 days to see the application and proposed license for certain chip transfers before Commerce approves them.\n\nFor cloud providers, the bill sets a separate clock. Commerce would have 60 days from enactment to publish rules for remote access to covered chips. The agency would decide how much computing power triggers the license requirement.",
+    "take": "We think a cloud provider’s customer records matter as much as its rack inventory. The bill puts both access to the chips and the location of their buyers in scope.",
+    "keyFacts": [
+      "331–0 House vote on December 21",
+      "December 22 enrolled text for S. 6088",
+      "At least 15 days’ notice before covered license approvals",
+      "60 days from enactment for the remote access rule",
+      "1 year from enactment for the chip security rule"
+    ],
+    "hashtags": [
+      "Nvidia",
+      "ExportControls",
+      "AIChips",
+      "CloudComputing"
+    ],
+    "priority": 4
+  },
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": []
+}

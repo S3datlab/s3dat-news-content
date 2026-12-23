@@ -1,0 +1,14 @@
+{
+  "engine": 2,
+  "template": "collage",
+  "headline": ["AI CHIP EXPORT BILL", "15 DAYS' NOTICE", "FOR CONGRESS"],
+  "accent": 1,
+  "brands": [{ "name": "Nvidia", "icon": "nvidia" }],
+  "cutouts": [
+    { "src": "hero.webp", "role": "hero" },
+    { "src": "prop-1.webp", "role": "prop" }
+  ],
+  "mood": "calm",
+  "seed": 612823,
+  "sources": { "hero.webp": "generated", "prop-1.webp": "generated" }
+}
