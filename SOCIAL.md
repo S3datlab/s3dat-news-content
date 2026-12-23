@@ -1,5 +1,12 @@
 # S3DAT News on social media
 
+> **Paused since 23 December 2026 (Sedat's decision, until he says otherwise).** Nothing is posted
+> on X, LinkedIn or Instagram: no news, no reels, no product posts. Stories are still published on
+> news.s3dat.com, and `story.json` keeps its `social` block. Do not post by hand and do not switch
+> anything back on. To resume, on Sedat's word only:
+> `gh variable set SOCIAL_POSTING --body on`, then `gh workflow enable` for `reel.yml`,
+> `products.yml` and `social.yml`.
+
 Every story leaves the site as a video post on three channels: **X, LinkedIn and Instagram**
 (Sedat's decision, 21 November 2026; Threads, Bluesky, Mastodon, Facebook, Pinterest, Substack,
 YouTube and TikTok stay connected in Buffer but get nothing). There is one news piece a day
