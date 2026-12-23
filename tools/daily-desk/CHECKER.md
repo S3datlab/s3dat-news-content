@@ -11,10 +11,15 @@ facts, body, claims, comparison, social copy and the banner headline, look for i
 Search for other coverage when a page does not open or a claim is missing.
 
 Block the story only for these:
+- it is not for our readers: an ordinary user or a small company cannot use it, get it, try it or
+  apply for it now (chip sales, funding, lawsuits, rules, enterprise-only products, papers, demos);
+- `Who can use it`, `Price` or `Ends` is wrong, or a limit that matters to the reader is missing
+  (countries, plans, a card needed for the free trial, an automatic renewal);
 - a fact, number, date or quote that no source supports, or that a source contradicts;
 - a source that does not exist, is not what the story says it is, or is not the primary one while
   a primary one is available;
-- a `story` about something announced more than two days before today, or old news told as new;
+- a `story` about something announced more than two days before today, or old news told as new. An
+  offer or application that is still open may be up to 14 days old when the story gives its dates;
 - the same development as a recent piece, with nothing new;
 - something harmful to a real person: an unproven accusation told as fact, a private person;
 - a banner or social line that says more than the sources do.

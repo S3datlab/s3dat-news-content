@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The daily news desk: research, write, check and publish one S3DAT News piece a day.
+"""The daily news desk: research, write, check and publish at most one S3DAT News piece a day.
 
 Runs on the Oracle server from a systemd user timer (see README.md). The language model only
 writes files in a throw-away folder; this script validates them and is the only part that commits.
@@ -20,6 +20,10 @@ iso = lambda t: t.strftime('%Y-%m-%dT%H:%M:%SZ')
 
 class Stop(Exception):
     """This attempt cannot publish; the reason goes to the status page."""
+
+
+class Quiet(Exception):
+    """Nothing today is for our readers (EDITORIAL.md). A normal result, not a failure."""
 
 
 def log(*words):
@@ -103,6 +107,10 @@ def prepare(job, today):
     (work / 'desk/today.txt').write_text(f'Today is {today} (UTC). The time is {iso(now())}.\n')
     editor = REPO / f'editorial/{today}.md'
     note = editor.read_text(encoding='utf-8') if editor.is_file() else office_topic(today)
+    asked, before = job / 'topic.txt', [r for r in history() if r.get('date') == today and r.get('result') == 'no news']
+    if before and now().hour < 14 and asked.is_file() and asked.read_text(encoding='utf-8') == note:
+        raise Quiet(before[-1].get('reason') or 'nothing new')  # the same question was answered today; the last run looks once more
+    asked.write_text(note, encoding='utf-8')
     if note:
         (work / 'desk/editor.md').write_text(note[:6000], encoding='utf-8')
     log('topic from the editor:' if note else 'no topic from the editor', note.splitlines()[2][:160] if note.count('\n') > 2 else '')
@@ -117,13 +125,28 @@ def office_topic(today):
         return ''
     try:
         with urllib.request.urlopen(f'{address}?day={today}', timeout=10) as answer:
-            topics = json.load(answer)['topics'][:3] if answer.status == 200 else []
+            said = json.load(answer) if answer.status == 200 else {'topics': []}
+        topics = said['topics'][:3]
+        if not topics and said.get('nothing'):
+            raise Quiet('the editor found nothing for our readers')
         lines = [f"{i}. {'Lead' if i == 1 else 'Alternative'}: {' '.join(str(t['title']).split())}\n   {' '.join(str(t['angle']).split())}\n"
-                 f"   Primary source: {t['source']} (announced {t['announced']})" for i, t in enumerate(topics, 1)]
+                 f"   Primary source: {t['source']} (announced {t['announced']}{', open until ' + t['ends'] if t.get('ends') else ''})" for i, t in enumerate(topics, 1)]
     except (OSError, ValueError, KeyError, TypeError) as error:
         log('the editor could not be asked:', error)
         return ''
     return f'# Topic proposal for {today} (Makima; notes in Turkish, the story is in English)\n\n' + '\n'.join(lines) + '\n' if lines else ''
+
+
+def nothing(work):
+    """The writer may decide that today has no piece, but only with the candidates it looked at."""
+    path = work / 'out/nothing.txt'
+    if not path.is_file():
+        return
+    seen = work / 'out/candidates.md'
+    links = set(re.findall(r'https://[^\s)>\]|]+', seen.read_text(encoding='utf-8'))) if seen.is_file() else set()
+    if len(links) < 5:
+        raise Stop(f'the writer found no news but looked at only {len(links)} candidates')
+    raise Quiet(' '.join(path.read_text(encoding='utf-8').split())[:400] or 'no candidate is for our readers')
 
 
 def icons():
@@ -196,6 +219,10 @@ def problems_of(work, today, secrets):
     for brand in spec.get('brands') or []:
         if isinstance(brand, dict) and 'icon' in brand and brand['icon'] not in have:
             errors.append(f"brand icon {brand['icon']!r} does not exist; choose one from desk/icons.txt")
+    labels = {str(f.get('label', '')).strip().lower() for f in story.get('facts') or [] if isinstance(f, dict)}
+    for label in ('Who can use it', 'Price'):
+        if label.lower() not in labels:
+            errors.append(f'facts must have the label "{label}" (EDITORIAL.md, "What every piece must answer")')
     last = pieces()[:1]
     if last and spec.get('template') == last[0]['template']:
         errors.append(f"template {spec.get('template')} was used by the previous story; choose another")
@@ -300,15 +327,19 @@ def publish(folder, today):
     raise Stop('could not push to GitHub after three tries')
 
 
+def history():
+    path = ROOT / 'state/history.jsonl'
+    return [json.loads(line) for line in path.read_text().splitlines()] if path.is_file() else []
+
+
 def report(status):
     """Put the result on the public `health` branch, where Makima and Sedat can read it."""
     (ROOT / 'state').mkdir(exist_ok=True)
-    history = ROOT / 'state/history.jsonl'
-    with history.open('a') as out:
+    with (ROOT / 'state/history.jsonl').open('a') as out:
         out.write(json.dumps(status, ensure_ascii=False) + '\n')
-    rows = [json.loads(line) for line in history.read_text().splitlines()[-20:]]
-    good = status['result'] in ('published', 'already published')
-    lines = [f"# S3DAT News desk: {'OK' if good else 'PROBLEM'}", '', f"Updated {status['at']}. One piece a day from the Oracle server (tools/daily-desk).", '',
+    rows = history()[-20:]
+    good = status['result'] in ('published', 'already published', 'no news')
+    lines = [f"# S3DAT News desk: {'OK' if good else 'PROBLEM'}", '', f"Updated {status['at']}. At most one piece a day from the Oracle server (tools/daily-desk).", '',
              f"- Result: {status['result']}", f"- Piece: {status.get('title') or 'none'}", f"- Address: {status.get('url') or 'none'}"]
     if status.get('reason'):
         lines.append(f"- Reason: {status['reason']}")
@@ -348,9 +379,8 @@ def main():
             if not live(done['slug'], 1):
                 raise Stop(f"{done['slug']} is in the repository but its page does not open; check the Publish news stories run")
             log('already published today:', done['slug'])
-            history = ROOT / 'state/history.jsonl'
-            if history.is_file() and history.read_text().splitlines()[-1:] and json.loads(history.read_text().splitlines()[-1]).get('date') == today \
-               and json.loads(history.read_text().splitlines()[-1])['result'] in ('published', 'already published'):
+            last = history()[-1:]
+            if last and last[0].get('date') == today and last[0]['result'] in ('published', 'already published'):
                 return 0
             status.update(result='already published', title=done['title'], url=f"https://news.s3dat.com/stories/{done['slug']}")
         else:
@@ -363,6 +393,7 @@ def main():
                 work = prepare(job, today)
                 brief = (DESK / 'WRITER.md').read_text()
                 codex(work, brief, 'write', 45)
+                nothing(work)
                 draw(work, job)
                 for round_no in range(1, 4):
                     folder, found = problems_of(work, today, secrets)
@@ -377,7 +408,8 @@ def main():
                         raise Stop('still not publishable after three rounds: ' + '; '.join(found)[:500])
                     codex(work, brief + '\n\n# Revision\n\nA draft already exists in `out/`. Do not start over: fix exactly these '
                           'problems in it, reopening the sources where a fact is questioned. If the topic itself is the problem, take the '
-                          'next candidate and write it fully. Leave existing image files alone.\n\n- ' + '\n- '.join(found), f'revise-{round_no}', 30)
+                          'next candidate that passes and write it fully; when none passes, write out/nothing.txt. Leave existing image files alone.\n\n- ' + '\n- '.join(found), f'revise-{round_no}', 30)
+                    nothing(work)
                     if (work / 'out/images.json').is_file() and not any((work / 'out/story').glob('*.webp')) \
                        and json.loads((work / 'out/story/spec.json').read_text()).get('cutouts'):
                         draw(work, job)
@@ -390,6 +422,9 @@ def main():
             if not live(story['slug'], 25):
                 raise Stop(f"{story['slug']} was pushed but its page did not open within 25 minutes; check the Publish news stories run")
             status.update(result='published', title=story['title'], url=f"https://news.s3dat.com/stories/{story['slug']}")
+    except Quiet as reason:
+        status.update(result='no news', reason=str(reason)[:700])
+        log('no news:', status['reason'])
     except (Stop, subprocess.SubprocessError, OSError, ValueError) as error:
         status['reason'] = re.sub(r'\s+', ' ', str(error))[:700]
         log('FAILED:', status['reason'])

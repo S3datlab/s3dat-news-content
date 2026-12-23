@@ -34,7 +34,7 @@ A story is a lede, a spec sheet and prose, plus the parts its kind calls for:
 | `title` | The headline: sentence case, at most 90 characters, an active verb, no question, no "X, but Y". |
 | `titleAccent` | Optional words of `title` to highlight. |
 | `dek` | One sentence, 60–260 characters, for cards, feeds and search results. Not repeated on the page. |
-| `eventDate` | `YYYY-MM-DD` of the announcement or event. A `story` must be at most two days old. |
+| `eventDate` | `YYYY-MM-DD` of the announcement or event. A `story` must be at most two days old; an offer with an `Ends` fact ("3 January 2027") that is still open, at most 14. |
 | `publishedAt` | When we publish, ISO 8601 in UTC. |
 | `lede` | Two or three sentences of prose. The first (at most 35 words) says who did what and when; the next says why it matters. |
 | `facts` | The spec sheet: 3–6 `{ "label", "value" }` pairs (labels up to 28 characters, values up to 120). At least one value carries a number. |

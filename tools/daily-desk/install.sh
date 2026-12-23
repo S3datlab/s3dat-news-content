@@ -4,7 +4,7 @@ set -euo pipefail
 units="$HOME/.config/systemd/user"; mkdir -p "$units"
 cat > "$units/s3dat-news-desk.service" <<'U'
 [Unit]
-Description=S3DAT News daily desk (one piece a day)
+Description=S3DAT News daily desk (at most one piece a day)
 [Service]
 Type=oneshot
 ExecStart=%h/s3dat-news/repo/tools/daily-desk/run.sh

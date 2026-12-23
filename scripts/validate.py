@@ -382,6 +382,18 @@ def validate_social(story, published):
     return errors
 
 
+def still_open(story, today):
+    """An offer with an `Ends` fact that carries a full date from today on."""
+    for fact in story.get("facts") if isinstance(story.get("facts"), list) else []:
+        if isinstance(fact, dict) and str(fact.get("label", "")).strip().lower() == "ends":
+            found = re.search(r"\b(\d{1,2}) ([A-Z][a-z]{2})[a-z]* (\d{4})\b", str(fact.get("value", "")))
+            try:
+                return bool(found) and dt.datetime.strptime(" ".join(found.groups()), "%d %b %Y").date() >= today
+            except ValueError:
+                return False
+    return False
+
+
 def validate_format2(story):
     errors = []
     kind = story.get("kind")
@@ -400,8 +412,8 @@ def validate_format2(story):
         if event > published.date():
             errors.append("eventDate cannot be after publishedAt")
         # Freshness applies to what we publish from the cutover on; converted older stories keep their dates.
-        elif kind in ("brief", "story") and published >= FORMAT2_CUTOVER and (published.date() - event).days > 2:
-            errors.append(f"news older than two days cannot be a {kind}: publish it as analysis or explained, or skip it")
+        elif kind in ("brief", "story") and published >= FORMAT2_CUTOVER and (published.date() - event).days > (14 if still_open(story, published.date()) else 2):
+            errors.append(f"news older than two days cannot be a {kind}, unless it is an offer that is still open (up to 14 days, with an Ends fact such as '3 January 2027')")
     lede = story.get("lede")
     if check_text(lede, "lede", 80, 600, errors):
         ls = sentences(lede)
