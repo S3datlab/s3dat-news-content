@@ -16,9 +16,13 @@ story people stop for.
 
 ## Cadence
 
-- **One piece a day** (Sedat's decision, 21 November 2026; it replaces the three-hour runs of
-  5 and 6 November). One run a day at 06:00 UTC (09:00 in Istanbul) publishes exactly one piece.
-  The run is never skipped.
+- **One piece a day** (Sedat's decision, 21 November 2026). Since 23 December 2026 the daily desk
+  on our server writes and publishes it at 06:00 UTC (`tools/daily-desk/README.md`). It is the only
+  publisher: nobody else commits stories to `main`, so a day never gets two pieces.
+- Makima is the editor. She may propose the day's topic in `editorial/YYYY-MM-DD.md` (one lead,
+  two alternatives, each with its primary source and date) before 06:00 UTC, and she reviews the
+  piece, its banner and the three social posts after it is live. Without a proposal the desk
+  chooses by the rules below. Grok bots send her X signals; they do not write or publish.
 - Pick the single most important development of the last 24 hours that we have not covered: the
   one that changes the most for people who use or build with AI. Compare the candidates before
   choosing; the biggest name is not automatically the most important story.

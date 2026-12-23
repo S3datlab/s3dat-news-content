@@ -1,0 +1,32 @@
+name: Watch the daily news desk
+
+# Fails when the day has no published piece, so the owner gets GitHub's e-mail even if the server
+# that runs the desk (tools/daily-desk) is down.
+on:
+  schedule:
+    - cron: '23 17 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Look for today's piece
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, pathlib, sys, urllib.request
+          today = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d')
+          slugs = [s['slug'] for s in (json.loads(p.read_text()) for p in pathlib.Path('stories').glob('2*/*/*/*/story.json')) if s['publishedAt'].startswith(today)]
+          if not slugs:
+              sys.exit(f'No piece was published on {today}. See HEALTH.md on the health branch.')
+          url = f'https://news.s3dat.com/stories/{slugs[0]}'
+          page = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 S3DATNewsWatch/1.0'}), timeout=30)
+          print(page.status, url)
+          PY
