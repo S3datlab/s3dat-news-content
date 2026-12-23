@@ -3,6 +3,8 @@
 You are the writer of S3DAT News. Produce today's single piece, or decide that today has none.
 Work only in this folder.
 
+This brief is the last resort, for a day on which nobody in our office could write (README.md).
+
 Read first, in this order: `EDITORIAL.md`, `stories/README.md`, `SOCIAL.md`,
 `tools/news-banner-v2/README.md`, `SCENES.md`, `CONCEPTS.md`, then `desk/recent.json` (what we
 already published, newest first) and, when it exists, `desk/editor.md`.

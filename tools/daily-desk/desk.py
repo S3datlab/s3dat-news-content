@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""The daily news desk: research, write, check and publish at most one S3DAT News piece a day.
+"""The news desk: publish the pieces our office wrote, or write one here when the office could not.
 
-Runs on the Oracle server from a systemd user timer (see README.md). The language model only
-writes files in a throw-away folder; this script validates them and is the only part that commits.
+Runs on the Oracle server from a systemd user timer (see README.md). The writers only hand in text;
+this script validates it and is the only part that commits.
 """
-import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
+import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, tempfile, time, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+import banner
 
 HOME = Path.home()
 ROOT = Path(os.environ.get('NEWS_DESK_ROOT', HOME / 's3dat-news'))
@@ -106,35 +109,27 @@ def prepare(job, today):
     (work / 'desk/icons.txt').write_text('\n'.join(sorted(icons())) + '\n')
     (work / 'desk/today.txt').write_text(f'Today is {today} (UTC). The time is {iso(now())}.\n')
     editor = REPO / f'editorial/{today}.md'
-    note = editor.read_text(encoding='utf-8') if editor.is_file() else office_topic(today)
-    asked, before = job / 'topic.txt', [r for r in history() if r.get('date') == today and r.get('result') == 'no news']
-    if before and now().hour < 14 and asked.is_file() and asked.read_text(encoding='utf-8') == note:
-        raise Quiet(before[-1].get('reason') or 'nothing new')  # the same question was answered today; the last run looks once more
-    asked.write_text(note, encoding='utf-8')
-    if note:
-        (work / 'desk/editor.md').write_text(note[:6000], encoding='utf-8')
-    log('topic from the editor:' if note else 'no topic from the editor', note.splitlines()[2][:160] if note.count('\n') > 2 else '')
+    if editor.is_file():
+        (work / 'desk/editor.md').write_text(editor.read_text(encoding='utf-8')[:6000], encoding='utf-8')
     return work
 
 
-def office_topic(today):
-    """The editor's choice, read from her office tool on this same server (NEWS_TOPIC_URL). It is optional:
-    without an answer the writer chooses the topic itself."""
-    address = os.environ.get('NEWS_TOPIC_URL', '')
+def office(today):
+    """What our office tool on this same server (NEWS_OFFICE_URL) has for today:
+    `ready` with checked drafts, `wait` while somebody writes, `nothing` when no news is for our
+    readers, `open` when nobody could write and the desk should."""
+    address = os.environ.get('NEWS_OFFICE_URL', '')
     if not address.startswith('http://127.0.0.1:'):
-        return ''
+        return {'state': 'open', 'drafts': []}
     try:
-        with urllib.request.urlopen(f'{address}?day={today}', timeout=10) as answer:
-            said = json.load(answer) if answer.status == 200 else {'topics': []}
-        topics = said['topics'][:3]
-        if not topics and said.get('nothing'):
-            raise Quiet('the editor found nothing for our readers')
-        lines = [f"{i}. {'Lead' if i == 1 else 'Alternative'}: {' '.join(str(t['title']).split())}\n   {' '.join(str(t['angle']).split())}\n"
-                 f"   Primary source: {t['source']} (announced {t['announced']}{', open until ' + t['ends'] if t.get('ends') else ''})" for i, t in enumerate(topics, 1)]
+        with urllib.request.urlopen(f'{address}?day={today}', timeout=15) as answer:
+            said = json.load(answer)
+        if said['state'] not in ('ready', 'wait', 'nothing', 'open') or not isinstance(said['drafts'], list):
+            raise ValueError('unexpected answer')
+        return said
     except (OSError, ValueError, KeyError, TypeError) as error:
-        log('the editor could not be asked:', error)
-        return ''
-    return f'# Topic proposal for {today} (Makima; notes in Turkish, the story is in English)\n\n' + '\n'.join(lines) + '\n' if lines else ''
+        log('the office could not be asked:', error)
+        return {'state': 'open', 'drafts': []}
 
 
 def nothing(work):
@@ -190,8 +185,8 @@ def draw(work, job):
             path.unlink()
 
 
-def problems_of(work, today, secrets):
-    """Everything a machine can check. Returns (folder in the repo, list of problems)."""
+def problems_of(work, today, secrets, root=REPO, scene=True):
+    """Everything a machine can check. Returns (story folder in `root`, list of problems)."""
     source, errors = work / 'out/story', []
     try:
         story = json.loads((source / 'story.json').read_text(encoding='utf-8'))
@@ -201,7 +196,7 @@ def problems_of(work, today, secrets):
     slug = str(story.get('slug', ''))
     if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug) or len(slug) > 90:
         return None, ['story.slug must be lowercase words joined by hyphens']
-    today_folder = REPO / 'stories' / today.replace('-', '/') / slug
+    today_folder = root / 'stories' / today.replace('-', '/') / slug
     if any(path != today_folder for path in REPO.glob(f'stories/2*/*/*/{slug}')):
         errors.append(f'slug {slug} was already used; this development may already be covered')
     story['publishedAt'] = iso(now())
@@ -211,7 +206,7 @@ def problems_of(work, today, secrets):
     for path in source.iterdir():  # drop anything the spec does not use
         if path.name not in wanted or path.suffix.lower() not in ALLOWED or path.is_symlink() or not path.is_file():
             path.unlink() if not path.is_dir() else shutil.rmtree(path)
-    if 'scene.md' not in names:
+    if scene and 'scene.md' not in names:
         errors.append('scene.md is missing')
     if spec.get('vibes'):
         errors.append('spec.vibes is not allowed')
@@ -232,16 +227,14 @@ def problems_of(work, today, secrets):
     for path in source.glob('*.svg'):
         if re.search(r'<script|<foreignObject|\son\w+\s*=|(?:href|src)\s*=\s*["\'](?!#)', path.read_text(errors='replace'), re.I):
             errors.append(f'{path.name} must be a plain vector file without scripts or links')
-    for i, item in enumerate(story.get('sources') or []):
-        url = item.get('url', '') if isinstance(item, dict) else ''
-        state = reachable(url)
-        if state:
-            errors.append(f'sources[{i}] {url} does not open: {state}')
+    urls = [str(item.get('url', '')) if isinstance(item, dict) else '' for item in story.get('sources') or []][:8]
+    with ThreadPoolExecutor(8) as pool:
+        errors += [f'sources[{i}] {url} does not open: {state}' for i, (url, state) in enumerate(zip(urls, pool.map(reachable, urls))) if state]
     folder = today_folder
     shutil.rmtree(folder, ignore_errors=True)
     shutil.copytree(source, folder)
-    done = subprocess.run([sys.executable, 'scripts/validate.py', '--spec-only', str(folder.relative_to(REPO))],
-                          cwd=REPO, capture_output=True, text=True, timeout=120)
+    done = subprocess.run([sys.executable, 'scripts/validate.py', '--spec-only', str(folder.relative_to(root))],
+                          cwd=root, capture_output=True, text=True, timeout=120)
     if done.returncode:
         errors += [line for line in (done.stdout + done.stderr).splitlines() if line.strip()][:40]
     return folder, errors
@@ -249,11 +242,11 @@ def problems_of(work, today, secrets):
 
 def reachable(url):
     """Empty when the page exists. Sites that refuse servers (401, 403, 429, 5xx) count as existing."""
-    if not url.startswith('https://'):
-        return 'not an https address'
+    if not banner.public(url):
+        return 'not a public https address'
     for method in ('HEAD', 'GET'):
         try:
-            urllib.request.urlopen(urllib.request.Request(url, method=method, headers={'User-Agent': UA, 'Accept': 'text/html,*/*'}), timeout=20).close()
+            urllib.request.urlopen(urllib.request.Request(url, method=method, headers={'User-Agent': UA, 'Accept': 'text/html,*/*'}), timeout=10).close()
             return ''
         except urllib.error.HTTPError as error:
             if error.code not in (404, 405, 410, 501):
@@ -309,7 +302,7 @@ def live(slug, minutes):
         time.sleep(30)
 
 
-def publish(folder, today):
+def publish(folder):
     story = json.loads((folder / 'story.json').read_text(encoding='utf-8'))
     story['publishedAt'] = iso(now())
     (folder / 'story.json').write_text(json.dumps(story, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
@@ -320,9 +313,8 @@ def publish(folder, today):
         if subprocess.run(['git', 'push', '-q', 'origin', 'HEAD:main'], cwd=REPO, capture_output=True, timeout=180).returncode == 0:
             return story
         git('fetch', '-q', 'origin', 'main')
-        if any(json.loads(git('show', f'origin/main:{p}')).get('publishedAt', '').startswith(today)
-               for p in git('ls-tree', '-r', '--name-only', 'origin/main', f"stories/{today.replace('-', '/')}").splitlines() if p.endswith('/story.json')):
-            raise Stop('another piece was published today while this one was being written')
+        if git('ls-tree', '--name-only', 'origin/main', f'{path}/story.json').strip():
+            raise Stop('this piece is already in the repository')
         git('-c', 'user.name=S3DAT News Desk', '-c', 'user.email=desk@news.s3dat.com', 'rebase', '-q', 'origin/main')
     raise Stop('could not push to GitHub after three tries')
 
@@ -339,7 +331,7 @@ def report(status):
         out.write(json.dumps(status, ensure_ascii=False) + '\n')
     rows = history()[-20:]
     good = status['result'] in ('published', 'already published', 'no news')
-    lines = [f"# S3DAT News desk: {'OK' if good else 'PROBLEM'}", '', f"Updated {status['at']}. At most one piece a day from the Oracle server (tools/daily-desk).", '',
+    lines = [f"# S3DAT News desk: {'OK' if good else 'PROBLEM'}", '', f"Updated {status['at']}. Pieces are written in our office and published by the Oracle server (tools/daily-desk).", '',
              f"- Result: {status['result']}", f"- Piece: {status.get('title') or 'none'}", f"- Address: {status.get('url') or 'none'}"]
     if status.get('reason'):
         lines.append(f"- Reason: {status['reason']}")
@@ -361,78 +353,159 @@ def report(status):
         subprocess.run(['git', 'worktree', 'remove', '--force', str(room)], cwd=REPO, capture_output=True)
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--draft', action='store_true', help='stop before publishing; keep the draft in the job folder')
-    parser.add_argument('--publish-draft', action='store_true', help="publish today's kept draft after checking it again")
-    args = parser.parse_args()
-    today = now().strftime('%Y-%m-%d')
-    job = ROOT / 'jobs' / today
-    job.mkdir(parents=True, exist_ok=True)
+def complete(story):
+    """A draft from the office leaves out what is the same in every story."""
+    return {**story, 'format': 2, 'video': {'width': 1080, 'height': 608, 'titleInVideo': True}, 'corrections': []}
+
+
+def check_draft(draft, today, secrets):
+    """The machine checks for a draft from the office, without publishing it and without its pictures."""
+    if not isinstance(draft.get('story'), dict) or not isinstance(draft.get('banner'), dict):
+        return ['story and banner must be objects']
+    with tempfile.TemporaryDirectory() as room:
+        root = Path(room)
+        shutil.copytree(REPO / 'scripts', root / 'scripts', ignore=shutil.ignore_patterns('__pycache__'))
+        for path in REPO.glob('stories/2*/*/*/*/story.json'):
+            target = root / path.relative_to(REPO)
+            target.parent.mkdir(parents=True)
+            shutil.copy(path, target)
+        story = root / 'work/out/story'
+        story.mkdir(parents=True)
+        (story / 'story.json').write_text(json.dumps(complete(draft['story']), ensure_ascii=False), encoding='utf-8')
+        found = banner.build(draft['banner'], story, icons(), pieces(), pictures=False)
+        if found:
+            (story / 'spec.json').write_text('{}')
+        problems = problems_of(root / 'work', today, secrets, root, scene=False)[1]
+        return found + [p for p in problems if not (found and 'spec' in p) and not p.startswith(('FAIL ', '0 passed'))]
+
+
+def publish_draft(draft, job, today, secrets):
+    """Draw, check and publish one piece the office wrote and checked."""
+    room = job / draft['id']
+    shutil.rmtree(room, ignore_errors=True)
+    work = room / 'work'
+    (work / 'desk').mkdir(parents=True)
+    story = work / 'out/story'
+    story.mkdir(parents=True)
+    (work / 'desk/recent.json').write_text(json.dumps(pieces()[:60], ensure_ascii=False, indent=1), encoding='utf-8')
+    (work / 'desk/today.txt').write_text(f'Today is {today} (UTC). The time is {iso(now())}.\n')
+    (story / 'story.json').write_text(json.dumps(complete(draft['story']), ensure_ascii=False), encoding='utf-8')
+    found = banner.build(draft['banner'], story, icons(), pieces())
+    if not found:
+        draw(work, room)
+        folder, found = problems_of(work, today, secrets, scene=False)
+    if not found and not draft.get('checked'):
+        found = check(work, room, 1)[0]
+    if found:
+        raise Stop(f"the draft {draft['story'].get('slug')} does not pass: " + '; '.join(found)[:600])
+    return publish(folder)
+
+
+def write_here(job, today, secrets, draft_only):
+    """The last resort: Codex on this server researches, writes and checks a piece."""
+    work = prepare(job, today)
+    brief = (DESK / 'WRITER.md').read_text()
+    codex(work, brief, 'write', 45)
+    nothing(work)
+    draw(work, job)
+    for round_no in range(1, 4):
+        folder, found = problems_of(work, today, secrets)
+        if not found:
+            found, verdict = check(work, job, round_no)
+            if not found:
+                break
+        log(f'round {round_no}:', len(found), 'problems:', ' | '.join(found)[:900])
+        if folder:
+            shutil.rmtree(folder, ignore_errors=True)
+        if round_no == 3:
+            raise Stop('still not publishable after three rounds: ' + '; '.join(found)[:500])
+        codex(work, brief + '\n\n# Revision\n\nA draft already exists in `out/`. Do not start over: fix exactly these '
+              'problems in it, reopening the sources where a fact is questioned. If the topic itself is the problem, take the '
+              'next candidate that passes and write it fully; when none passes, write out/nothing.txt. Leave existing image files alone.\n\n- ' + '\n- '.join(found), f'revise-{round_no}', 30)
+        nothing(work)
+        if (work / 'out/images.json').is_file() and not any((work / 'out/story').glob('*.webp')) \
+           and json.loads((work / 'out/story/spec.json').read_text()).get('cutouts'):
+            draw(work, job)
+    if draft_only:
+        log('draft kept in', work / 'out/story')
+        shutil.rmtree(folder, ignore_errors=True)
+        return None
+    return publish(folder)
+
+
+def finish(story, status):
+    """Wait until the page opens and put the piece on the status page."""
+    log('pushed', story['slug'])
+    status.update(title=story['title'], url=f"https://news.s3dat.com/stories/{story['slug']}")
+    if not live(story['slug'], 25):
+        raise Stop(f"{story['slug']} was pushed but its page did not open within 25 minutes; check the Publish news stories run")
+    status['result'] = 'published'
+
+
+def secret_values():
     env_file = HOME / '.config/s3dat/secrets.env'
-    secrets = [v.strip().strip('"\'') for v in re.findall(r'^[A-Z_]+=(.+)$', env_file.read_text(), re.M)] if env_file.is_file() else []
-    secrets = [v for v in secrets if len(v) > 11]
+    found = [v.strip().strip('"\'') for v in re.findall(r'^[A-Z_]+=(.+)$', env_file.read_text(), re.M)] if env_file.is_file() else []
+    return [v for v in found if len(v) > 11]
+
+
+def attempt(today, job, work):
+    """Run one piece of work and report how it ended. Returns whether it went well."""
     status = {'at': None, 'date': today, 'result': 'failed'}
     try:
-        done = published(today)
-        if done:
-            if not live(done['slug'], 1):
-                raise Stop(f"{done['slug']} is in the repository but its page does not open; check the Publish news stories run")
-            log('already published today:', done['slug'])
-            last = history()[-1:]
-            if last and last[0].get('date') == today and last[0]['result'] in ('published', 'already published'):
-                return 0
-            status.update(result='already published', title=done['title'], url=f"https://news.s3dat.com/stories/{done['slug']}")
-        else:
-            work = job / 'work'
-            if args.publish_draft:
-                folder, found = problems_of(work, today, secrets)
-                if found:
-                    raise Stop('the draft does not pass: ' + '; '.join(found)[:600])
-            else:
-                work = prepare(job, today)
-                brief = (DESK / 'WRITER.md').read_text()
-                codex(work, brief, 'write', 45)
-                nothing(work)
-                draw(work, job)
-                for round_no in range(1, 4):
-                    folder, found = problems_of(work, today, secrets)
-                    if not found:
-                        found, verdict = check(work, job, round_no)
-                        if not found:
-                            break
-                    log(f'round {round_no}:', len(found), 'problems:', ' | '.join(found)[:900])
-                    if folder:
-                        shutil.rmtree(folder, ignore_errors=True)
-                    if round_no == 3:
-                        raise Stop('still not publishable after three rounds: ' + '; '.join(found)[:500])
-                    codex(work, brief + '\n\n# Revision\n\nA draft already exists in `out/`. Do not start over: fix exactly these '
-                          'problems in it, reopening the sources where a fact is questioned. If the topic itself is the problem, take the '
-                          'next candidate that passes and write it fully; when none passes, write out/nothing.txt. Leave existing image files alone.\n\n- ' + '\n- '.join(found), f'revise-{round_no}', 30)
-                    nothing(work)
-                    if (work / 'out/images.json').is_file() and not any((work / 'out/story').glob('*.webp')) \
-                       and json.loads((work / 'out/story/spec.json').read_text()).get('cutouts'):
-                        draw(work, job)
-            if args.draft:
-                log('draft kept in', work / 'out/story')
-                shutil.rmtree(folder, ignore_errors=True)
-                return 0
-            story = publish(folder, today)
-            log('pushed', story['slug'])
-            if not live(story['slug'], 25):
-                raise Stop(f"{story['slug']} was pushed but its page did not open within 25 minutes; check the Publish news stories run")
-            status.update(result='published', title=story['title'], url=f"https://news.s3dat.com/stories/{story['slug']}")
+        story = work()
+        if story is None:
+            return True
+        finish(story, status)
     except Quiet as reason:
         status.update(result='no news', reason=str(reason)[:700])
         log('no news:', status['reason'])
-    except (Stop, subprocess.SubprocessError, OSError, ValueError) as error:
+    except (Stop, subprocess.SubprocessError, OSError, ValueError, KeyError) as error:
         status['reason'] = re.sub(r'\s+', ' ', str(error))[:700]
         log('FAILED:', status['reason'])
     status['at'] = iso(now())
     report(status)
+    return status['result'] != 'failed'
+
+
+def quiet(reason):
+    raise Quiet(reason)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--draft', action='store_true', help='write a piece here and stop before publishing; keep it in the job folder')
+    args = parser.parse_args()
+    today = now().strftime('%Y-%m-%d')
+    job = ROOT / 'jobs' / today
+    job.mkdir(parents=True, exist_ok=True)
+    secrets = secret_values()
+    if args.draft:
+        return 0 if attempt(today, job, lambda: write_here(job, today, secrets, True)) else 1
+    said, ok = office(today), True
+    tries = job / 'tries.json'
+    tried = json.loads(tries.read_text()) if tries.is_file() else {}
+    known = {row['slug'] for row in pieces()}
+    for draft in said['drafts']:
+        name = str(draft.get('id', ''))
+        if not re.fullmatch(r'[A-Za-z0-9_]{5,40}', name) or draft['story'].get('slug') in known or tried.get(name, 0) >= 3:
+            continue
+        tried[name] = tried.get(name, 0) + 1
+        tries.write_text(json.dumps(tried))
+        ok = attempt(today, job, lambda: publish_draft(draft, job, today, secrets)) and ok
+    mine = [row for row in history() if row.get('date') == today]
+    if said['state'] == 'nothing' and not published(today) and not (mine and mine[-1]['result'] == 'no news'):
+        attempt(today, job, lambda: quiet(said.get('nothing') or 'the office found nothing for our readers'))
+    # Nobody in the office could write, its draft keeps failing, or a topic was set by hand: write here, three times a day at most.
+    by_hand = (REPO / f'editorial/{today}.md').is_file()
+    stuck = said['drafts'] and all(tried.get(str(d.get('id')), 0) >= 3 for d in said['drafts'])
+    if (said['state'] == 'open' or stuck or by_hand) and now().hour >= (6 if by_hand else 8) and not published(today):
+        if tried.get('here', 0) < 3 and time.time() - tried.get('here_at', 0) > 3 * 3600 and not (mine and mine[-1]['result'] == 'no news'):
+            tried.update(here=tried.get('here', 0) + 1, here_at=time.time())
+            tries.write_text(json.dumps(tried))
+            ok = attempt(today, job, lambda: write_here(job, today, secrets, False)) and ok
     for old in sorted((ROOT / 'jobs').iterdir())[:-14]:
         shutil.rmtree(old, ignore_errors=True)
-    return 0 if status['result'] != 'failed' else 1
+    return 0 if ok else 1
 
 
 if __name__ == '__main__':

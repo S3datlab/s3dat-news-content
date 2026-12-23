@@ -24,15 +24,16 @@ tool from an unknown team that people can try today beats a small update from a 
 
 ## Cadence
 
-- **At most one piece a day, and none when nothing passes the test.** A day without a piece is a
+- **Usually one piece a day, and none when nothing passes the test.** A day without a piece is a
   normal day. Never fill it with an analysis, an explainer or a story that fails the test.
-- The daily desk on our server writes and publishes the piece (`tools/daily-desk/README.md`). It is
-  the only publisher: nobody else commits stories to `main`, so a day never gets two pieces.
-- Makima is the editor. Our office tool asks her for the day's topic at 05:35 UTC (one lead, up to
-  two alternatives, each with its primary source and date). When she finds nothing, there is no
-  piece at 06:00 and she is asked again before the 11:00 and 15:00 runs. She also checks the facts
-  of the piece once it is live. To set a topic by hand, commit `editorial/YYYY-MM-DD.md` before
-  06:00 UTC; it goes before her choice. Grok bots send her X signals; they do not write or publish.
+- **A second piece on the same day is for a separate offer or novelty that readers would be sorry to
+  miss** (Sedat's decision, 23 December 2026). It is its own story, never the same development twice.
+- Makima writes. Our office tool asks her at 05:35, 10:35 and 14:35 UTC; each time she may answer
+  that there is nothing (new). When she does not take the job in time, a Grok bot writes. Another
+  Grok bot, never the writer, compares every fact with the sources and corrects or rejects the text.
+- The news desk on our server publishes (`tools/daily-desk/README.md`). It is the only publisher:
+  nobody else commits stories to `main`. When nobody in the office could write by 08:00 UTC, it
+  writes a piece itself. To set a topic by hand, commit `editorial/YYYY-MM-DD.md` before 06:00 UTC.
 - Among the candidates that pass, take the one that gives the most people the most concrete
   benefit. An offer that ends soon goes first.
 - Never publish twice about the same development unless something new happened; check the last
