@@ -6,7 +6,7 @@
       "heading": "What the holiday allowance covers"
     },
     {
-      "text": "Personal Pro, Max, and Ultra users qualify if their Claude account existed before 21 December 2026 at 10am PT, even if they subscribe during the offer. Team and seat-based Enterprise users qualify if their organization existed before that cutoff, including new seats. However, only plans and seats active before the cutoff get the one-time reset. App Store and Google Play subscribers are included. Pro costs $20 monthly or $17 per month billed annually at $200 up front, while Max costs $100 and Ultra costs $200 per month. Team plans start at $25 per seat monthly or $20 annually. The $0 Free tier is excluded, so the only free way in is a seven-day Pro guest pass from an eligible Max or Ultra subscriber, and it renews at Pro's regular price afterwards unless the friend cancels. Pro, Max, Ultra, and Team subscribers can also claim a free Claude Code sticker pack through Brilliant until 3 January 2027 while supplies last.",
+      "text": "Personal Pro, Max, and Ultra users qualify if their Claude account existed before 21 December 2026 at 10am PT, even if they subscribe during the offer. Team and seat-based Enterprise users qualify if their organization existed before that cutoff, including new seats. However, only plans and seats active before the cutoff get the one-time reset. App Store and Google Play subscribers are included. Pro costs $20 monthly or $17 per month billed annually at $200 up front, while Max costs $100 and Ultra costs $200 per month. Team plans start at $25 per seat monthly or $20 annually. The $0 Free tier is excluded. People new to paid Claude can try Pro for seven days with a guest pass from an eligible Max or Ultra subscriber, but the same account cutoff applies to the doubled usage. The pass renews at Pro's regular price unless they cancel. Pro, Max, Ultra, and Team subscribers can also claim a free Claude Code sticker pack through Brilliant until 3 January 2027 while supplies last.",
       "heading": "Who qualifies and what it costs"
     },
     {
@@ -19,7 +19,7 @@
     }
   ],
   "kind": "story",
-  "lede": "Anthropic doubled usage allowances across paid Claude plans on 21 December 2026 for a holiday promotion running through 3 January 2027. Existing subscribers also receive a one-time usage reset they can trigger in Settings before 24 December 2026 at 11:59pm PT. The extra headroom applies automatically on web, desktop, mobile, and Claude Code.",
+  "lede": "Anthropic doubled usage allowances across paid Claude plans on 21 December 2026 for a holiday promotion running through 3 January 2027. Plans active before 21 December at 10am PT also get a one-time usage reset, which they can trigger in Settings before 24 December 2026 at 11:59pm PT. The extra headroom applies automatically on web, desktop, mobile, and Claude Code.",
   "slug": "anthropic-doubles-claude-usage-holiday-promo",
   "facts": [
     {
@@ -127,6 +127,11 @@
     "height": 608,
     "titleInVideo": true
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-23T21:24:00Z",
+      "note": "Made clear that only plans active before 21 December at 10am PT get the one-time reset, and that a guest pass does not by itself guarantee the doubled usage."
+    }
+  ],
   "publishedAt": "2026-12-23T20:23:19Z"
 }

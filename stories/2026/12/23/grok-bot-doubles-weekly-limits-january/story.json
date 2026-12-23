@@ -143,6 +143,11 @@
     "height": 608,
     "titleInVideo": true
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-23T21:24:00Z",
+      "note": "Replaced the logo in the banner. The first version showed the icon of Grok Build, another app from the same company."
+    }
+  ],
   "publishedAt": "2026-12-23T21:00:22Z"
 }
