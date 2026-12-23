@@ -42,7 +42,7 @@
     },
     {
       "heading": "The buyer’s parent company matters",
-      "text": "The bill’s transfer license requirement would apply from enactment. It covers buyers located or headquartered in a country of concern, as well as buyers whose ultimate parent is headquartered there. Commerce would have to deny licenses for chips in the bill’s more powerful restricted category when the buyer is located in a country of concern. The same denial rule would reach designated Chinese military companies and certain subsidiaries outside those countries. The restricted category includes covered chips with at least 6,500 gigabytes per second of DRAM bandwidth."
+      "text": "The bill’s transfer license requirement would apply from enactment. It covers buyers located or headquartered in a country of concern, as well as buyers whose ultimate parent is headquartered there. Commerce would have to deny licenses for chips in the bill’s more powerful restricted category when the buyer is located in a country of concern. The same denial rule would reach designated Chinese military companies and certain subsidiaries outside those countries. The restricted category includes covered chips with a total processing performance of at least 21,000, or with at least 6,500 gigabytes per second of DRAM bandwidth."
     },
     {
       "heading": "Cloud licenses would follow a separate rule",
@@ -151,5 +151,5 @@
     "height": 608,
     "titleInVideo": true
   },
-  "corrections": []
+  "corrections": [{ "date": "2026-12-23T02:20:00Z", "note": "Added the processing-performance threshold to the definition of the restricted category. The first version gave only the DRAM bandwidth threshold." }]
 }
