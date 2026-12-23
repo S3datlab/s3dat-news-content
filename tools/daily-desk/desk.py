@@ -102,9 +102,28 @@ def prepare(job, today):
     (work / 'desk/icons.txt').write_text('\n'.join(sorted(icons())) + '\n')
     (work / 'desk/today.txt').write_text(f'Today is {today} (UTC). The time is {iso(now())}.\n')
     editor = REPO / f'editorial/{today}.md'
-    if editor.is_file():
-        (work / 'desk/editor.md').write_text(editor.read_text(encoding='utf-8')[:6000], encoding='utf-8')
+    note = editor.read_text(encoding='utf-8') if editor.is_file() else office_topic(today)
+    if note:
+        (work / 'desk/editor.md').write_text(note[:6000], encoding='utf-8')
+    log('topic from the editor:' if note else 'no topic from the editor', note.splitlines()[2][:160] if note.count('\n') > 2 else '')
     return work
+
+
+def office_topic(today):
+    """The editor's choice, read from her office tool on this same server (NEWS_TOPIC_URL). It is optional:
+    without an answer the writer chooses the topic itself."""
+    address = os.environ.get('NEWS_TOPIC_URL', '')
+    if not address.startswith('http://127.0.0.1:'):
+        return ''
+    try:
+        with urllib.request.urlopen(f'{address}?day={today}', timeout=10) as answer:
+            topics = json.load(answer)['topics'][:3] if answer.status == 200 else []
+        lines = [f"{i}. {'Lead' if i == 1 else 'Alternative'}: {' '.join(str(t['title']).split())}\n   {' '.join(str(t['angle']).split())}\n"
+                 f"   Primary source: {t['source']} (announced {t['announced']})" for i, t in enumerate(topics, 1)]
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        log('the editor could not be asked:', error)
+        return ''
+    return f'# Topic proposal for {today} (Makima; notes in Turkish, the story is in English)\n\n' + '\n'.join(lines) + '\n' if lines else ''
 
 
 def icons():
