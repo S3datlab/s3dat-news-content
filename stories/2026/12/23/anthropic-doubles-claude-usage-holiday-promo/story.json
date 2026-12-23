@@ -1,0 +1,132 @@
+{
+  "dek": "Paid Claude subscribers get twice their normal five-hour and weekly allowance through 3 January 2027, plus a single usage reset that expires on 24 December.",
+  "body": [
+    {
+      "text": "During the promotion, every prompt and task counts half as much toward your five-hour and weekly usage caps. Verified Ultra accounts have no five-hour cap, so the half-rate metering applies to their weekly allowance instead. The promotion started on 21 December 2026 at 11am PT and runs until 3 January 2027 at 4pm PT. It works everywhere plan limits apply, including Claude on the web, desktop, iOS, Android, and Claude Code. On Max, Ultra, and premium Team or seat-based Enterprise seats, Fable usage also counts at half rate. Subscribers who joined before 21 December 2026 at 10am PT also receive one manual reset. Triggering it clears both five-hour and weekly usage bars without changing your usual reset schedule.",
+      "heading": "What the holiday allowance covers"
+    },
+    {
+      "text": "Personal Pro, Max, and Ultra users qualify if their Claude account existed before 21 December 2026 at 10am PT, even if they subscribe during the offer. Team and seat-based Enterprise users qualify if their organization existed before that cutoff, including new seats. However, only plans and seats active before the cutoff get the one-time reset. App Store and Google Play subscribers are included. Pro costs $20 monthly or $17 per month billed annually at $200 up front, while Max costs $100 and Ultra costs $200 per month. Team plans start at $25 per seat monthly or $20 annually. The $0 Free tier is excluded, so the only free way in is a seven-day Pro guest pass from an eligible Max or Ultra subscriber, and it renews at Pro's regular price afterwards unless the friend cancels. Pro, Max, Ultra, and Team subscribers can also claim a free Claude Code sticker pack through Brilliant until 3 January 2027 while supplies last.",
+      "heading": "Who qualifies and what it costs"
+    },
+    {
+      "text": "Anthropic applies the half-rate meter automatically, so you do not need to toggle any setting. Existing usage stays on your bar and fills half as fast from there. To claim your one-time reset, open Claude on web, desktop, or mobile, go to Settings, select Usage, and trigger it before 24 December 2026 at 11:59pm PT. If usage credits are enabled, Claude may not prompt you to reset at a limit, so open Settings and Usage directly. Eligible Max subscribers also get one extra seven-day Pro guest pass and Ultra subscribers get two. Those passes require at least 31 days of web billing outside excluded regions including the EU, UK, India, Brazil, and South Korea. If a friend upgrades to a paid plan, the sender earns $10 in usage credits valid for one year.",
+      "heading": "How to claim the reset and extra passes"
+    },
+    {
+      "text": "Holiday quota boosts are becoming a seasonal pattern across AI subscriptions. On 22 December 2026, Grok Bot also doubled weekly limits for its users through 4 January 2027. For heavy Claude Pro users paying $20 a month, doubled limits offer two weeks of extra headroom without moving to the $100 Max plan. Still, several exclusions apply. The promotion skips API traffic, usage credits, and Claude accessed through Amazon Bedrock, Google Cloud, Microsoft Foundry, or Claude Platform on AWS. Usage-based Enterprise plans, HIPAA-enabled organizations, and government or public-school Enterprise accounts are excluded. Pro users also continue paying usage credits for Fable. Anthropic says it may end the offer early for new subscribers or exclude accounts flagged for abuse, and downgrading forfeits any unused reset.",
+      "heading": "How it stacks up and the catch"
+    }
+  ],
+  "kind": "story",
+  "lede": "Anthropic doubled usage allowances across paid Claude plans on 21 December 2026 for a holiday promotion running through 3 January 2027. Existing subscribers also receive a one-time usage reset they can trigger in Settings before 24 December 2026 at 11:59pm PT. The extra headroom applies automatically on web, desktop, mobile, and Claude Code.",
+  "slug": "anthropic-doubles-claude-usage-holiday-promo",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Pro, Max, Ultra, Team, and seat-based Enterprise accounts created before 21 December 2026 at 10am PT"
+    },
+    {
+      "label": "Price",
+      "value": "Included in paid plans starting at $20/month ($17/month billed annually); Free plan excluded"
+    },
+    {
+      "label": "Ends",
+      "value": "3 January 2027"
+    },
+    {
+      "label": "Reset deadline",
+      "value": "24 December 2026 at 11:59pm PT for plans active before 21 December 2026 at 10am PT"
+    },
+    {
+      "label": "Where it works",
+      "value": "Claude web, desktop, iOS, Android, and Claude Code; excludes API and cloud platforms"
+    }
+  ],
+  "title": "Anthropic doubles Claude usage until 3 January with a one-time reset",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Paid Claude usage counts half as much toward five-hour and weekly limits from 21 December 2026 at 11am PT to 3 January 2027 at 4pm PT.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Plans active before 21 December 2026 at 10am PT receive a one-time limit reset in Settings > Usage that expires on 24 December 2026 at 11:59pm PT.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Claude Pro costs $20 monthly or $17 monthly billed annually, while Max is $100 and Ultra is $200 per month.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "Grok Bot doubled weekly limits for all Grok Bot users through 4 January 2027.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "Anthropic says it may close the holiday promotion to new subscribers early or change terms with in-app notice.",
+      "source": 0,
+      "status": "claimed"
+    }
+  ],
+  "social": {
+    "hook": "Paid Claude users get twice the usage until early January.",
+    "long": "If you hit Claude rate limits during long coding or writing sessions, you have a two-week window with twice the usual headroom. Anthropic started a holiday promotion on 21 December 2026 that counts usage at half rate toward five-hour and weekly caps until 3 January 2027 at 4pm PT. It applies automatically across web, desktop, mobile, and Claude Code for eligible Pro, Max, Ultra, Team, and seat-based Enterprise accounts created before 21 December at 10am PT. Plans active before that cutoff also get a one-time reset button in Settings > Usage, though it disappears on 24 December at 11:59pm PT. Free accounts, API calls, and cloud platforms like Amazon Bedrock and Google Cloud are excluded.",
+    "take": "We see this two-week boost as the best window to run heavy Claude Code refactors on a $20 Pro plan before limits return to normal on 3 January.",
+    "short": "Anthropic doubled Claude usage on Pro, Max, Ultra, and Team plans through 3 January 2027. Existing subscribers also have a one-time limit reset in Settings > Usage that expires on 24 December at 11:59pm PT.",
+    "hashtags": [
+      "Claude",
+      "ClaudeCode",
+      "Anthropic",
+      "Productivity"
+    ],
+    "keyFacts": [
+      "Usage counts half as much from 21 December 2026 to 3 January 2027 at 4pm PT",
+      "One-time limit reset expires 24 December 2026 at 11:59pm PT",
+      "Covers Claude web, desktop, mobile, and Claude Code on paid plans",
+      "Excludes Free tier, API calls, usage credits, and cloud platforms"
+    ],
+    "priority": 4,
+    "voiceover": "Paid Claude users get twice the usage until early January. Anthropic cut usage metering in half across Pro, Max, Ultra, and Team plans through January third, and added a one-time limit reset that expires December twenty-fourth."
+  },
+  "sources": [
+    {
+      "url": "https://support.claude.com/en/articles/19096155",
+      "date": "2026-12-21",
+      "title": "Holiday 2026 usage promotion",
+      "publisher": "Anthropic"
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+      "date": "2026-12-21",
+      "title": "Happy holidays 2x usage announcement",
+      "publisher": "Anthropic"
+    },
+    {
+      "url": "https://claude.com/pricing",
+      "date": "2026-12-23",
+      "title": "Plans & pricing",
+      "publisher": "Anthropic"
+    },
+    {
+      "url": "https://x.com/bot/status/2135511441415491678",
+      "date": "2026-12-22",
+      "title": "Grok Bot weekly limits doubled through January 4",
+      "publisher": "Grok Bot"
+    }
+  ],
+  "eventDate": "2026-12-21",
+  "titleAccent": "doubles Claude usage",
+  "buildersNote": "Open Claude on web, desktop, or mobile and check Settings > Usage before 24 December 2026 at 11:59pm PT to burn your one-time limit reset while your bar is high. If you run heavy Claude Code sessions, schedule them before 3 January 2027 at 4pm PT, and order the free Claude Code sticker pack by the same date.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-23T20:23:19Z"
+}

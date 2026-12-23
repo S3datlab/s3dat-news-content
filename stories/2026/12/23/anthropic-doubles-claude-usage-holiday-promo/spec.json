@@ -1,0 +1,41 @@
+{
+  "engine": 2,
+  "template": "portrait",
+  "headline": [
+    "CLAUDE USAGE",
+    "DOUBLES UNTIL 3 JAN",
+    "PLUS ONE RESET"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Anthropic",
+      "icon": "anthropic"
+    }
+  ],
+  "mood": "up",
+  "seed": 302834,
+  "sources": {
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "2x",
+    "label": "usage until 3 Jan"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
