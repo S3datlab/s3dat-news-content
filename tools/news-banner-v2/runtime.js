@@ -114,7 +114,17 @@
     const total = sizes.reduce((sum, s) => sum + s * lineHeight, 0);
     const k = total > maxHeight ? maxHeight / total : 1;
     const out = sizes.map((s) => Math.max(minSize, s * k));
-    nodes.forEach((n, i) => (n.style.fontSize = out[i] + "px"));
+    // Fonts with an optical size axis run wider at small sizes than the 100px probe says: check each
+    // line at its real size and shrink the ones that stick out.
+    nodes.forEach((n, i) => {
+      n.style.fontSize = out[i] + "px";
+      for (let tries = 0; tries < 6; tries++) {
+        const w = n.getBoundingClientRect().width;
+        if (w <= maxWidth + 0.5 || out[i] <= minSize) break;
+        out[i] = Math.max(minSize, (out[i] * maxWidth) / w);
+        n.style.fontSize = out[i] + "px";
+      }
+    });
     return out;
   }
   /** One headline line element with the given style; returns the node. */
@@ -370,6 +380,8 @@
     const r = rng(o.seed * 7477 + 3);
     const outAt = (t, i) => (o.out ? ease.inCubic(seg(t, o.out[0] + i * 0.05, o.out[1] + i * 0.05)) : 0);
     const starts = lines.map((_, i) => o.start + i * o.stagger);
+    // The spacing the line was fitted with: the moves that open the letters up settle back on it.
+    const spacing = lines.map((n) => { const c = getComputedStyle(n); return (parseFloat(c.letterSpacing) || 0) / parseFloat(c.fontSize); });
     const sound = { rise: "swish", drop: "tick", weight: "swell", decode: "glitch", skew: "swish", outline: "draw", slam: "hit", track: "swish" }[kind] || "swish";
     starts.forEach((s, i) => cue(sound, s, kind === "slam" ? 0.9 : 0.55, (i % 2 ? 0.3 : -0.3)));
     if (kind === "slam" && o.camera) starts.forEach((s, i) => o.camera.kick(s + 0.09, 9 - i * 2, false));
@@ -394,7 +406,7 @@
       return (t) => lines.forEach((n, i) => {
         const p = sp(t, starts[i], "soft"), q = outAt(t, i);
         n.style.fontWeight = String(Math.round(lerp(150, 900, clamp(p, 0, 1.05))));
-        n.style.letterSpacing = `${lerp(0.08, -0.01, clamp(p))}em`;
+        n.style.letterSpacing = `${lerp(0.08, spacing[i], clamp(p))}em`;
         n.style.opacity = seg(t, starts[i], starts[i] + 0.15) * (1 - q);
         n.style.transform = `translateX(${(1 - p) * -24 - q * 60}px)`;
       });
@@ -454,7 +466,7 @@
     // track
     return (t) => lines.forEach((n, i) => {
       const p = sp(t, starts[i], "soft"), q = outAt(t, i);
-      n.style.letterSpacing = `${lerp(0.45, -0.01, clamp(p))}em`;
+      n.style.letterSpacing = `${lerp(0.45, spacing[i], clamp(p))}em`;
       n.style.opacity = seg(t, starts[i], starts[i] + 0.3) * (1 - q);
       n.style.filter = `blur(${(1 - clamp(p)) * 9 + q * 6}px)`;
     });
