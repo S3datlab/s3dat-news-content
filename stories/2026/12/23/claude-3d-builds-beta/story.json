@@ -1,0 +1,142 @@
+{
+  "dek": "The new 3D Builds beta combines a conversational design editor, a physics preview and downloadable manufacturing files for people who want to make physical objects.",
+  "body": [
+    {
+      "text": "Imagine a shallow tray with compartments sized for your own collection of USB adapters. Buying a generic organizer might leave half the slots unused, while learning traditional computer-aided design for one small object takes time. This is where a conversational design tool makes sense. You can give Claude the measurements and describe how the tray should sit on your desk, then review the model it creates.\n\nAnthropic says the editor accepts reference pictures, sketches and certain existing design files. It uses the conversation to produce geometry, not simply a picture of an imaginary product. You can ask for corrections or make adjustments directly. For a first project, measure the real objects with a ruler and leave a little clearance. It is easier to review one simple compartment layout than to judge a complicated moving mechanism.",
+      "heading": "Start with an object you actually need"
+    },
+    {
+      "text": "Existing Pro, Max and Ultra subscribers can use the feature within their paid plan. The US monthly list prices are $20, $100 and $200 respectively. Claude Pro also has a $200 annual option. Local billing and taxes can differ. Free accounts do not include 3D Builds, even though they can access some other artifact types. The launch is for individual paid plans, not a general release on all business tiers.\n\nAnthropic's supported-region policy covers countries including the United States, Canada, the United Kingdom, Germany and Türkiye. The announcement lists no separate geographic rollout for 3D Builds. Check for it in your own account before paying specifically for the beta. Creating a model consumes your existing Claude allowance, and the company warns that it costs more usage than a regular conversation. Material, printing and professional design costs are separate.",
+      "heading": "Who gets the beta and what it costs"
+    },
+    {
+      "text": "Sign in on Claude's website or desktop client. In Settings, open Capabilities and confirm that the feature for creating files and running code in the cloud is enabled. Start a conversation with a request for 3D Builds, or use the new-artifact control in your library and choose the 3D option. The first version generally takes several minutes to appear, according to the help guide.\n\nYou can review the design in the conversation and highlight a specific change instead of starting again. Anthropic lists iOS and Android apps as supported, but Safari and Apple's mobile devices need version 26.2 or later of the relevant software. We would begin on a computer with a larger display. Inspect the shape from different angles before you ask for refinements, and keep the original dimensions nearby.",
+      "heading": "Open the editor and make a first draft"
+    },
+    {
+      "text": "The export choices give you a way to continue outside the assistant. STL carries the shape for conventional printing workflows; 3MF can preserve additional print information, and STEP is useful in compatible CAD editors. STEP does not preserve the full feature history, and some mesh designs cannot use that format. For a print, open the downloaded file in your usual slicing software and review it before committing materials.\n\nThe physics preview and estimated stress tests are useful for exploring an idea, not evidence that a finished object is safe. Anthropic warns that its stress analysis omits factors such as joints and impacts. A physical prototype can also have different clearances from an on-screen model. Keep a first attempt small and noncritical. A conventional CAD workflow is still preferable when you need certified dimensions, repeatable parametric edits or professional review. For a simple desk organizer, however, a conversation and one export could save you a good deal of setup time.",
+      "heading": "Turn the model into a file, then verify it"
+    }
+  ],
+  "kind": "story",
+  "lede": "Anthropic launched Claude 3D Builds in beta on 21 December for its Pro, Max and Ultra subscribers. Users can describe a physical object, revise the resulting model and export files for a 3D printer or another design program.",
+  "slug": "claude-3d-builds-beta",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Claude Pro, Max and Ultra subscribers"
+    },
+    {
+      "label": "Price",
+      "value": "Pro $20/month, Max $100/month, Ultra $200/month before applicable taxes"
+    },
+    {
+      "label": "Export formats",
+      "value": "STL, 3MF and STEP (with limitations)"
+    },
+    {
+      "label": "First design",
+      "value": "Usually several minutes, according to Anthropic"
+    },
+    {
+      "label": "Supported devices",
+      "value": "Web, desktop, iOS and Android; iOS or Safari 26.2+ for Apple mobile devices or Safari"
+    },
+    {
+      "label": "Usage",
+      "value": "Counts toward the existing subscription quota; each design uses more than a typical chat"
+    }
+  ],
+  "title": "Claude adds 3D modeling and print exports to paid plans",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Anthropic introduced 3D Builds in beta on 21 December 2026 for Pro, Max and Ultra.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Users can export STL, 3MF and eligible STEP files.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Stress test estimates do not account for every real-world failure mode.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Each design uses more of the plan's allowance than a typical chat.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The Pro plan is $20 per month when billed monthly in the US.",
+      "source": 3,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Your next desk organizer could start in a chat.",
+    "long": "A picture of a product and a file you can actually print are two different things. Claude 3D Builds is a new beta for designing physical objects through a conversation. It is available on Pro, Max and Ultra, starting at $20 a month in the US. You can refine a design, explore a simulation and export it to your printer's software. We would start with a small, noncritical project and check every dimension before printing.",
+    "take": "For small, custom objects, we prefer a quick model we can measure and revise over a polished render that cannot be printed.",
+    "short": "Claude 3D Builds is in beta on Pro, Max and Ultra. Describe an object, adjust its model and export STL, 3MF or eligible STEP files. Physical testing still matters.",
+    "hashtags": [
+      "Claude",
+      "AdditiveManufacturing",
+      "CAD",
+      "ProductDesign"
+    ],
+    "keyFacts": [
+      "3D Builds in beta on 3 individual plans",
+      "Pro starts at $20/month",
+      "STL, 3MF and STEP exports",
+      "iOS and Safari require 26.2 or later"
+    ],
+    "priority": 4,
+    "voiceover": "Your next desk organizer could start in a chat. Claude now lets paid subscribers create three-dimensional designs and export files for printing. Check the measurements before making anything."
+  },
+  "sources": [
+    {
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+      "date": "2026-12-21",
+      "title": "Introducing Claude 3D Builds, now in beta",
+      "publisher": "Anthropic"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+      "date": "2026-12-21",
+      "title": "Get started with Claude 3D Builds",
+      "publisher": "Anthropic"
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "date": "2026-12-21",
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "publisher": "Anthropic"
+    },
+    {
+      "url": "https://claude.com/pricing",
+      "date": "2026-12-23",
+      "title": "Claude plans and pricing",
+      "publisher": "Anthropic"
+    },
+    {
+      "url": "https://www.anthropic.com/legal/supported-regions",
+      "date": "2026-11-12",
+      "title": "Supported Regions Policy",
+      "publisher": "Anthropic"
+    }
+  ],
+  "eventDate": "2026-12-21",
+  "titleAccent": "3D modeling and print exports",
+  "buildersNote": "If you already subscribe to Claude Pro, Max or Ultra, try a small desktop organizer made to measurements you can verify. Start in Claude's 3D Builds editor, inspect the output in your slicer or CAD program, and only then decide whether it is worth printing.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-23T21:15:20Z"
+}

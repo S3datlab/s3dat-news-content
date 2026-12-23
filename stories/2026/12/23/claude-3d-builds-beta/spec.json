@@ -1,0 +1,22 @@
+{
+  "engine": 2,
+  "template": "brand",
+  "headline": [
+    "CLAUDE BUILDS",
+    "3D MODELS"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Claude",
+      "icon": "claude"
+    }
+  ],
+  "mood": "up",
+  "seed": 147052,
+  "sources": {},
+  "stat": {
+    "value": "3D",
+    "label": "design and print"
+  }
+}
