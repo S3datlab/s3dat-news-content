@@ -1,0 +1,148 @@
+{
+  "dek": "The temporary holiday allowance gives existing Grok Bot subscribers more room for agent tasks, but a higher limit is not the same as a fresh weekly reset.",
+  "body": [
+    {
+      "text": "Grok Bot is a separate application from the ordinary Grok chat app. It can operate a hosted computer, work with files and websites, and perform tasks in connected applications. That makes it useful for assignments that involve several steps, such as preparing a spreadsheet from a collection of reports. A task can keep running after you close the app.\n\nThe holiday change concerns the amount of work included with your account each week. It does not promise twice as many finished documents, twice the processing speed, or unlimited conversations. A long assignment that needs repeated searches and revisions can cost much more usage than a narrow request. Think of the increase as extra capacity for work you already need done, not an invitation to leave several agents running without supervision.",
+      "heading": "What the extra allowance buys"
+    },
+    {
+      "text": "For new customers, the current X Subscription starts including Grok Bot at Premium. The listed monthly prices are $30 for Premium, $100 for Super and $200 for Ultra, before any applicable taxes. The $8 Plus tier does not include the Bot. Older subscribers may still have access through a qualifying Grok Build, SuperGrok or X Premium+ plan without switching.\n\nThe offer is useful to people who already pay for eligible access. There is no announced separate charge to receive the temporary increase. The announcement does not establish the full country list, a specific regional price, or coverage for every managed business account. Verify that your current subscription includes the Bot before relying on the promotion. If a new account offers a usage-credit trial, that is a separate offer with its own limits. The holiday announcement does not promise an increased trial credit.",
+      "heading": "Check which subscription you have"
+    },
+    {
+      "text": "Open Grok Bot and sign into the account that already has access. On desktop, look for Usage & billing in Settings; on a phone, check Usage. The meter shows how much weekly capacity you have used and when your account normally refreshes. On the unified subscription you can also check Usage from the web dashboard at grok.com/dashboard. The regular apps are available on macOS, Windows, Linux, iOS and Android.\n\nDo not assume that an exhausted weekly balance is instantly usable again. The company's brief holiday announcement gives the end date but does not promise an early refresh of usage already spent. If your meter remains exhausted, check its scheduled reset and return after that time. The exact time zone and hour at which the holiday period ends were not specified. Plan to finish important assignments before 4 January rather than leave them running until the last minute.",
+      "heading": "Find the real amount left before starting"
+    },
+    {
+      "text": "On the unified X Subscription, the regular included allowance is shared with other eligible Grok and Grok Build activity. Paying for a qualifying plan therefore does not create an independent weekly bucket for each assistant. Extra work after the included balance runs out can use paid credits or on-demand billing according to the account's settings. A higher temporary allowance is not a waiver of those charges.\n\nWe would use it on a bounded assignment with a clear output. For example, ask your Bot to turn existing customer feedback into a single report instead of continuously monitoring several sources over the holidays. Check the spending controls first and compare the usage meter before and after the job. On a unified account, review automatic credit purchases and the monthly additional-usage cap. On a legacy account, check whether on-demand usage is enabled. For recurring work, revisit the schedule when the promotion ends so the ordinary weekly capacity can cover it.",
+      "heading": "Keep a holiday bonus from becoming a bill"
+    }
+  ],
+  "kind": "story",
+  "lede": "On 22 December, the Grok Bot team announced a twofold increase in weekly usage limits through 4 January 2027. Existing subscribers have a short window to tackle more work without changing their subscription, provided their account has included usage available.",
+  "slug": "grok-bot-doubles-weekly-limits-january",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Individual subscribers with Grok Bot access"
+    },
+    {
+      "label": "Price",
+      "value": "No separate promotion fee announced; new Bot plans start at $30/month"
+    },
+    {
+      "label": "Weekly limit",
+      "value": "2x the usual weekly allowance, as announced by Grok Bot"
+    },
+    {
+      "label": "Ends",
+      "value": "4 January 2027; exact cutoff time unspecified"
+    },
+    {
+      "label": "Where to check",
+      "value": "Grok Bot Settings or the account dashboard"
+    },
+    {
+      "label": "Weekly reset",
+      "value": "No additional reset promised in the announcement"
+    }
+  ],
+  "title": "Grok Bot doubles weekly usage limits until 4 January",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "The Grok Bot account announced that weekly limits are doubled through 4 January.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Grok Bot is included in the X Subscription's Premium, Super and Ultra tiers, but not Plus.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "On the X Subscription, Grok Bot draws from a shared weekly allowance.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "Usage and billing settings show weekly consumption and the time of the next reset.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "The announcement does not specify an early reset, a country list or an exact cutoff time.",
+      "source": 0,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "More agent work fits into your weekly limit.",
+    "long": "A holiday bonus can help with the work you have been putting off. Grok Bot announced double weekly limits through 4 January 2027. The increase is temporary, and it is not a promise of a fresh weekly balance. Open the app's usage settings to see your remaining allowance and next reset. New X Subscription plans that include Grok Bot start at $30 a month. If you already have access, check your spending settings before starting a larger assignment.",
+    "take": "We would use the bonus for a clearly scoped task, then revisit our recurring work before normal weekly allowances return.",
+    "short": "Grok Bot has doubled weekly limits until 4 January 2027. Check your available balance before taking on a larger task. The announcement does not promise an early reset.",
+    "hashtags": [
+      "GrokBot",
+      "Grok",
+      "AIAgents",
+      "Productivity"
+    ],
+    "keyFacts": [
+      "2x weekly Grok Bot usage",
+      "Offer ends 4 January 2027",
+      "New eligible plans from $30/month",
+      "No early reset announced"
+    ],
+    "priority": 4,
+    "voiceover": "More agent work fits into your weekly limit. Grok Bot has doubled its weekly allowance through January fourth. Check your balance and next reset before starting a big task."
+  },
+  "sources": [
+    {
+      "url": "https://x.com/bot/status/2135511441415491678",
+      "date": "2026-12-22",
+      "title": "Grok Bot holiday weekly limit announcement",
+      "publisher": "Grok Bot"
+    },
+    {
+      "url": "https://docs.grok.com/x-subscription/pricing",
+      "date": "2026-12-16",
+      "title": "The X Subscription pricing",
+      "publisher": "SpaceXSI"
+    },
+    {
+      "url": "https://docs.grok.com/x-subscription/grok-bot",
+      "date": "2026-12-09",
+      "title": "Grok Bot on The X Subscription",
+      "publisher": "SpaceXSI"
+    },
+    {
+      "url": "https://docs.grok.com/grok-bot/settings-and-notifications",
+      "date": "2026-12-16",
+      "title": "Settings and notifications",
+      "publisher": "SpaceXSI"
+    },
+    {
+      "url": "https://docs.grok.com/grok-bot/faq",
+      "date": "2026-12-13",
+      "title": "Grok Bot frequently asked questions",
+      "publisher": "SpaceXSI"
+    },
+    {
+      "url": "https://docs.grok.com/grok-bot/get-started",
+      "date": "2026-12-13",
+      "title": "Get started with Grok Bot",
+      "publisher": "SpaceXSI"
+    }
+  ],
+  "eventDate": "2026-12-22",
+  "titleAccent": "doubles weekly usage limits",
+  "buildersNote": "Already using Grok Bot? Check your available weekly usage and next reset now, review paid overage settings, then give the assistant one clearly bounded task you have been postponing. Finish it before the promotion ends on 4 January 2027.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-23T21:00:22Z"
+}

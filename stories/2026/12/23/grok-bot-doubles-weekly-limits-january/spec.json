@@ -1,0 +1,24 @@
+{
+  "engine": 2,
+  "template": "poster",
+  "headline": [
+    "GROK BOT DOUBLES",
+    "WEEKLY LIMITS"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Grok Bot",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 202633,
+  "sources": {
+    "logo-1.png": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/ea/8d/a1ea8ddd-1564-935d-cef7-915e133ca536/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
+  },
+  "stat": {
+    "value": "2x",
+    "label": "through 4 January"
+  }
+}
