@@ -1,0 +1,36 @@
+{
+  "engine": 2,
+  "template": "cutout",
+  "headline": [
+    "GOOGLE VIDS",
+    "UP TO 25 FREE VIDEOS"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Google Vids",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 203118,
+  "sources": {
+    "logo-1.png": "generated",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated"
+  },
+  "stat": {
+    "value": "25",
+    "label": "through 31 January"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    }
+  ]
+}

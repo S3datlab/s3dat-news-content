@@ -1,0 +1,136 @@
+{
+  "dek": "Google's year-end offer increases the no-cost video allowance for personal Google and Workspace accounts, giving small creators more attempts before the end of January.",
+  "body": [
+    {
+      "text": "A useful product clip rarely emerges from the first description. You might need a second take for the camera angle, another for the movement and one more because the generated object looks wrong. That is why a higher generation allowance matters even to a small business that only needs a few finished assets.\n\nGoogle says its seasonal entitlement increases the number of no-cost generations from four per month to as many as 25 through the end of January. Its announcement names Omni 2.1 Flash and Lyria 3.5 among the tools available in Vids. This is a promotion for Google Vids, the browser-based video editor, not a new credit allowance for the separate Google Flow service or Gemini API. It is also an allowance for generations, not a guarantee that every attempt produces a clip worth publishing.",
+      "heading": "More attempts without a video subscription"
+    },
+    {
+      "text": "The offer explicitly includes both ordinary personal Google accounts and Google Workspace accounts. There is no requirement in the announcement to purchase a Google AI subscription first. For a small business already using Workspace, however, the organization's administrator can restrict access to Vids or its generative features. A personal account can be a practical way to learn the tool if you are working on your own content.\n\nGoogle's general Vids documentation covers regions where Workspace is supported and notes that some AI features are language dependent. The seasonal announcement does not provide a separate country list. Open the editor with your intended account to see the available controls. If the generation option is missing, check the account and access before spending money on an upgrade. The offer does not say that every advanced editing feature comes with the free entitlement.",
+      "heading": "Who can get it without paying"
+    },
+    {
+      "text": "Open vids.new in a supported desktop browser and sign in. Select Create AI videos from the opening screen. Describe one scene with a clear subject, a small movement, a camera angle and lighting. For a first test, use your own product photograph or an entirely fictional object rather than confidential customer material.\n\nGoogle's general clip documentation describes controls for horizontal and vertical output, durations from three to 15 seconds, and resolutions of 720p or 1080p on supported configurations. The seasonal offer does not specify that every combination is available for its free generations. Check the options shown for your account before generating. Once you have a usable clip, insert it into the project so you can continue editing. Review the actual export size and aspect ratio for the place you intend to use it.",
+      "heading": "Make the first clip on a desktop"
+    },
+    {
+      "text": "Vids combines the generated clips with the tools of a video editor. That is a different workflow from buying a set of raw generation credits on a separate site and editing each downloaded file elsewhere. A freelancer can storyboard a short explanation in the editor, then use generations only for shots that need animation. Static images or original footage can fill the rest.\n\nThe normal account documentation describes different limits for free and paid tiers, including limits measured in clip seconds. Google's offer gives a headline maximum of 25 generations but does not specify exactly how every resolution, duration or retry is counted against it. Do not estimate the number of finished 15-second HD videos from that headline alone. Start with one short clip, compare what remains in your account, and budget the rest accordingly. Save usable project media before 31 January. There is no announced guarantee that the extra allocation will continue in February.",
+      "heading": "Plan around the quota, not a promise of 25 finished videos"
+    }
+  ],
+  "kind": "story",
+  "lede": "On 16 December, Google announced a temporary allowance of up to 25 free AI video generations in Google Vids through 31 January 2027. Creators with a personal Google account or a Google Workspace account can try video generation without buying a new subscription for this offer.",
+  "slug": "google-vids-25-free-video-generations",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Personal Google and Google Workspace accounts; work administrators control access"
+    },
+    {
+      "label": "Price",
+      "value": "$0 for the seasonal allowance; no new paid subscription required"
+    },
+    {
+      "label": "Generations",
+      "value": "Up to 25, compared with the previously advertised 4 per month"
+    },
+    {
+      "label": "Ends",
+      "value": "31 January 2027"
+    },
+    {
+      "label": "Where to start",
+      "value": "vids.new on a desktop browser"
+    },
+    {
+      "label": "Models",
+      "value": "Google names Omni 2.1 Flash and Lyria 3.5 in the offer"
+    }
+  ],
+  "title": "Google Vids offers up to 25 free video generations until 31 January",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Google announced up to 25 no-cost Vids generations through 31 January 2027 on 16 December 2026.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The seasonal announcement includes personal Google and Google Workspace accounts.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Workspace administrators can control access to Vids and generative features.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "General supported clip settings include 3–15 seconds and 720p or 1080p.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The seasonal announcement does not specify the exact usage cost of each clip length or resolution.",
+      "source": 0,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Your next product video could cost nothing to try.",
+    "long": "A small video budget does not have to mean settling for the first take. Google's seasonal Vids offer raises the advertised no-cost allowance to as many as 25 generations through 31 January 2027. Open Vids on desktop with your existing Google account and try a short scene. Keep an eye on the account's available features and metering, because the announcement does not specify the cost of every length or resolution.",
+    "take": "Instead of paying for more attempts, we would use the seasonal allowance for planned product shots and keep only the best takes.",
+    "short": "Google Vids offers up to 25 free AI video generations through 31 January 2027 for personal Google and Workspace accounts. Check the controls and available allowance before generating.",
+    "hashtags": [
+      "GoogleVids",
+      "Gemini",
+      "VideoCreation",
+      "SmallBusiness"
+    ],
+    "keyFacts": [
+      "Up to 25 no-cost generations",
+      "Ends 31 January 2027",
+      "Personal and Workspace accounts",
+      "Previously advertised 4 per month"
+    ],
+    "priority": 5,
+    "voiceover": "Your next product video could cost nothing to try. Google Vids is offering up to twenty-five free video generations through January thirty-first. Try one short clip before budgeting the rest."
+  },
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "date": "2026-12-16",
+      "title": "Generate more AI videos in Google Vids through January 31",
+      "publisher": "Google"
+    },
+    {
+      "url": "https://support.google.com/docs/answer/15609411",
+      "date": "2026-12-24",
+      "title": "Availability of Gemini features in Google Vids",
+      "publisher": "Google Docs Editors Help"
+    },
+    {
+      "url": "https://support.google.com/docs/answer/16143507",
+      "date": "2026-12-24",
+      "title": "Use AI to generate video clips in Google Vids",
+      "publisher": "Google Docs Editors Help"
+    },
+    {
+      "url": "https://workspace.google.com/products/vids/",
+      "date": "2026-12-24",
+      "title": "Google Vids video creation and editing",
+      "publisher": "Google Workspace"
+    }
+  ],
+  "eventDate": "2026-12-16",
+  "titleAccent": "25 free video generations",
+  "buildersNote": "Visit vids.new on a computer before 31 January 2027, use an account you already have, and try one short fictional or owned-product clip. Check its format and your remaining allowance before planning a batch.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-24T06:01:39Z"
+}
