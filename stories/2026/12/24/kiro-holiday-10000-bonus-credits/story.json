@@ -1,0 +1,142 @@
+{
+  "dek": "The AWS coding assistant is giving eligible individual users a temporary credit allowance ten times the normal monthly allocation on its entry paid plan.",
+  "body": [
+    {
+      "text": "Kiro is an AI coding assistant from AWS that can help you understand a codebase, plan a feature, edit files and run development tasks. Its desktop editor and terminal tool let you work on a local project. Paid accounts can also hand jobs to the web agent and check them from a phone.\n\nThe holiday allowance is substantial compared with the regular plan balances. Kiro Free normally has 50 credits a month. Pro has 1,000, Pro+ has 2,000, Pro Max has 5,000 and Power has 10,000. The new 10,000-credit bonus matches the ordinary monthly allocation of the $200 Power tier. This does not make your account a Power subscription or change the features your chosen plan includes. Think of it as a temporary balance for the development work you already have in mind.",
+      "heading": "A month of unusually large coding capacity"
+    },
+    {
+      "text": "The promotional terms apply to new and existing Kiro Free accounts that upgrade during the campaign. You must be at least 18 and use an individual account with social sign-in or an AWS Builder ID. Current paid subscribers do not receive the bonus simply because their subscription is active. Organization, enterprise and startup accounts are also outside this offer.\n\nLocation is an important restriction. The paid-plan country list is broader than the countries eligible for the promotion. For example, Kiro lists the United States and the United Kingdom as supported billing locations, and the holiday terms do not exclude those countries. Turkey is not on that list of supported billing locations. The promotion excludes residents of several countries, including Australia, Brazil, France, Germany, Italy, Poland, Singapore and Spain. Read the full exclusions in the linked terms before changing your plan. Model access may also depend on region. The allowance is limited to one per eligible customer and account.",
+      "heading": "Check your account and location before upgrading"
+    },
+    {
+      "text": "Go to the Kiro website, download its editor for macOS, Windows or Linux, or sign in on the web. Create a personal Free account if you do not have one. Open the pricing page and choose an individual plan. Pro is $20 a month before taxes and is the lowest regular paid tier. You will need a valid payment card.\n\nKiro's regular billing documentation says that first-time upgrades to Pro have no subscription fee for the remaining portion of that calendar month. They also receive 500 separate trial credits that last 12 months. Returning subscribers do not get another free partial month; the charge is adjusted for the time left in the month. Check what the checkout actually shows, especially if you have previously subscribed. The holiday offer requires an upgrade, so the ordinary Free account alone is not enough. Complete an eligible upgrade before the UTC deadline and check your account balance. AWS says the holiday credits can take three business days to appear.",
+      "heading": "Start on Free and compare the actual checkout price"
+    },
+    {
+      "text": "A Kiro credit measures work, not the number of messages. Small requests may take a fraction of a credit, while long agent assignments and more expensive models can consume several. Avoid converting the headline figure into a promised number of features or applications. Start with a contained assignment, such as adding tests for an existing feature, and watch how the credit meter changes.\n\nThe bonus has a much shorter life than separately purchased add-on credits. It ends on 31 January, so it makes sense only if you have work to do during that window. Kiro's usual billing cycle renews on the first day of each month. Check the next payment date and the plan that will renew. The holiday terms do not explain how the bonus behaves after a downgrade, so do not count on keeping it on Free. We would pick a small backlog of testable changes and measure the credits spent before considering a more expensive plan.",
+      "heading": "Use the bonus on real work before it expires"
+    }
+  ],
+  "kind": "story",
+  "lede": "On 21 December, AWS's Kiro began a holiday offer of 10,000 additional credits for eligible free-tier users who move to a paid personal plan. It gives developers a short window to try larger coding assignments before the bonus expires on 31 January 2027.",
+  "slug": "kiro-holiday-10000-bonus-credits",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "New and existing Kiro Free users aged 18+, with eligible individual accounts and locations"
+    },
+    {
+      "label": "Price",
+      "value": "Pro $20/month before tax; first Pro upgrade normally starts with a free partial month"
+    },
+    {
+      "label": "Bonus",
+      "value": "10,000 credits delivered within 3 business days of an eligible upgrade"
+    },
+    {
+      "label": "Ends",
+      "value": "31 December 2026 at 23:59:59 UTC"
+    },
+    {
+      "label": "Credits expire",
+      "value": "31 January 2027 at 23:59:59 UTC"
+    },
+    {
+      "label": "Where to start",
+      "value": "Kiro pricing page or app.kiro.dev with social sign-in or AWS Builder ID"
+    }
+  ],
+  "title": "Kiro offers 10,000 bonus coding credits to users who upgrade by 31 December",
+  "topic": "dev-tools",
+  "claims": [
+    {
+      "text": "Eligible individual Free users can receive 10,000 holiday credits after upgrading between 21 and 31 December.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Holiday credits arrive within three business days and expire at the end of January UTC.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The terms exclude organization, enterprise and startup accounts and residents of specified countries.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Kiro Pro lists $20 per month and 1,000 normal monthly credits before tax.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "A first upgrade from Free to Pro normally costs $0 for the remainder of that month and requires a payment card.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Normal trial and monthly allocations are separate and have different expiry rules.",
+      "source": 2,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "A month's coding allowance just got much bigger.",
+    "long": "A solo developer with a backlog of fixes may have a reason to try Kiro this month. The holiday offer adds 10,000 credits to eligible new or existing Free accounts that move to a paid individual plan by 31 December UTC. Pro normally costs $20 a month before tax, and the offer has account and country restrictions. Review the terms and checkout price first. Bonus credits arrive within three business days and expire at the end of January.",
+    "take": "For developers with a real January backlog, we would choose the cheapest eligible plan and spend the temporary credits on changes that can be verified with tests.",
+    "short": "Kiro is offering 10,000 bonus coding credits to eligible Free users who upgrade to an individual paid plan by 31 December 2026 UTC. The credits expire on 31 January 2027.",
+    "hashtags": [
+      "Kiro",
+      "AWSCoding",
+      "CodingAgents",
+      "SoftwareDevelopment"
+    ],
+    "keyFacts": [
+      "10,000 bonus coding credits",
+      "Upgrade by 31 December 2026 UTC",
+      "Credits expire 31 January 2027 UTC",
+      "Pro: $20/month before tax",
+      "For eligible individual Free users"
+    ],
+    "priority": 5,
+    "voiceover": "A month's coding allowance just got much bigger. Kiro offers eligible free users ten thousand bonus credits when they upgrade by December thirty-first. Spend them before January ends."
+  },
+  "sources": [
+    {
+      "url": "https://kiro.dev/2026/holiday-terms/",
+      "date": "2026-12-21",
+      "title": "Kiro holiday promotional offer terms and conditions",
+      "publisher": "Kiro"
+    },
+    {
+      "url": "https://kiro.dev/pricing/",
+      "date": "2026-12-24",
+      "title": "Kiro pricing",
+      "publisher": "Kiro"
+    },
+    {
+      "url": "https://kiro.dev/docs/billing/",
+      "date": "2026-11-01",
+      "title": "Billing overview",
+      "publisher": "Kiro"
+    },
+    {
+      "url": "https://kiro.dev/downloads/",
+      "date": "2026-12-24",
+      "title": "Kiro downloads and applications",
+      "publisher": "Kiro"
+    }
+  ],
+  "eventDate": "2026-12-21",
+  "titleAccent": "10,000 bonus coding credits",
+  "buildersNote": "Check the eligibility terms and your current account at kiro.dev before 31 December 2026 at 23:59 UTC. If an upgrade fits your budget, verify the checkout cost and the bonus balance, then use the credits by the end of 31 January 2027.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-24T11:03:10Z"
+}
