@@ -1,0 +1,154 @@
+{
+  "dek": "OpenAI's new text-to-audio model gives creators a way to add effects, background sound and scripted narration to projects within their existing subscription.",
+  "body": [
+    {
+      "text": "A short animation can feel unfinished when its moving objects have no sound. A product demo might benefit from a quiet room sound, the click of a button and a short voice explaining what happens next. Normally you would find those clips separately and bring them into an editor.\n\nOpenAI describes a model that makes new audio directly from written directions, with different sounds placed at the requested moments. It can produce stereo audio effects, ambience, instrumental accompaniment and synthetic speech for creative work. That matters for people making games, videos and animated explainers who already use ChatGPT or Codex. They can request sound as part of building the project, then ask for adjustments without having to start the entire visual production over. The company has not published independent measurements of how closely the output follows complicated timing instructions.",
+      "heading": "Sound becomes part of the project"
+    },
+    {
+      "text": "OpenAI's system card says the capability starts with ChatGPT Go. The help article says it is enabled for eligible paid users on the web and desktop worldwide. On an organization account, administrative settings may affect which features you can use. There is no announced mobile availability for this particular tool.\n\nPlus is currently listed at $20 a month in OpenAI's subscription documentation. Go is the cheaper paid plan; its US launch price was $8 a month, and OpenAI says prices can change or be localized. Check the plan page in your own country. The new audio capability is not provided on the Free plan, so there is no documented no-cost entry for someone without a qualifying subscription. Existing subscribers can try it within their included allowance. OpenAI has not specified a fixed number of sound generations or minutes of output for each plan, so do not treat it as unlimited.",
+      "heading": "What is included in your subscription"
+    },
+    {
+      "text": "Open ChatGPT in a desktop browser or use the desktop application with the account that has paid access. In ChatGPT, use Work and select higher reasoning instead of Instant. Some accounts now combine Chat and Work in one interface; choose a higher reasoning level if you see that layout. Alternatively, work inside Codex.\n\nStart with a very short animation or a fictional product demo. Ask for one simple effect, describe where it should occur and explain how loud it should be in relation to the action. For narration, provide the exact words that the synthetic voice should read. OpenAI says the model is designed to vocalize a supplied script rather than reliably invent spoken dialogue on its own. Preview the updated project with sound enabled, then request a single change in timing or volume. If it stays silent, check that the account is eligible and that audio playback is not disabled. A small test makes it easier to see whether the effect fits your work before spending more of your allowance.",
+      "heading": "How to try it in a small creative project"
+    },
+    {
+      "text": "The limitation is the source material. This model creates audio from text; it cannot accept an existing recording to clean up background noise, reproduce a reference clip or edit its contents. It also does not clone voices. OpenAI makes a distinction between instrumental accompaniment for a project and creating a standalone song. Vocal music, lyrics and imitation of a named musician are outside the supported feature.\n\nFor a person who already has a recorded interview, an audio editor remains the better tool for removing noise or cutting pauses. The new capability is also not exposed through the API, so it cannot be treated as a drop-in service for a separate production application. We would first use it for the missing effect in an otherwise finished small project. Keep a version of the work without the generated sound as a fallback. That lets you judge whether it saves time compared with assembling separately recorded or licensed audio.",
+      "heading": "When a separate audio tool still makes sense"
+    }
+  ],
+  "kind": "story",
+  "lede": "On 23 December, OpenAI announced a new sound generation model for ChatGPT and Codex. Paid users can now describe audio for a creative project and have it generated there, with control over its timing and layers.",
+  "slug": "chatgpt-codex-stereo-sound-generation",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Paid ChatGPT plans, starting with Go; availability is global according to OpenAI"
+    },
+    {
+      "label": "Price",
+      "value": "Included subject to plan limits; Plus is $20/month; local prices vary"
+    },
+    {
+      "label": "Where to use it",
+      "value": "ChatGPT web and desktop, and Codex"
+    },
+    {
+      "label": "Output",
+      "value": "Stereo audio for effects, ambience, instrumental soundtracks and scripted speech"
+    },
+    {
+      "label": "ChatGPT mode",
+      "value": "Work with higher reasoning; unavailable in Instant"
+    },
+    {
+      "label": "API and free plan",
+      "value": "Neither supports this new sound generation feature"
+    }
+  ],
+  "title": "ChatGPT and Codex add stereo sound generation to paid plans",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "OpenAI announced the new sound model for ChatGPT and Codex on 23 December 2026.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The system card states that paid-plan access starts with ChatGPT Go.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The help article describes global web and desktop availability for eligible paid ChatGPT users, excluding Instant.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The model produces new audio from text and does not edit recordings or clone voices.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The sound generation capability is not available through the API.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The ChatGPT Plus subscription is listed at $20 per month.",
+      "source": 2,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Your silent animation can now get its own sound.",
+    "long": "For a short video, the missing ingredient is sometimes a sound effect, not another visual. OpenAI has added new stereo audio generation to ChatGPT and Codex for eligible paid accounts starting with Go. It makes audio from written directions for creative projects. Use Work with higher reasoning in ChatGPT; Instant and the API do not support the feature. Existing audio editing and voice cloning are also outside its scope.",
+    "take": "For a small unfinished animation, we would try one precisely timed effect before moving the project into a separate audio editor.",
+    "short": "ChatGPT and Codex now offer stereo audio generation on paid plans. Describe effects, ambience or scripted narration for a project. ChatGPT requires Work with higher reasoning.",
+    "hashtags": [
+      "ChatGPT",
+      "Codex",
+      "AudioGeneration",
+      "VideoEditing"
+    ],
+    "keyFacts": [
+      "Sound model announcement: 23 December 2026",
+      "ChatGPT Go and higher paid plans",
+      "Plus: $20 per month",
+      "Stereo generation from written directions",
+      "No API access or voice cloning"
+    ],
+    "priority": 5,
+    "voiceover": "Your silent animation can now get its own sound. ChatGPT and Codex can generate stereo audio from text on paid plans. Start with one effect and check the timing."
+  },
+  "sources": [
+    {
+      "url": "https://deploymentsafety.openai.com/sound",
+      "date": "2026-12-23",
+      "title": "Sound System Card",
+      "publisher": "OpenAI"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "date": "2026-12-23",
+      "title": "Generating sound in ChatGPT and Codex",
+      "publisher": "OpenAI"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "date": "2026-12-22",
+      "title": "What is ChatGPT Plus?",
+      "publisher": "OpenAI"
+    },
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-go/",
+      "date": "2026-01-16",
+      "title": "Introducing ChatGPT Go, now available worldwide",
+      "publisher": "OpenAI"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go",
+      "date": "2026-12-17",
+      "title": "ChatGPT Go subscription help",
+      "publisher": "OpenAI"
+    },
+    {
+      "url": "https://chatgpt.com/pricing/",
+      "date": "2026-12-24",
+      "title": "ChatGPT plans and pricing",
+      "publisher": "OpenAI"
+    }
+  ],
+  "eventDate": "2026-12-23",
+  "titleAccent": "stereo sound generation",
+  "buildersNote": "If you already pay for ChatGPT, open Work with higher reasoning on the web or desktop and ask for one short sound effect in a fictional animation. Check how precisely it lands and how much usage remains before using it for a larger project.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-24T11:07:24Z"
+}
