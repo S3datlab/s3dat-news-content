@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-24T11:05:43Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-24T11:09:27Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Kiro offers 10,000 bonus coding credits to users who upgrade by 31 December
-- Address: https://news.s3dat.com/stories/kiro-holiday-10000-bonus-credits
+- Piece: ChatGPT and Codex add stereo sound generation to paid plans
+- Address: https://news.s3dat.com/stories/chatgpt-codex-stereo-sound-generation
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-24T11:09:27Z | published | ChatGPT and Codex add stereo sound generation to paid plans |
 | 2026-12-24T11:05:43Z | published | Kiro offers 10,000 bonus coding credits to users who upgrade by 31 December |
 | 2026-12-24T06:04:12Z | published | Google Vids offers up to 25 free video generations until 31 January |
 | 2026-12-23T21:17:22Z | published | Claude adds 3D modeling and print exports to paid plans |
