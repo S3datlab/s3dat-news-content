@@ -1,0 +1,153 @@
+{
+  "dek": "Cognition's holiday offer lets new and free-plan Devin users connect an eligible ChatGPT plan and try cloud coding agents without paying for a Devin subscription.",
+  "body": [
+    {
+      "text": "Devin is a software agent that can work on a repository from a cloud computer. It can inspect files, make changes, run tests and prepare a pull request for review. That makes it useful when you want work to continue without keeping your editor or laptop open. The offer includes access to Devin Bots, which can divide a goal into several agent sessions. A solo developer could ask a bot to investigate a flaky test while a separate session prepares a small documentation change. The cloud credit pays for the Devin side of this arrangement, not a new supply of GPT model tokens. Cognition describes the package as up to the amount of usage available on its Max plan. Its pricing card identifies the actual credit as $200 and specifies a standard Linux machine.",
+      "heading": "What the credit actually buys"
+    },
+    {
+      "text": "Cognition's announcement specifically targets people on Devin's Free tier, including those who are opening an account for the first time. The offer is separate from ordinary token sharing on a paid Devin account. Devin's documentation lists ChatGPT Go, Plus and Pro as supported personal subscriptions, with Business also supported if a global administrator permits sharing. ChatGPT Free and Enterprise are not supported by the documented sharing mechanism. The promotional pricing card requires a connected GitHub account and says a payment card is unnecessary. The announcement does not publish a country list or a precise hour of expiration. Check the offer in your own account before making plans around it. Do not buy a paid Devin plan just to attempt this promotion.",
+      "heading": "Who can claim it"
+    },
+    {
+      "text": "Visit the redemption page linked in Cognition's announcement. If you already have Devin Free, sign in with your existing account and connect ChatGPT; if you are new, Cognition directs you to use ChatGPT sign-in during onboarding. Review the authorization and link GitHub when requested. Check that the promotion is available and the credit has actually appeared before launching any work. Devin's regular sharing instructions identify the Connections settings and a switch named Use your ChatGPT plan. Its cloud mode picker also indicates when the subscription is being used. Start with a small, disposable repository or a narrow GitHub permission grant wherever the integration allows it. Inspect any proposed code changes before merging. The 30-day window starts upon redemption, so choose a period in which you can use it, without missing the January 3 deadline.",
+      "heading": "How to get started"
+    },
+    {
+      "text": "The regular individual Devin Pro plan costs $20 a month, while Max costs $200 and includes Bots. The Free plan has a small allowance for agentic coding and fewer available models. During this promotion, you can try a cloud agent and its task coordination without adding a paid Devin plan. If you already code in Codex through ChatGPT, however, this does not give you a second independent GPT allowance. Its value is the separate execution environment and the way Devin manages jobs, not unlimited model access. The published billing guide says cloud machine time still uses Devin usage, and non-GPT models, priority variants and sessions outside your ownership have separate billing rules. If a cloud session stops because the linked ChatGPT limit is exhausted, the guide says to resume when that allowance is available again. A $200 credit therefore does not translate into a fixed number of hours, tasks or successful changes.",
+      "heading": "How it compares with your existing coding tools"
+    }
+  ],
+  "kind": "story",
+  "lede": "On December 23, Cognition announced a holiday offer giving eligible ChatGPT subscribers up to $200 in Devin Cloud credits for 30 days. New and existing Devin Free users can claim it through January 3, without a payment card. Model requests still consume their existing ChatGPT allowance.",
+  "slug": "devin-chatgpt-200-cloud-credit-holiday",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "New or Devin Free users with an eligible ChatGPT subscription and connected GitHub"
+    },
+    {
+      "label": "Price",
+      "value": "$0 for Devin during the offer; eligible ChatGPT subscription required"
+    },
+    {
+      "label": "Cloud credit",
+      "value": "$200 for 30 days from redemption"
+    },
+    {
+      "label": "Ends",
+      "value": "3 January 2027 to redeem"
+    },
+    {
+      "label": "Regular Devin Max",
+      "value": "$200 per month"
+    },
+    {
+      "label": "Included",
+      "value": "Devin Bots and a standard Linux cloud machine"
+    }
+  ],
+  "title": "Devin offers $200 in cloud credits to ChatGPT subscribers for 30 days",
+  "topic": "agents",
+  "claims": [
+    {
+      "text": "The holiday redemption deadline is January 3, 2027, with 30 days of usage from redemption.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The promotional pricing card lists $200 in cloud credit, no card requirement, Devin Bots and connected GitHub.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The announcement targets Devin Free users and new sign-ups via ChatGPT.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "Eligible GPT requests use ChatGPT allowance; cloud machine time still uses Devin usage.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "Standard Devin Pro and Max cost $20 and $200 per month respectively.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The announcement does not establish country-specific availability.",
+      "status": "unclear"
+    }
+  ],
+  "social": {
+    "hook": "Your cloud coding bill could be covered for a month.",
+    "long": "A separate coding computer is the real attraction of this holiday offer. Cognition is offering new and existing Devin Free users $200 in cloud credits and access to Devin Bots for 30 days after redemption. Connect an eligible ChatGPT subscription and GitHub, then confirm the offer is active. No payment card is required by the promotional pricing card. This is not a new GPT usage pool: model requests still draw from your ChatGPT subscription. Redeem by January 3 and try a small coding task first.",
+    "take": "For developers already paying for ChatGPT, we see the strongest value in testing Devin's cloud execution and task coordination before paying for another subscription.",
+    "short": "Devin offers $200 in cloud credits for 30 days to eligible ChatGPT subscribers. Claim by Jan 3. GPT model usage still draws from your own ChatGPT allowance.",
+    "hashtags": [
+      "Devin",
+      "ChatGPT",
+      "CodingAgents",
+      "SoftwareDevelopment"
+    ],
+    "keyFacts": [
+      "$200 in Devin Cloud credits",
+      "30 days from redemption",
+      "Claim by January 3, 2027",
+      "Eligible ChatGPT plan required",
+      "GitHub connection required"
+    ],
+    "priority": 5,
+    "voiceover": "Your cloud coding bill could be covered for a month. Devin offers two hundred dollars in credits to eligible ChatGPT subscribers who redeem by January third, while model use draws from their own allowance."
+  },
+  "sources": [
+    {
+      "url": "https://www.nitter.cf/cognition/status/2135827449904861296",
+      "date": "2026-12-23",
+      "title": "Cognition holiday Devin offer (archived company announcement)",
+      "publisher": "Cognition"
+    },
+    {
+      "url": "https://devin.ai/pricing",
+      "date": "2026-12-24",
+      "title": "Plans and pricing",
+      "publisher": "Devin"
+    },
+    {
+      "url": "https://docs.devin.ai/admin/billing/chatgpt",
+      "date": "2026-12-24",
+      "title": "Use your ChatGPT plan in Devin",
+      "publisher": "Devin Docs"
+    },
+    {
+      "url": "https://www.nitter.cf/cognition/status/2135827452404343230",
+      "date": "2026-12-23",
+      "title": "Cognition's redemption instructions (archived company post)",
+      "publisher": "Cognition"
+    },
+    {
+      "url": "https://devin.ai/bots",
+      "date": "2026-12-24",
+      "title": "Devin Bots",
+      "publisher": "Devin"
+    },
+    {
+      "url": "https://app.devin.ai/chatgpt",
+      "date": "2026-12-23",
+      "title": "Offer redemption",
+      "publisher": "Devin"
+    }
+  ],
+  "eventDate": "2026-12-23",
+  "titleAccent": "$200 in cloud credits",
+  "buildersNote": "Open the Devin redemption page by January 3, verify your account and available credit, then choose one small task with a testable outcome. Check both usage balances and review the result before committing to another subscription.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-24T15:03:32Z"
+}
