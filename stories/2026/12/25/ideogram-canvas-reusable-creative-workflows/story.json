@@ -1,0 +1,150 @@
+{
+  "dek": "The visual workspace links prompts, images, video and 3D tools so creators can save a production process, change its inputs and pay for the generations they run.",
+  "body": [
+    {
+      "text": "A conventional image generator turns a prompt into a collection of pictures. If you want to put each picture on several backgrounds, translate its copy and animate the best result, you normally have to carry files and instructions between tools. Canvas gives those operations a place on one visual board. Each step is represented by a node, which can contain an input, a description or a generation tool. Connect steps so one result becomes the input of another. For instance, a small shop could start with a product photograph, create several advertisements, adapt them to different placements and animate a selected version. When the next product arrives, it can replace the source photograph instead of reconstructing the process. Canvas saves the connected steps and allows individual sections to be executed again. That is different from sending a fresh prompt to a model and hoping it remembers how the last campaign was made.",
+      "heading": "Save the method, not only the image"
+    },
+    {
+      "text": "Open the Canvas page and look at the examples in the community workflows section. Browsing those demonstrations does not use credits. Choose one of the example boards, open it in Canvas, and duplicate it into your own workspace. Alternatively, start with a simple input and a generation step, then attach a video step to the image output. Pick a model that is available to your account, enter the description and open the Run menu to inspect the estimated charge. Execute one step first. You can run the steps leading to a selected node to check the intermediate output, or execute the later steps after changing an input. The Grid view lets you compare results while the Focus view offers a closer view and earlier versions. A new personal account can browse free, but normally needs purchased credits to generate; certain older accounts and creator badge holders retain limited free credits.",
+      "heading": "Begin with one inexpensive experiment"
+    },
+    {
+      "text": "Ideogram lists prepaid packs beginning at $10 before taxes, with each credit priced at one US cent. Its regular monthly Plus subscription is $20 with 2,400 credits, Pro is $60 with 7,500, and Max is $125 with 16,000. Buying a credit pack does not commit a creator to monthly renewal. Canvas lists a medium-quality 2K text-to-image generation with Ideogram 4.6 at six credits. The published rate for a five-second 720p Muse Video 2 clip with sound is 40 credits, assuming text input. For a simple illustrative calculation, twelve images at six credits each cost 72 credits, or $0.72 at the pack rate. Three independent five-second clips at 40 credits each add $1.20. A real workflow may use different rates because reference inputs, extra outputs, resolution and other tools change the price. Estimates in the Run menu are more useful than counting the number of connected steps alone.",
+      "heading": "What a batch actually costs"
+    },
+    {
+      "text": "Batch mode can apply every prompt to every image. Four source images and six prompts therefore create 24 combinations before you account for any extra output choices or later steps. That is helpful when localizing product advertisements, but can also multiply the bill before you notice. Start with a small batch, compare the results and only then expand. If a color variation produces the wrong product shape, change that step without repeating unrelated generations. Personal workspaces do not offer the same sharing controls as team workspaces, where members can be granted viewing or editing access. Also check the visibility of your generated content before loading client material. Ideogram's billing documentation describes pay-as-you-go and free-credit image generations as public, whereas its paid subscription plans include private image generation. The launch material does not give a specific list of countries with Canvas access; confirm account and model availability before buying credits. The tool is useful for repeatable work, but still calls for a human check of product details, translated text and final composition.",
+      "heading": "The catch with running every combination"
+    }
+  ],
+  "kind": "story",
+  "lede": "Ideogram announced its new Canvas workspace on December 23, connecting image, text, video and 3D models into reusable production flows. Individual creators can start with a prepaid credit pack instead of a monthly subscription, while teams can share a workflow.",
+  "slug": "ideogram-canvas-reusable-creative-workflows",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Individual and team Ideogram accounts with eligible credits and model access."
+    },
+    {
+      "label": "Price",
+      "value": "Credit packs from $10 at $0.01 per credit; Plus $20/month before tax."
+    },
+    {
+      "label": "Sample image price",
+      "value": "Ideogram 4.6 medium quality, 1K or 2K: 6 credits per text-to-image output."
+    },
+    {
+      "label": "Sample video price",
+      "value": "Muse Video 2, 720p with sound: 40 credits per 5-second text-to-video clip."
+    },
+    {
+      "label": "Batch mode",
+      "value": "Combine multiple images and prompts; estimate selected steps before a run."
+    }
+  ],
+  "title": "Ideogram Canvas connects AI models into reusable creative workflows from $10",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Canvas connects prompts and media inputs to generation steps for saved creative workflows.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Canvas supports rerunning selected steps and combining batches of images and prompts.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Personal pay-as-you-go credit purchases start at $10 with credits valued at one US cent.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Canvas lists a five-second 720p Muse Video 2 generation with audio at 40 credits for text input.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Personal workspace sharing is unavailable; team workspaces can assign viewing and editing permissions.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "New accounts without creator badges start without a free generation-credit allowance.",
+      "source": 2,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "One workflow can make a whole set of ads.",
+    "long": "A product campaign often needs more than one image generator. Ideogram Canvas lets you connect prompts, images, video and 3D tools into a saved board, then reuse the setup with different inputs. Prepaid credits start at $10, and individual runs display estimates. Test one inexpensive generation before multiplying it across every prompt and image. New accounts generally have no free generation credits, and account visibility settings matter if you work with confidential assets.",
+    "take": "The clear winner here is repeatability. We favor starting with a single cheap generation and expanding only once the output and cost are understood.",
+    "short": "Ideogram Canvas connects text, images, video and 3D in workflows you can save and rerun. Prepaid packs start at $10; check costs before batch generation.",
+    "hashtags": [
+      "Ideogram",
+      "CreativeWorkflow",
+      "GenerativeDesign",
+      "VideoCreation"
+    ],
+    "keyFacts": [
+      "$10 starting credit pack",
+      "$0.01 per prepaid credit",
+      "6 credits for a sample 2K image",
+      "40 credits for a sample 5-second video",
+      "Reuse individual steps or complete boards"
+    ],
+    "priority": 2,
+    "voiceover": "One workflow can make a whole set of ads. Ideogram Canvas connects creative models into reusable steps, with prepaid credits starting at ten dollars and estimates before each run."
+  },
+  "sources": [
+    {
+      "url": "https://ideogram.ai/tools/canvas/",
+      "date": "2026-12-24",
+      "title": "Canvas workflow workspace and model rates",
+      "publisher": "Ideogram"
+    },
+    {
+      "url": "https://ideogram.ai/pricing/",
+      "date": "2026-12-25",
+      "title": "Ideogram pricing and credit packs",
+      "publisher": "Ideogram"
+    },
+    {
+      "url": "https://docs.ideogram.ai/plans-and-billing/available-plans",
+      "date": "2026-12-20",
+      "title": "Plans and Credits",
+      "publisher": "Ideogram"
+    },
+    {
+      "url": "https://docs.ideogram.ai/quick-start-guide",
+      "date": "2026-12-25",
+      "title": "Getting started with Ideogram",
+      "publisher": "Ideogram"
+    },
+    {
+      "url": "https://x.com/ideogram_ai/status/2135828440565662108",
+      "date": "2026-12-23",
+      "title": "Ideogram Canvas launch, December 23",
+      "publisher": "Ideogram"
+    },
+    {
+      "url": "https://dailycited.com/d/2026-12-23/",
+      "date": "2026-12-23",
+      "title": "December 23 AI announcements",
+      "publisher": "DailyCited"
+    }
+  ],
+  "eventDate": "2026-12-23",
+  "titleAccent": "reusable creative workflows",
+  "buildersNote": "Preview the community workflows at ideogram.ai/tools/canvas, choose a single image step and check its estimate before committing to a credit pack. Start with a public-safe sample, then scale only after the result and cost fit your job.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-25T06:22:27Z"
+}

@@ -1,0 +1,41 @@
+{
+  "engine": 2,
+  "template": "portrait",
+  "headline": [
+    "IDEOGRAM CANVAS",
+    "REUSE AI WORKFLOWS"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Ideogram",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 229696,
+  "sources": {
+    "logo-1.png": "generated",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "$10",
+    "label": "prepaid credits from"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
