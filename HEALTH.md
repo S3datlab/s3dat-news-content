@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-25T06:24:30Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-25T11:20:13Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Ideogram Canvas connects AI models into reusable creative workflows from $10
-- Address: https://news.s3dat.com/stories/ideogram-canvas-reusable-creative-workflows
+- Piece: Picsart launches Firegoat Turbo for 15-second videos from 15 credits
+- Address: https://news.s3dat.com/stories/picsart-firegoat-turbo-video-credits
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-25T11:20:13Z | published | Picsart launches Firegoat Turbo for 15-second videos from 15 credits |
 | 2026-12-25T06:24:30Z | published | Ideogram Canvas connects AI models into reusable creative workflows from $10 |
 | 2026-12-25T06:19:56Z | published | Google Antigravity resets Gemini quota without moving the weekly refresh |
 | 2026-12-24T15:06:06Z | published | Devin offers $200 in cloud credits to ChatGPT subscribers for 30 days |
