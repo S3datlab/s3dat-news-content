@@ -1,0 +1,41 @@
+{
+  "engine": 2,
+  "template": "cutout",
+  "headline": [
+    "FIREGOAT TURBO",
+    "15 CREDITS",
+    "15-SECOND DRAFT"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Picsart",
+      "icon": "picsart"
+    }
+  ],
+  "mood": "up",
+  "seed": 259281,
+  "sources": {
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "15s",
+    "label": "768p draft with sound"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}

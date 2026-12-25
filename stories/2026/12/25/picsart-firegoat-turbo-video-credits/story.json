@@ -1,0 +1,150 @@
+{
+  "dek": "The new video model generates picture and sound together, with a less expensive Turbo version that lets creators test several takes before committing to a final render.",
+  "body": [
+    {
+      "text": "Picsart is adding its own video model to the collection of tools already available in AI Playground. Regular Firegoat 1.0 is designed for the final shot, while Firegoat 1.0 Turbo uses fewer rendering steps. Both accept a written description or visual and audio references. You can supply a starting image and an ending image to guide how the action develops between them. Clips can be five to fifteen seconds long, and their sound is generated along with the picture. For example, a seller could start with a photograph of an unopened box and end on the product sitting beside it. The model attempts to invent the movement that connects those images. It cannot guarantee that every detail will stay identical across the clip, so inspect the result before using it in a product advertisement.",
+      "heading": "Two models for two stages of a shoot"
+    },
+    {
+      "text": "The launch rate table gives both versions a rate of one credit per second at 480p. At 768p, Turbo costs one credit per second and the regular version costs two. At 1080p, those rates rise to two and four respectively. Thus a full fifteen-second clip at 1080p takes 30 credits in Turbo or 60 in Firegoat 1.0. There is no separate audio charge listed for those rates. Consider a workflow with two ten-second Turbo drafts at 768p and one ten-second standard render at 1080p. If you generate all three clips once, the total is 60 credits. Three ten-second standard renders at 1080p would cost 120. The lower bill is useful only if the cheaper drafts help you find a shot worth finishing. Both versions cost the same at 480p, and re-running a prompt does not reproduce the same motion exactly.",
+      "heading": "What fifteen seconds costs"
+    },
+    {
+      "text": "Open Picsart AI Playground in a browser, switch to video and select Firegoat 1.0 Turbo. Set a five-second length and choose a ratio that matches where your video will appear. A vertical 9:16 clip can fit a product reel, for example. Describe the subject, the action, one camera movement and the sound you want. Alternatively, supply an image that you are authorized to use. Review the available resolution and the quoted credit cost before starting. Leave prompt expansion on for a brief description, or switch it off if you want the model to work from your own detailed instructions. Once the draft arrives, check the object shape, the timing and the sound. Keep the best prompt and settings, then try the regular version if the shot needs more detail. The two versions support the same basic types of input, so you can reuse that brief.",
+      "heading": "Try a single shot before starting a series"
+    },
+    {
+      "text": "Picsart lists a Pro plan with 500 credits per month in its integration pricing guide, and offers larger credit allocations on Ultra. Its US-dollar web pricing advertises Pro at $7.35 per month when billed annually during the current sale; local checkout prices and renewal terms must be checked separately. At the ordinary rates, 500 credits would cover sixteen fifteen-second 1080p Turbo clips, with 20 credits left, if nothing else uses the balance. Both rates and availability depend on the selected settings and account. Browse examples and preview the model settings before paying, and check whether your account has available credits; no general free Firegoat allowance is promised here. Picsart also advertises a temporary unlimited-generation benefit, but the holiday terms and model page describe different eligibility and timing. Confirm the actual entitlement in your account before buying or upgrading solely for that benefit. For short clips, compare the credits you really spend on accepted footage instead of counting every draft as finished work.",
+      "heading": "The subscription and credit limits matter"
+    }
+  ],
+  "kind": "story",
+  "lede": "On December 23, Picsart introduced its Firegoat 1.0 video models for creating short clips with sound. The Turbo variant makes a 15-second clip at 768p for 15 credits, giving creators a way to budget for several attempts.",
+  "slug": "picsart-firegoat-turbo-video-credits",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Picsart web users with an eligible account and sufficient generation credits."
+    },
+    {
+      "label": "Price",
+      "value": "Turbo: 1 credit/second at 768p; 2 at 1080p. Standard: 2 and 4 credits/second."
+    },
+    {
+      "label": "Video length",
+      "value": "5 to 15 seconds, including generated audio."
+    },
+    {
+      "label": "Example plan",
+      "value": "Pro: 500 monthly credits; USD annual pricing varies with promotion and location."
+    },
+    {
+      "label": "Inputs",
+      "value": "Text, start and end frames, or image, video and audio references."
+    }
+  ],
+  "title": "Picsart launches Firegoat Turbo for 15-second videos from 15 credits",
+  "topic": "models",
+  "claims": [
+    {
+      "text": "Firegoat 1.0 and Turbo generate five-to-fifteen-second clips with sound.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Turbo uses one credit per second at 768p and two at 1080p.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Regular Firegoat uses four credits per second at 1080p.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Pro is listed with 500 monthly credits in Picsart's integration pricing guide.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "Picsart's product page lists text and start or end frames as input options.",
+      "source": 3,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Fifteen credits can buy a full video draft.",
+    "long": "A short video rarely works on the first attempt. Picsart introduced Firegoat 1.0 and Firegoat 1.0 Turbo, two models that generate five-to-fifteen-second clips with sound. The Turbo version costs 15 credits for a fifteen-second clip at 768p and 30 at 1080p. Standard Firegoat costs 60 credits for fifteen seconds at 1080p. Start with a less expensive draft, judge the movement and sound, then choose whether a final render is worth the remaining credits. Existing plan credits and local checkout terms still matter.",
+    "take": "The real saving comes from testing the scene before paying for the final render. We recommend comparing the two versions on one short shot before building an entire production around either.",
+    "short": "Firegoat Turbo generates fifteen-second video drafts with sound for 15 credits at 768p, or 30 at 1080p. Standard Firegoat costs twice as much at those resolutions.",
+    "hashtags": [
+      "Picsart",
+      "Firegoat",
+      "VideoGeneration",
+      "CreativeWorkflow"
+    ],
+    "keyFacts": [
+      "15 credits for a 15-second Turbo draft at 768p",
+      "30 credits for a 15-second Turbo clip at 1080p",
+      "60 credits for standard Firegoat at 1080p for 15 seconds",
+      "Sound is included in each generated clip"
+    ],
+    "priority": 3,
+    "voiceover": "Fifteen credits can buy a full video draft. Picsart's new Firegoat Turbo makes fifteen-second clips with sound at seven hundred sixty-eight p, leaving more credits for a higher-resolution final take."
+  },
+  "sources": [
+    {
+      "url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+      "date": "2026-12-23",
+      "title": "Introducing Firegoat 1.0",
+      "publisher": "Picsart"
+    },
+    {
+      "url": "https://picsart.com/blog/make-fast-and-cheap-ai-videos-with-firegoat/",
+      "date": "2026-12-25",
+      "title": "Firegoat credit costs and draft workflow",
+      "publisher": "Picsart"
+    },
+    {
+      "url": "https://picsart.com/mcp/plan/",
+      "date": "2026-12-25",
+      "title": "Picsart plans and model credit rates",
+      "publisher": "Picsart"
+    },
+    {
+      "url": "https://picsart.com/ai-models/firegoat/",
+      "date": "2026-12-23",
+      "title": "Firegoat model page and available formats",
+      "publisher": "Picsart"
+    },
+    {
+      "url": "https://picsart.com/pricing/",
+      "date": "2026-12-25",
+      "title": "Web subscription pricing",
+      "publisher": "Picsart"
+    },
+    {
+      "url": "https://picsart.com/holiday-sale-terms/",
+      "date": "2026-12-23",
+      "title": "Holiday sale promotion terms",
+      "publisher": "Picsart"
+    },
+    {
+      "url": "https://support.picsart.com/hc/en-us/articles/39564504272413-Plans-and-credits-for-Picsart-apps-and-integrations",
+      "date": "2026-12-09",
+      "title": "Plans and credits for Picsart apps and integrations",
+      "publisher": "Picsart"
+    }
+  ],
+  "eventDate": "2026-12-23",
+  "titleAccent": "15 credits",
+  "buildersNote": "Open Firegoat Turbo in Picsart AI Playground and inspect the quote for a five-second 768p test. If you have credits, run one sample with an authorized photo before committing to a longer sequence. Check the terms at checkout before any upgrade.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-25T11:17:39Z"
+}
