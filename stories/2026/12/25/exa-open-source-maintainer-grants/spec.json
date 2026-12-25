@@ -1,0 +1,42 @@
+{
+  "engine": 2,
+  "template": "collage",
+  "headline": [
+    "OPEN-SOURCE GRANTS",
+    "UP TO $10,000",
+    "IN MONTHLY CREDITS"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Exa",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 322040,
+  "sources": {
+    "logo-1.png": "https://exa.ai/apple-touch-icon.png?v=2026-12-01",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "$10,000",
+    "label": "max monthly API credits"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}

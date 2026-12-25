@@ -1,0 +1,153 @@
+{
+  "dek": "Maintainers of public GitHub projects can apply for web search credits and, in selected cases, a separate cash grant without a minimum star count.",
+  "body": [
+    {
+      "text": "Exa sells web retrieval tools that can supply an assistant with recent information and fetch the source pages behind its answers. A maintainer could use them in a volunteer-built research assistant, a documentation browser or a command-line coding tool. The sponsorship reduces the cost of trying that work at a useful scale. It is available to authorized individual maintainers as well as people representing an organization. Your repository needs to be public and carry a license approved by the Open Source Initiative. A source tree that is simply visible on GitHub will not necessarily qualify. Exa excludes forks, archived projects and disabled repositories. It sets no minimum number of stars or commits, but reviewers consider the project's size, development activity and growth. A cash award is a separate discretionary decision. Receiving search credits does not mean you will also receive money.",
+      "heading": "A search budget for projects without a company"
+    },
+    {
+      "text": "A personal Exa Starter account already includes ten dollars of monthly credit and a ten-dollar signup bonus, without requiring a payment method. The provider estimates the monthly free allowance covers around 2,500 Lite searches. Paid search starts at four dollars per thousand requests. At that starting rate, a hypothetical $100 sponsorship could cover 25,000 searches before additional charges for other services. That is a useful way to plan a small pilot without assuming the maximum award. For example, a documentation assistant can first search for relevant pages and then retrieve the relevant passages to support an answer. Exa's pricing lists separate rates for products such as its research agent and page content retrieval, so a full research task may cost more than a basic search. The grant is a credit against Exa services on the approved account, not a cash balance or a subscription to another model provider.",
+      "heading": "How far the credits could go"
+    },
+    {
+      "text": "Open the Exa for Open Source page and sign in to an Exa account. Choose the team that should receive credits. In the application, enter your name, your role, the repository address and how you would spend the support. You can apply in your own name if you are authorized to maintain a project with no sponsoring entity. Explain a concrete feature or experiment and estimate how many users or searches it could serve. You also need to say whether you intend to integrate Exa, although its program terms allow credits to be used for other eligible Exa API work. Read those terms before submitting. Exa reviews applications and emails successful applicants with the allocation. The sponsorship page does not give a fixed application deadline or a country-by-country eligibility list. Check the applicable service terms and local availability, particularly for any cash payment.",
+      "heading": "Apply with a small, specific plan"
+    },
+    {
+      "text": "Do not treat a credit award as an ongoing hosting budget. The program's legal terms specify an expiry one month after issuance, even though the overview describes a reset at the start of the month. Use the expiry shown for your actual award and do not assume another one will follow. The terms also warn that paid requests beyond your allowance may generate charges if billing is enabled. Keep an eye on usage, avoid automatic spending you have not planned and design an alternative retrieval option for your users. Sponsors must acknowledge Exa in their main project README with its supplied link and disclose the sponsored credits in related endorsements. The terms call for recommending Exa as a default when appropriate and honestly supported by experience, while leaving maintainers in control of configuration and users free to choose alternatives. The project's existing license and ownership remain intact. That is a meaningful commitment to review before accepting the support.",
+      "heading": "What changes if the grant ends"
+    }
+  ],
+  "kind": "story",
+  "lede": "On December 23, Exa announced a sponsorship program for open-source maintainers with a total budget of $1 million in API credits and $200,000 in cash. An approved project can receive up to $10,000 in credits in a month, with separate cash awards of up to $1,000 for selected projects.",
+  "slug": "exa-open-source-maintainer-grants",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Authorized maintainers of eligible public GitHub repositories with an OSI-approved license."
+    },
+    {
+      "label": "Price",
+      "value": "Free to apply; Exa Starter also offers $10 in monthly credits plus a $10 signup bonus."
+    },
+    {
+      "label": "Credit grant",
+      "value": "Up to $10,000 per project per month, subject to renewal and review."
+    },
+    {
+      "label": "Cash grant",
+      "value": "Up to $1,000 per project per month for selected projects; not automatic."
+    },
+    {
+      "label": "Credit validity",
+      "value": "One month from issue under the program terms; unused grants do not roll over."
+    },
+    {
+      "label": "Applications",
+      "value": "Open now; no fixed closing date published."
+    }
+  ],
+  "title": "Exa opens grants of up to $10,000 in monthly credits for open-source projects",
+  "topic": "dev-tools",
+  "claims": [
+    {
+      "text": "The program offers up to $10,000 in Exa API credits per project per month.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Some projects can receive up to $1,000 in monthly cash, separately from credits.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Eligible public repositories need an OSI-approved license and have no minimum star count.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Individual awards expire one month after issue and monthly renewal is not guaranteed.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Exa offers a free Starter plan with $10 in monthly credits and a $10 bonus.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The program requires sponsor acknowledgment in the project's main README.",
+      "source": 1,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Small open-source projects can apply for search funding.",
+    "long": "An open-source project may have committed maintainers and almost no budget for search requests. Exa's new sponsorship program lets eligible public GitHub projects apply for monthly API credits worth up to $10,000. Selected projects may also get a separate cash grant of up to $1,000 per month. The program has no minimum star count. Credits expire a month after issue under the terms, and sponsored projects must acknowledge Exa in their README.",
+    "take": "For maintainers testing a search-based feature, we would measure costs on the free plan first and request a realistic grant, without building around an assumed renewal.",
+    "short": "Exa is accepting applications from open-source maintainers for up to $10,000 in monthly search credits and separate cash grants. Awards require approval, and renewal is not guaranteed.",
+    "hashtags": [
+      "OpenSource",
+      "Exa",
+      "GitHub",
+      "DeveloperTools"
+    ],
+    "keyFacts": [
+      "Up to $10,000 per month in Exa API credits",
+      "Up to $1,000 per month in separate cash grants",
+      "No minimum GitHub star count",
+      "Credit validity is one month under the terms"
+    ],
+    "priority": 4,
+    "voiceover": "Small open-source projects can apply for search funding. Exa offers approved maintainers up to ten thousand dollars in monthly API credits, with separate cash grants for selected projects and no minimum star count."
+  },
+  "sources": [
+    {
+      "url": "https://exa.ai/oss",
+      "date": "2026-12-23",
+      "title": "Exa for Open Source application",
+      "publisher": "Exa"
+    },
+    {
+      "url": "https://exa.ai/oss/terms",
+      "date": "2026-12-25",
+      "title": "Exa for Open Source Program Terms",
+      "publisher": "Exa"
+    },
+    {
+      "url": "https://exa.ai/pricing/",
+      "date": "2026-12-25",
+      "title": "API plans and standard search prices",
+      "publisher": "Exa"
+    },
+    {
+      "url": "https://exa.ai/docs/get-started/exa-mcp",
+      "date": "2026-12-25",
+      "title": "Adding Exa search to compatible assistants",
+      "publisher": "Exa"
+    },
+    {
+      "url": "https://teapawt.net/ExaAILabs/status/2135805786194686141",
+      "date": "2026-12-23",
+      "title": "Company announcement on December 23",
+      "publisher": "Exa via Teapawt"
+    },
+    {
+      "url": "https://that.promo/exa-for-open-source",
+      "date": "2026-12-23",
+      "title": "Exa grant announcement and application record",
+      "publisher": "that.promo"
+    }
+  ],
+  "eventDate": "2026-12-23",
+  "titleAccent": "up to $10,000",
+  "buildersNote": "Start with the free Starter allowance to measure real search costs. If you maintain an eligible public project, open Exa for Open Source, prepare your repository link and a short usage estimate, then apply when ready. Review the sponsor disclosure and credit expiry terms first.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-25T15:17:44Z"
+}
