@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-25T06:19:56Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-25T06:24:30Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Google Antigravity resets Gemini quota without moving the weekly refresh
-- Address: https://news.s3dat.com/stories/google-antigravity-gemini-holiday-quota-reset
+- Piece: Ideogram Canvas connects AI models into reusable creative workflows from $10
+- Address: https://news.s3dat.com/stories/ideogram-canvas-reusable-creative-workflows
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-25T06:24:30Z | published | Ideogram Canvas connects AI models into reusable creative workflows from $10 |
 | 2026-12-25T06:19:56Z | published | Google Antigravity resets Gemini quota without moving the weekly refresh |
 | 2026-12-24T15:06:06Z | published | Devin offers $200 in cloud credits to ChatGPT subscribers for 30 days |
 | 2026-12-24T11:09:27Z | published | ChatGPT and Codex add stereo sound generation to paid plans |
