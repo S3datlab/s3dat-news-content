@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-25T11:20:13Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-25T15:19:48Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Picsart launches Firegoat Turbo for 15-second videos from 15 credits
-- Address: https://news.s3dat.com/stories/picsart-firegoat-turbo-video-credits
+- Piece: Exa opens grants of up to $10,000 in monthly credits for open-source projects
+- Address: https://news.s3dat.com/stories/exa-open-source-maintainer-grants
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-25T15:19:48Z | published | Exa opens grants of up to $10,000 in monthly credits for open-source projects |
 | 2026-12-25T11:20:13Z | published | Picsart launches Firegoat Turbo for 15-second videos from 15 credits |
 | 2026-12-25T06:24:30Z | published | Ideogram Canvas connects AI models into reusable creative workflows from $10 |
 | 2026-12-25T06:19:56Z | published | Google Antigravity resets Gemini quota without moving the weekly refresh |
