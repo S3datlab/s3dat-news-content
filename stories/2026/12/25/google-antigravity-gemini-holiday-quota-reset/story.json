@@ -1,0 +1,144 @@
+{
+  "dek": "Google's holiday refill lets Antigravity users resume AI-assisted work while keeping their next regular weekly refresh on the calendar.",
+  "body": [
+    {
+      "text": "The change concerns Antigravity, Google's development workspace for delegating tasks to an AI agent. Varun Mohan announced the extra Gemini refill on Christmas Eve and explained that the ordinary weekly refresh will stay on its existing schedule. That is the useful part of the update for anyone who has paused a project because their limit ran out. Suppose an account normally refreshes on Sunday. If the holiday refill appears on Friday, its owner can use that allowance before Sunday and still receive the regular refresh on Sunday. There is no need to move the next planned coding session by another seven days. The announcement does not specify an extra balance that can be saved for later, an exact token count, or a permanent increase in the weekly allotment. Treat this as an opportunity to finish outstanding work, not a change to the amount a subscription buys every week.",
+      "heading": "A refill, not a new billing cycle"
+    },
+    {
+      "text": "Open Antigravity and sign in to the account you normally use. In the desktop or web app, open Settings, then Usage. Earlier versions may call this area Models or Models & Usage. Look at the remaining usage for your Gemini models and the displayed weekly countdown. Terminal users can enter /usage in an Antigravity session, or run agy usage without starting a new conversation. The command checks the account balance and timing without consuming a model turn. The holiday notice has also appeared under a festive hat icon in the desktop interface, according to 9to5Google. If you do not see a changed balance yet, check the meter again instead of assuming the announcement has already reached your account. The refill announcement does not enumerate every account type or region, so seeing the available allowance matters more than seeing the announcement.",
+      "heading": "Check your balance before restarting a task"
+    },
+    {
+      "text": "Antigravity offers access with a personal Google account, including a free tier. Google requires users to be at least 18 and to have an account associated with a supported location. Its availability documentation lists the United States and Türkiye among supported regions for the product, although access to paid Google One AI plans has separate regional restrictions. Google's plan documentation says Free and Google AI Plus have a weekly allowance and access to Gemini Helium and Hydrogen. Paid Pro and Ultra subscribers have larger model allowances, including shorter five-hour refresh windows and weekly limits; ordinary Pro trials have more limited benefits. The account's normal model selection does not change just because its usage has been replenished. You do not need to buy a subscription solely to check whether a free account received the holiday refill. Paid subscriptions have their usual prices and vary by region.",
+      "heading": "The free and paid plans still differ"
+    },
+    {
+      "text": "The holiday announcement names Gemini inside Antigravity, not every Google AI service or every model from another company in the model selector. Google's usage documentation separates groups of models and distinguishes included limits from purchased credits. If you use your own Gemini API key, its requests are billed through the developer API and its balance is checked separately in AI Studio. Pro and Ultra users who have enabled credit overages can spend purchased credits after exhausting their included quota. Confirm the overage setting before launching a long run if you want to avoid additional costs. For a small team or solo builder, the most useful job for the refill is a real unfinished task, such as reviewing an existing change, fixing a reproducible bug or generating a first draft of a document. Keep the usual review step for files and proposed edits. More usage does not make the agent inherently more accurate.",
+      "heading": "Avoid confusing quota with purchased credits"
+    }
+  ],
+  "kind": "story",
+  "lede": "Google announced a holiday reset of Gemini usage limits in Antigravity on December 24. Users whose balance has been replenished can resume working with Gemini without waiting for their regular weekly refresh, which remains scheduled at the same time.",
+  "slug": "google-antigravity-gemini-holiday-quota-reset",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Antigravity users with an eligible Gemini allowance; check your own account for the refill."
+    },
+    {
+      "label": "Price",
+      "value": "No additional charge for the reset; normal plan and credit charges still apply."
+    },
+    {
+      "label": "Reset announced",
+      "value": "December 24, 2026, at 22:51 UTC."
+    },
+    {
+      "label": "Weekly refresh",
+      "value": "Unchanged by the holiday reset."
+    },
+    {
+      "label": "Where to check",
+      "value": "Settings > Usage in the app or web; /usage in the CLI."
+    }
+  ],
+  "title": "Google Antigravity resets Gemini quota without moving the weekly refresh",
+  "topic": "dev-tools",
+  "claims": [
+    {
+      "text": "Google's Antigravity team announced a Gemini quota reset on December 24 at 22:51 UTC.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The existing weekly refresh time stays unchanged after the extra reset.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Free and Plus ordinarily receive a weekly allowance; paid Pro and Ultra offer larger limits with shorter refresh windows.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The desktop and web app show quotas under Settings > Usage, and the CLI supports /usage.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "Antigravity's personal account access requires a supported country or territory and a user aged at least 18.",
+      "source": 3,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "A holiday refill keeps your next reset on schedule.",
+    "long": "If you reached your Gemini limit while building something in Antigravity, check your usage before starting another subscription. Google's December 24 refill preserves the existing weekly refresh date, so replenished accounts can work again without pushing the next scheduled reset back. The allowance still depends on your account and model group. Purchased credits and API-key usage remain separate, and the announcement does not promise an extra balance that can be stored for later.",
+    "take": "We like the unchanged refresh date more than the surprise itself. A refill is most useful when it adds working time without postponing the next normal allowance.",
+    "short": "Google reset Gemini quota in Antigravity on December 24 without shifting the next weekly refresh. Check Settings > Usage to see whether your account has received it.",
+    "hashtags": [
+      "Antigravity",
+      "Gemini",
+      "AICoding",
+      "GoogleDevelopers"
+    ],
+    "keyFacts": [
+      "December 24 quota refill",
+      "Next weekly refresh unchanged",
+      "5-hour windows on eligible paid plans",
+      "No extra fee for the reset"
+    ],
+    "priority": 2,
+    "voiceover": "A holiday refill keeps your next reset on schedule. Google reset Gemini usage in Antigravity on December twenty-fourth, so check your balance and use the restored allowance before your regular weekly refresh."
+  },
+  "sources": [
+    {
+      "url": "https://www.nitter.cf/_mohansolo/status/2136233307503525904",
+      "date": "2026-12-24",
+      "title": "Holiday Gemini quota reset announcement",
+      "publisher": "Varun Mohan"
+    },
+    {
+      "url": "https://antigravity.google/docs/plans/",
+      "date": "2026-12-25",
+      "title": "Antigravity plans and baseline quotas",
+      "publisher": "Google"
+    },
+    {
+      "url": "https://antigravity.google/docs/cli/commands/usage/",
+      "date": "2026-12-25",
+      "title": "Antigravity CLI quota documentation",
+      "publisher": "Google"
+    },
+    {
+      "url": "https://antigravity.google/docs/faq/",
+      "date": "2026-12-25",
+      "title": "Antigravity account and geographic availability",
+      "publisher": "Google"
+    },
+    {
+      "url": "https://one.google.com/about/google-ai-plans/?gl=US",
+      "date": "2026-12-25",
+      "title": "Google AI plan comparison",
+      "publisher": "Google"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+      "date": "2026-12-24",
+      "title": "Google Antigravity resets Gemini quota as holiday surprise",
+      "publisher": "9to5Google"
+    }
+  ],
+  "eventDate": "2026-12-24",
+  "titleAccent": "resets Gemini quota",
+  "buildersNote": "Check the Gemini allowance in Settings > Usage before your next planned refresh. Use the restored capacity for a specific pending task and verify your account's overage setting before starting a lengthy run. No new subscription is needed merely to check the balance.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-25T06:17:53Z"
+}
