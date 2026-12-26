@@ -1,0 +1,153 @@
+{
+  "dek": "Verified individual users who join before making eligible full-price requests can earn matching credits for later model usage, with a $500 cap.",
+  "body": [
+    {
+      "text": "ZenMux is a service that connects developers to different AI models through one account and billing system. Its Christmas promotion offers a dollar of future usage for every eligible dollar spent from your own prepaid balance. A person who spends $50 on qualifying requests could receive another $50 in credits. Someone spending $500 on eligible calls reaches the maximum, even if their usage continues beyond that amount. The credit is for future model requests, not a refund to a payment card. Although ZenMux's original social announcement mentioned 23 December, the current campaign terms specify that qualifying usage begins on 25 December. Join before making your first qualifying request and use that later date when estimating your reward.",
+      "heading": "A rebate for using models you already need"
+    },
+    {
+      "text": "The offer is designed for verified personal accounts using metered billing. It does not include organization accounts, customers on other rebate agreements or custom commercial terms, and accounts that previously received a corporate bank transfer bonus. Personal subscribers can participate when a request is made outside their subscription's included usage and meets the campaign conditions. The normal account agreement requires users to be at least eighteen, or older if their local age of majority is higher. The promotion page does not provide a list of eligible countries. Check your account before paying. Only money from your own top-ups used on eligible, undiscounted requests counts. Free calls, subscription fees, vouchers and bonus balances are excluded. The platform deducts other applicable allowances first, so a $100 bill funded partly by $20 in bonus credits may earn only $80.",
+      "heading": "Who qualifies and what costs count"
+    },
+    {
+      "text": "The promotion covers selected pairs of models and providers. This matters because the platform can route a request for the same model through different services. A specific model name alone does not establish that the resulting charge qualifies. ZenMux's product page, for example, displays Alibaba Cloud as the provider of Qwen4-Max, listing $1.50 per million input tokens and $4.50 per million output tokens. At those rates, one million ordinary input tokens and one million output tokens would cost $6 before any other charges or discounts. Check the campaign list for the active pair before expecting $6 back. The official announcement names examples from GPT, Gemini, Kimi and other model families, but the available pairs may change. Earned credit can also be spent on a different eligible pair. You do not have to keep using the same model to use your reward.",
+      "heading": "Check the model and provider together"
+    },
+    {
+      "text": "Visit the holiday page and sign into your account. Join the offer, verify your eligibility, and consult the list of eligible models and providers before running any paid test. Under Manage and Pay As You Go in the ZenMux console, check the balance and create a metered API key if you need one. Ordinary manual top-ups start at $5. You can set a spending ceiling on an individual key and restrict which models it calls. The metered key is different from a subscription key. For people simply trying chat, ZenMux also has a basic free web Studio allowance of five Flows per five hours, with no API access. That is separate from the rebate. It gives a way to explore the service without buying model usage. For a real product, compare the actual metered rates with your existing model provider first.",
+      "heading": "Join first, then set a small test budget"
+    },
+    {
+      "text": "Qualifying requests must occur after joining and before the earning window closes on 7 January at 23:59 UTC. ZenMux warns that the allocation may run out early; joining does not reserve a portion of it. The credit should be delivered by 15 January. It then expires at the end of 28 February UTC, cannot be converted to cash and cannot generate another rebate. This is a potential saving on two periods of planned usage, not a way to turn unused money into income. Someone with no model costs planned should not spend merely to receive a balance that expires. A small team comparing two providers can use its existing test workload first, then spend the earned credit on eligible calls if the original service meets its needs.",
+      "heading": "The second half of the deal has an expiry"
+    }
+  ],
+  "kind": "story",
+  "lede": "On 23 December, ZenMux announced a holiday promotion that returns eligible model spending as credits, up to $500 per person. Its current offer page sets the earning window from 25 December to 7 January, with the returned credits usable until the end of February.",
+  "slug": "zenmux-holiday-500-ai-credit-rebate",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Eligible verified individual pay-as-you-go accounts; organizations and custom rebate accounts excluded."
+    },
+    {
+      "label": "Price",
+      "value": "Pay the listed usage rate first; minimum ordinary top-up $5."
+    },
+    {
+      "label": "Maximum reward",
+      "value": "$500 per person in credits, not cash."
+    },
+    {
+      "label": "Ends",
+      "value": "7 January 2027 at 23:59 UTC, or earlier if allocation runs out."
+    },
+    {
+      "label": "Credit delivery",
+      "value": "By 15 January 2027."
+    },
+    {
+      "label": "Credit expiry",
+      "value": "28 February 2027, end of day UTC."
+    }
+  ],
+  "title": "ZenMux offers up to $500 back in AI credits through 7 January",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Eligible verified personal metered accounts earn matching credits on qualifying full-price spend, up to $500 per person.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The current terms give 25 December to 7 January as the earning window and say allocation can end earlier.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Credits arrive by 15 January and expire at the end of 28 February 2027 UTC.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The Qwen4-Max page lists Alibaba Cloud at $1.50 per million input tokens and $4.50 per million output tokens.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "The regular web-only Free tier provides five Flows per five hours, without API access.",
+      "source": 4,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Planned model spending could earn future credit.",
+    "long": "A personal model gateway account can earn a credit for every eligible dollar spent this holiday. ZenMux caps the reward at $500 per person and requires verified pay-as-you-go accounts to join before qualifying usage. The billed model and provider must both be eligible. Subscription fees, discounted calls and bonus credits do not count. The campaign ends by 7 January at 23:59 UTC, with credit due by 15 January and expiry at the end of February.",
+    "take": "For someone already paying for model requests, we see a useful rebate. The price and provider still need to make sense before spending, especially with an expiring credit balance.",
+    "short": "ZenMux matches eligible full-price model spending up to $500 in credits. Join before making qualifying requests by 7 January. Credits expire 28 February.",
+    "hashtags": [
+      "ZenMux",
+      "LLMGateway",
+      "DeveloperTools",
+      "APICredits"
+    ],
+    "keyFacts": [
+      "Up to $500 in future model credits",
+      "Qualifying spend ends by 7 January",
+      "Credits arrive by 15 January",
+      "Use credits by 28 February",
+      "Verified individual metered accounts only"
+    ],
+    "priority": 4,
+    "voiceover": "Planned model spending could earn future credit. ZenMux matches eligible paid usage up to five hundred dollars through January seventh. Join before spending and use the credit by February twenty-eighth."
+  },
+  "sources": [
+    {
+      "url": "https://zenmux.ai/christmas-2026",
+      "date": "2026-12-25",
+      "title": "2026 Christmas rewards and eligibility FAQ",
+      "publisher": "ZenMux"
+    },
+    {
+      "url": "https://teapaw.org/ZenMuxAI/status/2135755223352459552",
+      "date": "2026-12-23",
+      "title": "Original holiday announcement (mirrored)",
+      "publisher": "ZenMux"
+    },
+    {
+      "url": "https://zenmux.ai/docs/guide/pay-as-you-go.html",
+      "date": "2026-12-26",
+      "title": "Pay As You Go guide and account limits",
+      "publisher": "ZenMux"
+    },
+    {
+      "url": "https://zenmux.ai/qwen/qwen4-max",
+      "date": "2026-12-26",
+      "title": "Qwen4-Max provider pricing",
+      "publisher": "ZenMux"
+    },
+    {
+      "url": "https://zenmux.ai/docs/guide/subscription.html",
+      "date": "2026-12-26",
+      "title": "Builder subscription plans and free tier",
+      "publisher": "ZenMux"
+    },
+    {
+      "url": "https://zenmux.ai/docs/terms-of-service",
+      "date": "2026-09-09",
+      "title": "User Agreement",
+      "publisher": "ZenMux"
+    }
+  ],
+  "eventDate": "2026-12-23",
+  "titleAccent": "up to $500 back",
+  "buildersNote": "Open the holiday terms before 7 January and compare your actual model pair's rate with your current provider. Join before paid usage, keep a small key-specific budget, and check the credit balance by 15 January. Only spend what you expect to use again by 28 February.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-26T11:23:32Z"
+}

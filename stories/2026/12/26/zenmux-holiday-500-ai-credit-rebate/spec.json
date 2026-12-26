@@ -1,0 +1,41 @@
+{
+  "engine": 2,
+  "template": "collage",
+  "headline": [
+    "ZENMUX HOLIDAY",
+    "UP TO $500 BACK"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "ZenMux",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 186531,
+  "sources": {
+    "logo-1.png": "generated",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "$500",
+    "label": "maximum credit reward"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
