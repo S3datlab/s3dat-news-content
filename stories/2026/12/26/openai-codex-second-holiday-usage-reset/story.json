@@ -1,0 +1,138 @@
+{
+  "dek": "An OpenAI Codex lead says the first holiday reset has largely reached accounts and another is due by 4 p.m. Pacific time on Saturday.",
+  "body": [
+    {
+      "text": "The announcement came in two posts on Christmas Day. Sottiaux first put the initial reset before 1 p.m. Pacific time, then reported that distribution was mostly complete. He gave Saturday afternoon as the latest expected time for the second refresh. That is 7 p.m. in New York, midnight in London on Sunday, and 3 a.m. in Istanbul on Sunday. It is a rollout target, not a promise that every account will refresh at that exact moment. The posts do not list the eligible plans, countries or individual limits. They also do not establish an extra reset that you can keep in reserve. OpenAI distinguishes a promotional refresh applied to selected accounts from a saved reset that the recipient redeems later. A refresh restores covered usage rather than increasing the permanent size of a plan.",
+      "heading": "Two refreshes instead of a larger allowance"
+    },
+    {
+      "text": "Codex is available through ChatGPT subscriptions, with limited trial access on Free and Go. Plus and the Pro plans offer more coding usage. OpenAI's help center describes a shared allowance for Codex and advanced ChatGPT activity on Plus, Pro and Business accounts where shared usage applies. Plus and Business Standard have both a five-hour and a weekly limit. Pro and Business Premium have a weekly shared limit. A change to one period does not necessarily refill another. The holiday posts do not say whether each of those plans or periods is covered. If you normally use Codex for coding and ChatGPT for higher-reasoning tasks, inspect the shared balance before committing to a long job. Ordinary Instant text chats remain available under the shared-usage rules even when the advanced allowance is exhausted.",
+      "heading": "Check what your subscription actually shares"
+    },
+    {
+      "text": "On a computer, open Codex and go to Settings, then Usage & billing. In ChatGPT, open Settings and choose Usage. The Codex pricing page also links to the web usage dashboard, and the command line's /status command shows remaining limits during a session. Make sure you are signed in to the subscription and workspace you intend to use. Refresh the usage page if the numbers seem unchanged. OpenAI says usage displays can take a short time to catch up. A new refresh date can replace the old one, so rely on the account's current display instead of counting seven days from a social media post. If you have a separate saved reset, don't redeem it merely to test whether the holiday refresh arrived. Automatic refreshes do not create an entry in the saved-reset history.",
+      "heading": "How to see whether the reset reached you"
+    },
+    {
+      "text": "The extra refresh may help someone who already has a project waiting, especially if their normal weekly allowance was nearly exhausted. It does not justify rushing through unnecessary work. OpenAI explains that successive resets cannot stack into twice the normal balance. For example, an allowance that has 90 percent left before an automatic refresh would return to full if that allowance is covered; the unused 90 percent would not be added on top. Free promotional resets carry no guaranteed schedule, and they are not API credit. There is no reason to purchase extra credits or change subscriptions just to try to receive one. If your account still shows its normal balance after the rollout, plan your tasks around that balance and its displayed refresh time. Saved resets, if you have them, have their own expiry and redemption conditions.",
+      "heading": "Don't spend usage just to beat the clock"
+    }
+  ],
+  "kind": "story",
+  "lede": "On 25 December, OpenAI's Codex lead Tibo Sottiaux announced a second holiday usage reset, expected by 4 p.m. Pacific time on 26 December. The first reset had largely rolled out, giving eligible users a chance to resume work without waiting for their usual refresh.",
+  "slug": "openai-codex-second-holiday-usage-reset",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Accounts and allowances selected for the reset; specific holiday eligibility not announced."
+    },
+    {
+      "label": "Price",
+      "value": "No extra charge for an included promotional reset."
+    },
+    {
+      "label": "First reset",
+      "value": "25 December 2026; largely rolled out by 10:49 p.m. UTC."
+    },
+    {
+      "label": "Second reset by",
+      "value": "26 December 2026, 4 p.m. PST (27 December, 00:00 UTC)."
+    },
+    {
+      "label": "Where to check",
+      "value": "Desktop Codex: Settings > Usage & billing; ChatGPT: Settings > Usage."
+    }
+  ],
+  "title": "OpenAI schedules a second Codex holiday usage reset for 26 December",
+  "topic": "dev-tools",
+  "claims": [
+    {
+      "text": "Sottiaux said the first reset had mostly reached accounts and set a second rollout target of 4 p.m. PST on 26 December.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Automatic promotional resets are free for selected accounts and do not create saved-reset balances.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The announcement does not specify plans, regional eligibility or covered usage periods.",
+      "source": 0,
+      "status": "unclear"
+    },
+    {
+      "text": "Plus and Business Standard shared usage has five-hour and weekly periods; Pro and Business Premium use a weekly period.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "Two resets do not add together into 200 percent of the ordinary allowance.",
+      "source": 2,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Your coding allowance may get another refresh.",
+    "long": "A second holiday refresh could arrive before the weekend is over. OpenAI's Codex lead says the first reset mostly reached accounts on 25 December, with the next planned by 4 p.m. PST on 26 December. The announcement does not specify every eligible account or limit. Check Settings in Codex or ChatGPT before relying on the new allowance. A promotional reset is not a permanent increase or API credit, and unused usage does not stack with the next reset.",
+    "take": "The useful part is being able to finish a real task. We would save any banked reset until needed and avoid rushing to consume the remaining allowance.",
+    "short": "OpenAI's Codex lead expects another holiday usage reset by 4 p.m. PST on 26 December. Eligibility is not specified, so check your own balance.",
+    "hashtags": [
+      "OpenAI",
+      "Codex",
+      "ChatGPT",
+      "CodingAgents"
+    ],
+    "keyFacts": [
+      "First reset largely rolled out on 25 December",
+      "Second expected by 4 p.m. PST on 26 December",
+      "Promotional refresh adds no paid API credits",
+      "Specific account and plan eligibility not announced"
+    ],
+    "priority": 5,
+    "voiceover": "Your coding allowance may get another refresh. OpenAI's Codex lead expects the second reset by Saturday at four p.m. Pacific time. Check your own usage balance before starting another project."
+  },
+  "sources": [
+    {
+      "url": "https://teapaw.org/thsottiaux/status/2136595292728484104",
+      "date": "2026-12-25",
+      "title": "Second holiday reset announcement (original post, mirrored)",
+      "publisher": "Tibo Sottiaux, OpenAI"
+    },
+    {
+      "url": "https://teapaw.org/thsottiaux/status/2136547424890200433",
+      "date": "2026-12-25",
+      "title": "First holiday reset announcement (original post, mirrored)",
+      "publisher": "Tibo Sottiaux, OpenAI"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+      "date": "2026-12-23",
+      "title": "How resets work in Codex",
+      "publisher": "OpenAI Help Center"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+      "date": "2026-12-19",
+      "title": "Understanding ChatGPT and Codex shared usage limits",
+      "publisher": "OpenAI Help Center"
+    },
+    {
+      "url": "https://chatgpt.com/codex/pricing/",
+      "date": "2026-12-26",
+      "title": "Codex pricing and usage information",
+      "publisher": "OpenAI"
+    }
+  ],
+  "eventDate": "2026-12-25",
+  "titleAccent": "second Codex holiday usage reset",
+  "buildersNote": "Check the account's Usage screen now and again after the announced rollout target on 26 December at 4 p.m. Pacific time. Use any confirmed restored allowance for a project you already planned. Leave a saved reset alone unless you actually need it.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-26T11:18:12Z"
+}
