@@ -1,0 +1,151 @@
+{
+  "dek": "A second limited distribution opens at 16:00 UTC on 26 December, with the coding allowance usable inside ZCode until 01:00 UTC on 28 December.",
+  "body": [
+    {
+      "text": "The gift is separate from an ordinary monthly coding subscription. The company announced two opportunities to collect the same pack, with the first opening at 13:00 UTC on Christmas Day. The second begins at 16:00 UTC on 26 December. Both lead to the same expiry, so the second round offers only 33 hours of potential usage from its opening. The allowance is limited to one redemption across the two rounds for an account and device. A second pack is not available to someone who already collected one in the first round. Supply is limited, so the advertised start time is not a promise that a pack will remain available later that evening. ZCode has not published a country-by-country eligibility list for this particular giveaway. The international announcement directs users to the official app, where the offer appears if available to their account.",
+      "heading": "A short window for a large coding allowance"
+    },
+    {
+      "text": "Download the current ZCode desktop application from its official website or update an existing installation before the distribution begins. The installation guide offers builds for Apple Silicon and Intel Macs, Windows on x64 and ARM64, and Linux on both architectures. Mac users need macOS Ventura or newer. Launch the app and sign in with the Z.ai account you intend to use. The English interface opens the international sign-in flow, while the Chinese interface has a separate mainland account route. Look for the promotional pop-up in the signed-in application when the distribution opens and claim the pack if offered. Then select the Start Plan connection in the model settings and choose GLM-5.4 in the composer. Open a small project and confirm the model responds under that connection before starting a large job. Buying a subscription is not the way to collect the promotional gift.",
+      "heading": "Where to collect and use the gift"
+    },
+    {
+      "text": "ZCode is a desktop workspace built around an AI agent that can inspect files, modify code, run commands and help you check a working preview. You can ask it to study an unfamiliar project, write a small feature or investigate a failed test. That makes the offer useful for anyone interested in comparing its coding workflow with the tools they already use. The model's larger reasoning setting is not always necessary. ZCode provides Low, High and Max effort options; its documentation recommends using less effort for straightforward tasks and reserving Max for complex work. A token allowance is also not a fixed number of messages or hours of programming. Lengthy project context and repeated attempts can consume it faster than a short exchange. The promotion does not specify a guaranteed speed, parallel task count or a fixed conversion into requests.",
+      "heading": "What the tokens can do"
+    },
+    {
+      "text": "ZCode's installer costs nothing, but model access normally requires a model service or an eligible trial. Its regular Start Plan documentation describes a five-day trial for new users, with three million GLM-5.4 tokens and five million GLM-5.3-Flash tokens per day. That adds up to 15 million GLM-5.4 tokens across the stated trial, compared with the holiday pack's 100 million. The temporary gift is much larger, with a much shorter time to use it. Start Plan usage must stay in the official client; the FAQ warns that routing it through outside tools can lead to suspension of the trial. The giveaway is therefore not a transferable API balance for Claude Code or another assistant. Ordinary paid GLM Coding Plans start at $18 monthly before discounts and use a different credit system with five-hour and weekly limits. If you already have a paid plan, check the selected connection so you know which allowance a job is using. Any unspent holiday tokens expire at the campaign deadline; do not count on another round next weekend.",
+      "heading": "How it compares with ordinary plans"
+    }
+  ],
+  "kind": "story",
+  "lede": "Z.ai's ZCode announced a Christmas giveaway of 100 million GLM-5.4 tokens on 25 December 2026. Developers who obtain a pack can use the flagship coding model in the desktop app without purchasing that allowance, until 01:00 UTC on 28 December.",
+  "slug": "zcode-glm-54-100-million-holiday-tokens",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Eligible signed-in ZCode users who obtain a pack; one claim per account and device."
+    },
+    {
+      "label": "Price",
+      "value": "Free promotional pack; regular GLM Coding Plan starts at $18/month before discounts."
+    },
+    {
+      "label": "Token pack",
+      "value": "100 million GLM-5.4 tokens."
+    },
+    {
+      "label": "Second drop",
+      "value": "26 December 2026 at 16:00 UTC, subject to supply."
+    },
+    {
+      "label": "Ends",
+      "value": "28 December 2026 at 01:00 UTC (usage deadline)."
+    }
+  ],
+  "title": "ZCode offers 100 million free GLM-5.4 tokens in its Christmas giveaway",
+  "topic": "dev-tools",
+  "claims": [
+    {
+      "text": "The Christmas pack contains 100 million GLM-5.4 tokens with one redemption across both rounds for each account and device.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The final redemption round opens at 16:00 UTC on 26 December and usage stops at 01:00 UTC on 28 December.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "ZCode's normal Start Plan trial includes three million GLM-5.4 tokens daily for five days.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Start Plan cannot be used through third-party clients.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The regular GLM Coding subscription starts at $18 per month.",
+      "source": 5,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "A free coding pack has a short window.",
+    "long": "There is another chance to try GLM-5.4 without buying a coding subscription. ZCode's second Christmas distribution opens on 26 December at 16:00 UTC. Each eligible claim provides 100 million tokens for the official desktop app, and usage ends on 28 December at 01:00 UTC. Update the client and sign in ahead of time. If the pop-up appears, collect the pack and select Start Plan. One claim is allowed across both rounds, and the supply is limited. This is an in-app allowance, not a balance that can be used in other coding assistants.",
+    "take": "For a free trial of a real project, we like the size of the gift. Start with a contained coding task because the allowance expires quickly and cannot move to another client.",
+    "short": "ZCode offers 100 million GLM-5.4 tokens in limited Christmas packs. Second drop: 26 December, 16:00 UTC. Use the tokens in Start Plan by 28 December, 01:00 UTC.",
+    "hashtags": [
+      "ZCode",
+      "GLM54",
+      "CodingTools",
+      "DeveloperTools"
+    ],
+    "keyFacts": [
+      "100 million GLM-5.4 tokens",
+      "Second drop: 26 Dec, 16:00 UTC",
+      "Usage ends: 28 Dec, 01:00 UTC",
+      "One claim across both rounds",
+      "Start Plan in official ZCode only"
+    ],
+    "priority": 4,
+    "voiceover": "A free coding pack has a short window. ZCode opens its second Christmas drop of one hundred million GLM tokens on December twenty-sixth. Claim in the app before supplies run out."
+  },
+  "sources": [
+    {
+      "url": "https://www.teapawt.org/zcode_ai/status/2136417258276569553",
+      "date": "2026-12-25",
+      "title": "ZCode Christmas giveaway announcement (archived company post)",
+      "publisher": "ZCode"
+    },
+    {
+      "url": "https://zcode.z.ai/en/docs/configuration",
+      "date": "2026-12-26",
+      "title": "Connect models and plans",
+      "publisher": "ZCode"
+    },
+    {
+      "url": "https://zcode.z.ai/en/docs/qa",
+      "date": "2026-12-26",
+      "title": "Frequently asked questions",
+      "publisher": "ZCode"
+    },
+    {
+      "url": "https://zcode.z.ai/en/docs/install",
+      "date": "2026-12-26",
+      "title": "Install ZCode",
+      "publisher": "ZCode"
+    },
+    {
+      "url": "https://zcode.z.ai/en",
+      "date": "2026-12-26",
+      "title": "ZCode desktop download and pricing",
+      "publisher": "Z.ai"
+    },
+    {
+      "url": "https://docs.z.ai/devpack/overview",
+      "date": "2026-12-26",
+      "title": "GLM Coding Plan overview",
+      "publisher": "Z.ai"
+    },
+    {
+      "url": "https://build.lanmao.ai/o/zcode-glm54-christmas-100m-token-pack/",
+      "date": "2026-12-26",
+      "title": "Christmas giveaway details and limited batches",
+      "publisher": "Lanmao AI"
+    }
+  ],
+  "eventDate": "2026-12-25",
+  "titleAccent": "100 million free",
+  "buildersNote": "Update ZCode, sign in before 16:00 UTC on 26 December and watch for the claim pop-up. If successful, switch to Start Plan and GLM-5.4, try a small task first, then use the remaining allowance before 01:00 UTC on 28 December. Review generated file changes before applying them.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-26T15:17:50Z"
+}

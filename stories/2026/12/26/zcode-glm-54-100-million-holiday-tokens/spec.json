@@ -1,0 +1,42 @@
+{
+  "engine": 2,
+  "template": "portrait",
+  "headline": [
+    "ZCODE CHRISTMAS",
+    "100M FREE TOKENS",
+    "LIMITED DROP"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "ZCode",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 290612,
+  "sources": {
+    "logo-1.png": "https://zcode.z.ai/favicon-192x192.png?v=20260707-transparent",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "100M",
+    "label": "GLM-5.4 tokens"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
