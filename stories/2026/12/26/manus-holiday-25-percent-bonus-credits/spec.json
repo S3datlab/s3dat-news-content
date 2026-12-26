@@ -1,0 +1,41 @@
+{
+  "engine": 2,
+  "template": "portrait",
+  "headline": [
+    "MANUS HOLIDAY",
+    "25% MORE CREDITS"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Manus",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 191963,
+  "sources": {
+    "logo-1.png": "https://manus.im/icon.png?icon.1k-e-nyr3k65n.png",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "25%",
+    "label": "eligible bonus credits"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
