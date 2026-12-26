@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-26T06:04:47Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-26T11:20:45Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Manus offers 25% more credits on eligible holiday purchases and upgrades
-- Address: https://news.s3dat.com/stories/manus-holiday-25-percent-bonus-credits
+- Piece: OpenAI schedules a second Codex holiday usage reset for 26 December
+- Address: https://news.s3dat.com/stories/openai-codex-second-holiday-usage-reset
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-26T11:20:45Z | published | OpenAI schedules a second Codex holiday usage reset for 26 December |
 | 2026-12-26T06:04:47Z | published | Manus offers 25% more credits on eligible holiday purchases and upgrades |
 | 2026-12-25T15:19:48Z | published | Exa opens grants of up to $10,000 in monthly credits for open-source projects |
 | 2026-12-25T11:20:13Z | published | Picsart launches Firegoat Turbo for 15-second videos from 15 credits |
