@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-26T11:26:36Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-26T15:19:53Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: ZenMux offers up to $500 back in AI credits through 7 January
-- Address: https://news.s3dat.com/stories/zenmux-holiday-500-ai-credit-rebate
+- Piece: ZCode offers 100 million free GLM-5.4 tokens in its Christmas giveaway
+- Address: https://news.s3dat.com/stories/zcode-glm-54-100-million-holiday-tokens
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-26T15:19:53Z | published | ZCode offers 100 million free GLM-5.4 tokens in its Christmas giveaway |
 | 2026-12-26T11:26:36Z | published | ZenMux offers up to $500 back in AI credits through 7 January |
 | 2026-12-26T11:20:45Z | published | OpenAI schedules a second Codex holiday usage reset for 26 December |
 | 2026-12-26T06:04:47Z | published | Manus offers 25% more credits on eligible holiday purchases and upgrades |
