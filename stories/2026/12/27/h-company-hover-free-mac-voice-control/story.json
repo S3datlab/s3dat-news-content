@@ -1,0 +1,151 @@
+{
+  "dek": "H Company's open-source desktop assistant can now wait for downloads or builds to finish, with hosted model access available at no charge until the end of December.",
+  "body": [
+    {
+      "text": "Hover first reached the public on December 23. It is a small Mac application built to carry out tasks through the same interface people see. You can dictate an instruction or type one, and the assistant can inspect the screen, move the pointer, enter text and return an answer. The underlying Holo4 27B model handles the decisions about what to do next. The apps it operates do not need to offer their own integration. For example, a person who needs a few figures from a public web page could ask Hover to copy them into an empty spreadsheet. That makes it different from a chatbot that only tells you which steps to perform. It also makes mistakes more consequential, because it operates a real desktop.",
+      "heading": "A desktop assistant that uses your apps"
+    },
+    {
+      "text": "The December 26 release makes the assistant easier to supervise during longer tasks. While it works, hovering over its small floating control reveals a button that ends the current task. A new waiting feature can watch the relevant part of a window for up to an hour. It can then continue when a build, export or download finishes instead of repeatedly asking what is happening. The window needs to remain at least partly visible. H Company also says the update improves multi-site comparisons by keeping notes and reviewing the result. That is useful when checking several product pages, but the release notes caution that totals and prices still need human verification. These are changes to the downloadable application, not a promise of a new AI model.",
+      "heading": "What changed in version 0.1.9"
+    },
+    {
+      "text": "Visit the Hover product page and follow its link to the GitHub release. Download the disk image, place Hover in Applications and open it. Read the privacy explanation before deciding whether to grant the app access to screen recording, accessibility and the microphone. The first two permissions let it observe and interact with desktop windows; microphone access enables spoken requests. The installation guide requires an M1 or newer Apple chip, macOS 14 or later and an H Company account created with Google sign-in. The minimum age is eighteen. For speech recognition, choose the option that runs on the Mac to avoid sending raw audio to a separate speech provider. Once it is ready, Control plus H starts listening and Escape twice can stop a task. Try a short question about a public page before asking it to edit anything.",
+      "heading": "Try it on a supported Mac"
+    },
+    {
+      "text": "The product page offers free Hover access with an H Company account until December 31. The announcement does not establish a universal allowance of requests or minutes, and there is no stated cutoff time. The company's regular Models API rate for Holo4 27B is forty cents per million input tokens and three dollars per million output tokens, with cached input priced separately. Those are model rates, not a confirmed subscription price for Hover after the offer. There is no guarantee that the hosted app will remain free in January. The program's code is MIT licensed, so people may adapt it. The 27B model weights have a different license for research and non-commercial use. The repository documents connecting to a separately hosted compatible model server, but downloading Hover does not mean a Mac can run that large model locally.",
+      "heading": "Free for the holidays, not a permanent hosted plan"
+    },
+    {
+      "text": "The default hosted setup sends the request and screen observations to H Company's servers in the United States. H Company says it removes screenshots after processing, does not use this data to train its models and keeps requests and action records for thirty days in the European Economic Area or ninety days elsewhere. The project documents masking for some applications and sites, including password managers and specified financial or health sites. That does not cover every sensitive document or window. The project also describes confirmation checkpoints for actions such as purchases and sending messages, but these cannot guarantee that the assistant will correctly recognize every risky situation. Close private documents, supervise each experiment and leave irreversible actions to yourself.",
+      "heading": "Local voice is not the same as local computer use"
+    }
+  ],
+  "kind": "story",
+  "lede": "H Company updated Hover on December 26 with an on-screen stop control and the ability to wait for an operation to finish. Mac users can try the voice-controlled assistant with its hosted AI model at no charge through December 31.",
+  "slug": "h-company-hover-free-mac-voice-control",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "H Company account holders aged 18+ with an Apple Silicon Mac running macOS 14 or later"
+    },
+    {
+      "label": "Price",
+      "value": "$0 for hosted Hover access during the promotion; optional third-party speech services may cost extra"
+    },
+    {
+      "label": "Ends",
+      "value": "31 December 2026; cutoff time not specified"
+    },
+    {
+      "label": "Latest release",
+      "value": "0.1.9, published 26 December 2026"
+    },
+    {
+      "label": "Local speech download",
+      "value": "483 MB; microphone audio can stay on the Mac"
+    },
+    {
+      "label": "Model API list price",
+      "value": "Holo4 27B: $0.40 per million input tokens; $3 per million output tokens"
+    }
+  ],
+  "title": "Hover adds a stop button for Mac voice control, free through 31 December",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Hover 0.1.9 was released on December 26 and includes a stop control and waiting for operations for up to an hour.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Hosted Hover access is free with an H Company account until December 31.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Apple Silicon, macOS 14 or later and an H Company account are required for the standard installation.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The app code is MIT licensed while Holo4 27B open weights are limited to research and non-commercial use.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The regular Holo4 27B API rate is $0.40 per million input tokens and $3 per million output tokens.",
+      "source": 4,
+      "status": "confirmed"
+    },
+    {
+      "text": "H Company states that hosted requests and screen observations go to US servers, with request and action records kept for 30 or 90 days depending on region.",
+      "source": 2,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Your mouse can take a short holiday.",
+    "long": "A computer assistant is more useful when you can take over quickly. Hover's December 26 release adds an on-screen stop control and waits of up to an hour for operations such as downloads. The open-source Mac app requires an H Company account and macOS 14 or later on Apple Silicon. Hosted access is free through December 31, but screen observations still reach the company's servers. Start with a small public task and supervise it.",
+    "take": "For a first test, we would choose a public web page and a blank document. It is a chance to judge computer control without risking personal files or purchases.",
+    "short": "Hover for Apple Silicon Macs adds a stop control and can wait for downloads or builds to finish. Hosted access is free through December 31.",
+    "hashtags": [
+      "Hover",
+      "macOS",
+      "ComputerUse",
+      "OpenSource"
+    ],
+    "keyFacts": [
+      "Free through 31 December 2026",
+      "Apple Silicon with macOS 14 or later",
+      "Waits for operations up to 1 hour",
+      "Local voice option: 483 MB download"
+    ],
+    "priority": 4,
+    "voiceover": "Your mouse can take a short holiday. Hover lets Mac users speak tasks, stop them on screen and wait for operations to finish. Hosted access is free through December thirty-first."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/hcompai/hover/releases",
+      "date": "2026-12-26",
+      "title": "Hover release notes",
+      "publisher": "H Company on GitHub"
+    },
+    {
+      "url": "https://hcompany.ai/hover",
+      "date": "2026-12-27",
+      "title": "Hover product page",
+      "publisher": "H Company"
+    },
+    {
+      "url": "https://hcompany.ai/blog/hover",
+      "date": "2026-12-23",
+      "title": "Meet (Holo) Hover",
+      "publisher": "H Company"
+    },
+    {
+      "url": "https://github.com/hcompai/hover",
+      "date": "2026-12-27",
+      "title": "Hover source code, configuration and controls",
+      "publisher": "H Company on GitHub"
+    },
+    {
+      "url": "https://hcompany.ai/pricing",
+      "date": "2026-12-27",
+      "title": "Models and agent pricing",
+      "publisher": "H Company"
+    }
+  ],
+  "eventDate": "2026-12-26",
+  "titleAccent": "free through 31 December",
+  "buildersNote": "Before 31 December, open the official release page and try the latest version with a public page and a blank local document. Choose on-device speech if you want to keep raw audio on the Mac. Confirm how to stop a task before trying a longer one.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-27T15:17:19Z"
+}

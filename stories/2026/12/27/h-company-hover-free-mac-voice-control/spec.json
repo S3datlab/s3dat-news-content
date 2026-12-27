@@ -1,0 +1,42 @@
+{
+  "engine": 2,
+  "template": "cutout",
+  "headline": [
+    "VOICE CONTROL",
+    "FOR YOUR MAC",
+    "FREE UNTIL 31 DEC"
+  ],
+  "accent": 2,
+  "brands": [
+    {
+      "name": "H Company",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 278972,
+  "sources": {
+    "logo-1.png": "https://hcompany.ai/icon.png?icon.2z2vw9mrkapcc.png",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "$0",
+    "label": "hosted holiday access"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
