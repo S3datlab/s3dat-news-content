@@ -1,0 +1,42 @@
+{
+  "engine": 2,
+  "template": "portrait",
+  "headline": [
+    "FREE MODEL CHAT",
+    "AND API",
+    "UNTIL 1 JAN"
+  ],
+  "accent": 0,
+  "brands": [
+    {
+      "name": "Sybil",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 213206,
+  "sources": {
+    "logo-1.png": "generated",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "$0",
+    "label": "until 1 January"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}

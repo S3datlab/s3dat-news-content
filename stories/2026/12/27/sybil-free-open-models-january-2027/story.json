@@ -1,0 +1,164 @@
+{
+  "dek": "The preview covers available language models in the browser and through an OpenAI-compatible API, with rate limits and a different privacy policy for free requests.",
+  "body": [
+    {
+      "text": "Sybil is a hosted service for trying AI models whose weights are available from their developers. Its catalog includes GLM 5.3 Flash from Z.ai, DeepSeek V4.1 Flash 1214 and MiniMax M3.1 Flash. These models are intended for tasks such as writing, reasoning and code. The service runs the models remotely, so people do not need to download the weights or have the hardware to run them at home. The catalog distinguishes models that are already running, those that need to wake from a checkpoint and those that are not available yet. The free promotion covers available models in chat and via the API. The pricing page still lists image and video generation as forthcoming. A listing in the catalog does not mean every type of generation is ready to try.",
+      "heading": "What people can use before January 1"
+    },
+    {
+      "text": "Visit sybil.com and create an account using an email address or Google sign-in. Open Chat, select a model and try a small prompt that does not contain personal or confidential material. A browser is enough for this test. The API quickstart also documents an account key creation page. For a client that accepts OpenAI-compatible settings, use the base address https://api.hub.sybil.com/v1 and choose a model identifier from the catalog. Store the private key in the appropriate local environment or secret store, not in source code. Existing OpenAI-compatible applications can often use the same client library after changing those connection settings. The docs specify a separate API key even during the free period. If free API access has not been enabled for a new account, web chat may still be available.",
+      "heading": "Start with the browser, then compare models"
+    },
+    {
+      "text": "Sybil does not publish a fixed universal number of free messages or a guaranteed throughput figure. Its developer documentation describes request rate limits, concurrent request limits and restrictions for new free users. People sharing a network can also hit a shared capacity limit. The biggest sleeping models may take time to start, and requests may be refused when the service is busy. A successful free request does not use a paid plan allowance, but it appears in the Usage page. That makes the preview useful for estimating how much a small test workload consumes. It is a different arrangement from an unlimited free subscription. Neither the no-charge price nor a listed model guarantees capacity for an overnight batch of requests.",
+      "heading": "What free access actually covers"
+    },
+    {
+      "text": "After the January 1 cutoff, Sybil lists three monthly plans. Starter costs twenty dollars for sixty dollars of usage at the service's model rates. Pro costs one hundred dollars for four hundred dollars of usage. Max costs two hundred dollars for one thousand dollars of usage. Each permits at most a third of the monthly amount in any one week. Unused subscription allowances do not carry forward. People who do not want a subscription can purchase ten dollars or more in prepaid usage credits, which the terms say do not expire while the account remains open. This may suit intermittent use better than a monthly plan, which renews automatically until cancelled. Prices are before applicable taxes. The company says the service has no free plan once regular billing begins.",
+      "heading": "The cost once the preview ends"
+    },
+    {
+      "text": "Sybil's December 22 privacy policy distinguishes requests made during the free promotion from paid requests. It says the company may retain prompt and response text from unpaid chat and API usage. Promotional data may remain stored even after the offer ends or the account is deleted. The browser also keeps its own chat history, and clearing that local history is not a request to remove data already stored by Sybil. The company says paid text prompts and responses are not retained, while its policy also describes usage metadata and separate retention conditions for media and safety records. Treat the temporary offer as a place to try sample prompts and public examples. A zero-dollar price is no reason to upload private customer records, proprietary code or credentials.",
+      "heading": "The privacy catch matters more than the price"
+    }
+  ],
+  "kind": "story",
+  "lede": "Sybil detailed its free AI inference promotion and upcoming paid service in terms dated December 22. Until 09:00 Pacific time on January 1, people can try available open-weight language models through its website or API without paying for inference. The free period comes with capacity restrictions and a privacy tradeoff.",
+  "slug": "sybil-free-open-models-january-2027",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Sybil account holders with available model access; free API restrictions apply"
+    },
+    {
+      "label": "Price",
+      "value": "$0 inference during the promotion; then $20/month plans or $10 prepaid credits to start"
+    },
+    {
+      "label": "Ends",
+      "value": "1 January 2027, 9 a.m. Pacific time (17:00 UTC)"
+    },
+    {
+      "label": "Starter plan",
+      "value": "$60 monthly model usage; up to $20 per week"
+    },
+    {
+      "label": "Free request data",
+      "value": "Prompts and replies may be stored and retained"
+    },
+    {
+      "label": "Access",
+      "value": "Browser chat and OpenAI-compatible API"
+    }
+  ],
+  "title": "Sybil offers free open-model chat and API access until 1 January",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Inference is priced at zero until 9 a.m. Pacific time on 1 January 2027.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The free period applies to chat and API inference; credits and plan allowances are not charged.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "New free accounts may face an API hold, daily input-token caps or shared capacity limits.",
+      "source": 4,
+      "status": "confirmed"
+    },
+    {
+      "text": "After the free offer, Starter costs $20 monthly and prepaid credits start at $10.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Free text prompts and responses may be retained even after the promotion or account deletion.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "Image and video generation are listed as coming soon on the current pricing page.",
+      "source": 1,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Free models come with a privacy tradeoff.",
+    "long": "If you want to compare open-weight language models before paying for an API, Sybil has a short window to do that. Its chat and API are free until 1 January at 9 a.m. Pacific. New accounts face separate capacity rules, so API access may be delayed. After the offer, plans start at $20 monthly or prepaid credits from $10. The important detail is that Sybil may store free prompts and responses even after the promotion ends. Test public examples, not private work.",
+    "take": "For a short model comparison, we like the zero-cost entry. The free-request retention policy makes it a poor choice for confidential work; a paid plan or a local model changes that tradeoff.",
+    "short": "Sybil offers free chat and API inference until 1 January at 9 a.m. Pacific. Its free prompts may be retained, and the paid service starts at $20 a month.",
+    "hashtags": [
+      "Sybil",
+      "OpenWeightModels",
+      "ModelInference",
+      "DeveloperTools"
+    ],
+    "keyFacts": [
+      "Free until 1 January 2027",
+      "$20 monthly Starter plan",
+      "$10 minimum prepaid credit purchase",
+      "Free chat and API subject to limits",
+      "Free prompts and replies may be retained"
+    ],
+    "priority": 4,
+    "voiceover": "Free models come with a privacy tradeoff. Sybil offers free chat and API access until January first. New accounts face limits, and the service may retain unpaid prompts and replies."
+  },
+  "sources": [
+    {
+      "url": "https://sybil.com/terms",
+      "date": "2026-12-22",
+      "title": "Terms of Service",
+      "publisher": "Sybil"
+    },
+    {
+      "url": "https://sybil.com/pricing",
+      "date": "2026-12-27",
+      "title": "Pricing",
+      "publisher": "Sybil"
+    },
+    {
+      "url": "https://docs.sybil.com/guides/billing",
+      "date": "2026-12-27",
+      "title": "Billing and Credits",
+      "publisher": "Sybil Documentation"
+    },
+    {
+      "url": "https://sybil.com/privacy",
+      "date": "2026-12-22",
+      "title": "Privacy Policy",
+      "publisher": "Sybil"
+    },
+    {
+      "url": "https://sybil.com/docs",
+      "date": "2026-12-27",
+      "title": "Documentation",
+      "publisher": "Sybil"
+    },
+    {
+      "url": "https://docs.sybil.com/guides/getting-started",
+      "date": "2026-12-27",
+      "title": "Getting Started",
+      "publisher": "Sybil Documentation"
+    },
+    {
+      "url": "https://sybil.com/models",
+      "date": "2026-12-27",
+      "title": "Model catalog",
+      "publisher": "Sybil"
+    }
+  ],
+  "eventDate": "2026-12-22",
+  "titleAccent": "free open-model chat",
+  "buildersNote": "Open Sybil before 1 January at 17:00 UTC. Compare two available models with the same non-confidential task and inspect Usage. Keep free API work small, do not send private material, and check the post-promotion price before enabling any paid plan.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-27T11:18:00Z"
+}
