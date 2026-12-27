@@ -1,0 +1,153 @@
+{
+  "dek": "New and eligible free-tier workspaces can claim a small cloud hosting allowance for agent tasks, web apps and databases, with a payment method required.",
+  "body": [
+    {
+      "text": "A coding assistant can build an application on your laptop, but the finished app still needs a place to run. Render provides that server, and its holiday promotion offsets the first fifteen dollars of eligible workspace charges. It is suitable for a small prototype, a webhook receiver or a test of a background agent. You can also use the allowance for database hosting, bandwidth and other eligible Render charges in the same workspace. The balance is not a gift card, cash or tokens for the language model powering your app. If your agent uses a separate model provider, that provider's charges are still separate. Render is offering a way to try the runtime side of such a project.",
+      "heading": "What the credit pays for"
+    },
+    {
+      "text": "Render's Hobby workspace has no recurring plan fee. Its entry-level paid web service costs seven dollars per month, and the cheapest paid Postgres compute option costs six dollars per month before storage. That leaves two dollars of the credit for additional charges in a simple one-month example. It is an estimate, not a package with a guaranteed final bill. An agent that needs a temporary machine can use Render Sandboxes instead. CPU usage costs $0.12 per CPU-hour, and reserved memory costs $0.019 per gigabyte-hour. A sandbox with one fully occupied CPU and two gigabytes of reserved memory would therefore cost about $0.158 per active hour for those resources alone. Suspended sandboxes do not accrue CPU or memory charges. Workflow tasks have different rates and may incur charges for retained state.",
+      "heading": "What fifteen dollars can cover"
+    },
+    {
+      "text": "Create an account on Render's website or select an eligible free-tier workspace that you already have. In its dashboard, go to Billing and supply a valid payment method if one is missing. Find the credit balance area, enter GITPUSH2027 and apply the code. Look for the credit before deploying anything that costs money. The offer has limited redemptions and permits one per person, so seeing the promotion does not ensure that your account can claim it. Redeem it by January 2 at 11:59 p.m. Pacific time. The company has not published a country-by-country eligibility list for this offer. Redemption does not change the workspace plan or start any service automatically. The balance stays in the workspace where you redeem it.",
+      "heading": "How to apply the code"
+    },
+    {
+      "text": "If your project only needs an occasional web demo, Render's existing free option might be sufficient without claiming the holiday credit. Free web services sleep after fifteen minutes without incoming traffic and share 750 instance hours per workspace each month. A free Postgres database is limited to one gigabyte and expires after thirty days. Export anything you need to keep before that expiry. A small paid service can make sense when an agent or a webhook must respond without waiting for a free server to wake. A paid server continues billing while it runs, even when no users visit. For intermittent code execution, a sandbox that can suspend between tasks may fit better than an always-on service.",
+      "heading": "When the ordinary free tier is enough"
+    },
+    {
+      "text": "The fifteen dollars is a billing credit, not a hard spending ceiling. Render applies it when the monthly bill closes, so the visible credit balance may not fall while your service runs. Its credit documentation says any remaining charge is billed to the payment method on the workspace. Unused promotional credits expire two months after redemption, even if a project is still active. Storage, data transfer and additional instances can increase the bill. Check the estimated usage before leaving a service running and review the next billing statement. Suspend resources that you do not need, and export data before removing a database. Do not assume that adding a promo code makes future hosting free.",
+      "heading": "Where the gift can turn into a bill"
+    }
+  ],
+  "kind": "story",
+  "lede": "Render announced a $15 holiday credit on December 23 for eligible new and free-tier workspaces. Developers can use it to run a small web app, an agent's isolated computer or background jobs while testing what they would normally pay for cloud hosting.",
+  "slug": "render-holiday-15-cloud-credits",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Eligible new or free-tier workspaces; one redemption per person"
+    },
+    {
+      "label": "Price",
+      "value": "$15 in credits; payment method required, excess use billed"
+    },
+    {
+      "label": "Ends",
+      "value": "2 January 2027, 11:59 p.m. Pacific time"
+    },
+    {
+      "label": "Credit expiry",
+      "value": "Two months after redemption"
+    },
+    {
+      "label": "Hobby plan",
+      "value": "$0 monthly workspace fee"
+    },
+    {
+      "label": "Redeem code",
+      "value": "GITPUSH2027"
+    }
+  ],
+  "title": "Render offers $15 in cloud credits for apps and AI agents until 2 January",
+  "topic": "dev-tools",
+  "claims": [
+    {
+      "text": "Render announced $15 in credits on December 23, 2026, with a January 2, 2027 redemption deadline.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Each person may redeem once; the offer is available to eligible new or free-tier workspaces and requires a payment method.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Credits apply at monthly billing and any uncovered balance is charged to the payment method.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Sandbox CPU is charged at $0.12 per CPU-hour and provisioned memory at $0.019 per GB-hour.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "Free web services have 750 shared monthly instance hours, while free Postgres expires after 30 days.",
+      "source": 4,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Your next side project has a smaller hosting bill.",
+    "long": "A working prototype still needs somewhere to run. Render's holiday code GITPUSH2027 adds $15 in credits to eligible new or free-tier workspaces. Claim by January 2 at 11:59 p.m. Pacific time. The credit can offset hosting, an agent sandbox or other eligible workspace charges. It lasts two months from redemption, requires a payment method, and does not limit future bills. One redemption per person, with limited availability.",
+    "take": "For a prototype, we would claim the credit only when the app is ready to test. A free deployment may be enough; paid resources should have a clear cost and stopping point.",
+    "short": "Render is offering $15 in hosting credits to eligible new and free-tier workspaces. Claim by January 2. A payment method is required, and the credits expire after two months.",
+    "hashtags": [
+      "Render",
+      "CloudHosting",
+      "AgentDevelopment",
+      "WebDevelopment"
+    ],
+    "keyFacts": [
+      "$15 in Render hosting credits",
+      "Redeem by 2 January 2027",
+      "Credits last two months after redemption",
+      "Payment method required",
+      "One redemption per person"
+    ],
+    "priority": 3,
+    "voiceover": "Your next side project has a smaller hosting bill. Render offers fifteen dollars in cloud credits for eligible workspaces through January second. A payment method is required and excess usage costs money."
+  },
+  "sources": [
+    {
+      "url": "https://render.com/blog/git-push-into-2027",
+      "date": "2026-12-23",
+      "title": "Render announces $15 in holiday credits",
+      "publisher": "Render"
+    },
+    {
+      "url": "https://render.com/docs/credits",
+      "date": "2026-12-27",
+      "title": "Redeeming Render Credits",
+      "publisher": "Render Docs"
+    },
+    {
+      "url": "https://render.com/pricing",
+      "date": "2026-12-27",
+      "title": "Render pricing",
+      "publisher": "Render"
+    },
+    {
+      "url": "https://render.com/docs/sandboxes-limits",
+      "date": "2026-12-27",
+      "title": "Limits and pricing for Render Sandboxes",
+      "publisher": "Render Docs"
+    },
+    {
+      "url": "https://render.com/docs/free",
+      "date": "2026-12-27",
+      "title": "Deploy for Free",
+      "publisher": "Render Docs"
+    },
+    {
+      "url": "https://render.com/docs/workflows-limits",
+      "date": "2026-12-27",
+      "title": "Limits and pricing for Render Workflows",
+      "publisher": "Render Docs"
+    }
+  ],
+  "eventDate": "2026-12-23",
+  "titleAccent": "$15 in cloud credits",
+  "buildersNote": "If you have a small agent or app ready to test, open the Render dashboard and try GITPUSH2027 on an eligible Hobby workspace before January 2. Confirm the balance, estimate the expected monthly charge and set a calendar check before the two-month credit expiry. Keep your model provider's bill separate.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-27T06:17:35Z"
+}

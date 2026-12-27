@@ -1,0 +1,40 @@
+{
+  "engine": 2,
+  "template": "cutout",
+  "headline": [
+    "RENDER OFFERS",
+    "$15 CLOUD CREDIT"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Render",
+      "icon": "render"
+    }
+  ],
+  "mood": "up",
+  "seed": 189441,
+  "sources": {
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "$15",
+    "label": "claim by 2 Jan"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
