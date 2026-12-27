@@ -1,0 +1,166 @@
+{
+  "dek": "GitHub has expanded credential scanning for public repositories at no cost, with three Anthropic OAuth credential types now covered by default when push protection is enabled.",
+  "body": [
+    {
+      "text": "When a developer connects an AI tool to a service, that connection often uses a private credential. Accidentally including one in a code file can give another person access with the credential's existing permissions. GitHub's update adds recognition for three kinds of Anthropic OAuth credentials: access tokens, refresh tokens and client secrets. It also detects Baseten API keys, plus two credential types from LogicMonitor and Stone Pagamentos. These are six additions to its existing secret scanning coverage. This is not a new AI model or a change to an Anthropic subscription. It is a practical improvement to the guardrails around storing and sharing source code.",
+      "heading": "The credentials GitHub now recognizes"
+    },
+    {
+      "text": "Secret scanning looks for known types of sensitive credentials in a repository and can surface alerts to the people managing it. Push protection works earlier, at the point when a contributor tries to send changes to GitHub. The December 26 change adds the three Anthropic OAuth types to the set that push protection blocks by default when the protection is enabled. The announcement does not promise that Baseten, LogicMonitor or Stone credentials receive the same new default block. Baseten is also a secret scanning partner. If GitHub detects a Baseten API key in public code, it sends a report to Baseten. The provider can then assess the exposed credential and decide how to revoke or replace it.",
+      "heading": "An alert and a blocked upload are different"
+    },
+    {
+      "text": "Open your repository on GitHub.com using a browser. If you have administrative access, open Settings and look for Advanced Security under the Security and quality section. GitHub's setup guide shows controls for Secret Protection and Push protection in that area. On a public project, enable the available free alerts and repository protection if they are not already active. A separate GitHub account setting protects your own pushes to public repositories by default. Repository-level protection has its own setting, which is not automatically enabled everywhere. The distinction matters if other people or agents contribute changes to your project. In a protected repository, review the Secret scanning alerts under the Security and quality tab. You do not need to paste a real credential into a test commit to check that the controls exist.",
+      "heading": "How to check your own repository"
+    },
+    {
+      "text": "GitHub makes the new pattern-based protections available to public repositories without a Secret Protection license fee. A private or internal repository owned by an organization can use them when GitHub Secret Protection is enabled on an eligible GitHub Team or Enterprise Cloud plan. Do not assume a regular private repository in a personal account has the same coverage. GitHub lists the paid Secret Protection product at nineteen dollars per active committer each month, on top of any applicable base plan cost. Its cost estimator looks at eligible contributors who have had a commit pushed to the selected repositories in the previous ninety days. Two active committers would correspond to an estimated thirty-eight dollars a month for this add-on at the listed rate. The separately metered scanning of generic secrets using AI is different from these new named credential detectors.",
+      "heading": "Free public projects and paid private projects"
+    },
+    {
+      "text": "A scanning alert is a warning, not proof that nobody used the credential before it was found. If an active key or token was exposed, invalidate it at its issuing service and replace it where your application needs access. Review the provider's records for unauthorized use and check that affected services work with their new credentials. Deleting the latest line of code alone does not invalidate a previously exposed key. Keep sensitive values in a secure secrets store or the appropriate environment configuration, outside source files. Continue to use local checks before committing. The new patterns cover specific credential formats; no absence of alerts guarantees that every secret in a project is safe.",
+      "heading": "What to do when a real secret was exposed"
+    }
+  ],
+  "kind": "story",
+  "lede": "GitHub added six credential detectors on December 26, including Anthropic OAuth secrets and Baseten API keys. People building AI-powered apps can now receive alerts for more exposed credentials and prevent certain Anthropic secrets from reaching a protected repository.",
+  "slug": "github-anthropic-baseten-secret-scanning",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Public repositories and eligible organization repositories with Secret Protection enabled"
+    },
+    {
+      "label": "Price",
+      "value": "Free for public repositories; paid Secret Protection $19 per active committer per month"
+    },
+    {
+      "label": "New detectors",
+      "value": "6 across 4 providers"
+    },
+    {
+      "label": "New default push blocks",
+      "value": "3 Anthropic OAuth credential types"
+    },
+    {
+      "label": "Partner notification",
+      "value": "Baseten keys detected in public repositories"
+    }
+  ],
+  "title": "GitHub adds 6 secret detectors including Anthropic OAuth and Baseten keys",
+  "topic": "dev-tools",
+  "claims": [
+    {
+      "text": "GitHub added six credential recognition patterns across Anthropic, Baseten, LogicMonitor and Stone on December 26.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "With push protection enabled, three Anthropic OAuth credential types are now blocked by default.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Baseten receives a partner report when its API key is detected in a public repository.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Public repositories have free secret scanning; organization-owned private and internal repositories require eligible Secret Protection.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "GitHub lists $19 per active committer per month for Secret Protection.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "The account-level public push protection is on by default, separately from the repository-level control.",
+      "source": 4,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "A forgotten credential can expose an entire service.",
+    "long": "Pushing a small change should not mean exposing an AI account. GitHub now detects six additional credential types, including Anthropic OAuth access and refresh tokens, client secrets and Baseten API keys. With push protection enabled, the three Anthropic types are blocked by default. Public repositories get the new coverage free. Eligible organization-owned private repositories require GitHub Secret Protection, listed at $19 per active committer per month.",
+    "take": "The protection is useful even for a small public project, so we favor turning it on where available. It complements secure credential storage and prompt revocation when a leak happens.",
+    "short": "GitHub adds 6 credential detectors, including Anthropic OAuth and Baseten API keys. Public repositories get them free; 3 Anthropic credential types join default push protection.",
+    "hashtags": [
+      "GitHub",
+      "Anthropic",
+      "Baseten",
+      "DeveloperSecurity"
+    ],
+    "keyFacts": [
+      "6 new detectors across 4 providers",
+      "3 new Anthropic default push blocks",
+      "Free coverage for public repositories",
+      "$19 per active committer/month for paid protection",
+      "Baseten receives public key leak reports"
+    ],
+    "priority": 3,
+    "voiceover": "A forgotten credential can expose an entire service. GitHub adds six secret detectors, including Anthropic OAuth and Baseten keys. Public repositories get the new coverage free, with three Anthropic push blocks."
+  },
+  "sources": [
+    {
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "date": "2026-12-26",
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "publisher": "GitHub Changelog"
+    },
+    {
+      "url": "https://docs.github.com/en/code-security/how-tos/secure-your-secrets/detect-secret-leaks/enable-secret-scanning",
+      "date": "2026-12-27",
+      "title": "Enabling secret scanning for your repository",
+      "publisher": "GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/code-security/how-tos/secure-your-secrets/prevent-future-leaks/enable-push-protection",
+      "date": "2026-12-27",
+      "title": "Enabling push protection for your repository",
+      "publisher": "GitHub Docs"
+    },
+    {
+      "url": "https://github.com/security/advanced-security",
+      "date": "2026-12-27",
+      "title": "GitHub Advanced Security pricing",
+      "publisher": "GitHub"
+    },
+    {
+      "url": "https://docs.github.com/en/code-security/concepts/secret-security/push-protection",
+      "date": "2026-12-27",
+      "title": "Push protection",
+      "publisher": "GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/code-security/how-tos/secure-at-scale/configure-organization-security/configure-specific-tools/estimate-price",
+      "date": "2026-12-27",
+      "title": "Estimating the price of Secret Protection",
+      "publisher": "GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/billing/concepts/product-billing/github-advanced-security",
+      "date": "2026-12-27",
+      "title": "GitHub Advanced Security license billing",
+      "publisher": "GitHub Docs"
+    },
+    {
+      "url": "https://docs.github.com/en/code-security/tutorials/remediate-leaked-secrets/remediating-a-leaked-secret",
+      "date": "2026-12-27",
+      "title": "Remediating a leaked secret in your repository",
+      "publisher": "GitHub Docs"
+    }
+  ],
+  "eventDate": "2026-12-26",
+  "titleAccent": "6 secret detectors",
+  "buildersNote": "If you use Anthropic OAuth or Baseten with code stored on GitHub, open your repository's Security and quality settings and verify that scanning and push protection are available and enabled. For private organization repositories, use the cost estimate before accepting a paid add-on. For an actual leak, revoke the exposed credential through its provider and verify the replacement.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-27T07:17:39Z"
+}
