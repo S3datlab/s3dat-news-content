@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-27T11:20:34Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-27T15:19:23Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Sybil offers free open-model chat and API access until 1 January
-- Address: https://news.s3dat.com/stories/sybil-free-open-models-january-2027
+- Piece: Hover adds a stop button for Mac voice control, free through 31 December
+- Address: https://news.s3dat.com/stories/h-company-hover-free-mac-voice-control
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-27T15:19:23Z | published | Hover adds a stop button for Mac voice control, free through 31 December |
 | 2026-12-27T11:20:34Z | published | Sybil offers free open-model chat and API access until 1 January |
 | 2026-12-27T07:20:12Z | published | GitHub adds 6 secret detectors including Anthropic OAuth and Baseten keys |
 | 2026-12-27T06:19:38Z | published | Render offers $15 in cloud credits for apps and AI agents until 2 January |
