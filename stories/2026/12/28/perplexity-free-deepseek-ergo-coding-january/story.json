@@ -1,0 +1,169 @@
+{
+  "dek": "Paid subscribers can select DeepSeek V4.1 Flash or Amazon Ergo 1.0 in Perplexity's desktop apps and terminal tool without extra model token charges during the offer.",
+  "body": [
+    {
+      "text": "The offer targets the models that do the coding work inside Perplexity Computer. That is the company's agent workspace, which can work in a repository and run commands. The two eligible models have downloadable weights, but you do not need to download or host those weights to use this service. Perplexity says the waiver applies when one of them is the orchestrator, meaning the main model responsible for coordinating a task. That distinction matters if you switch to a different model, ask another model to review a change, or add a separately charged service. The announcement does not say those other actions are free. It also does not specify a token cap, speed guarantee or unlimited parallel usage. Treat the discount as a waiver of eligible model token costs, not a promise that every action in Computer costs nothing.",
+      "heading": "What is actually free"
+    },
+    {
+      "text": "Perplexity names paying Pro, Max and Enterprise subscribers. The regular consumer Pro plan is listed at $20 per month or $200 per year. Max is normally $200 per month or $2,000 per year when bought annually as a new Max subscription. If you already pay for Pro, there is no stated requirement to move to Max just to try the offer. One detail deserves attention: the model help page dated 25 December says Amazon Ergo is available in Computer to Pro and Max, but not to Enterprise Pro or Enterprise Max. That guidance predates the new announcement. Work accounts should check the actual model menu and ask their administrator about access before assuming both models are included. The announcement does not list countries or confirm coverage for every promotional or trial plan.",
+      "heading": "Which account qualifies"
+    },
+    {
+      "text": "The simplest route is to open Perplexity for Mac or Windows with your paid account, then choose the model before starting a Computer coding task. If you prefer the terminal, follow the official installation guide for your operating system. Start the Perplexity CLI and use its account sign-in, then choose the eligible model with the /model command. It supports macOS, Windows and Linux, and can work on the connected device or in Perplexity's cloud. The separate Search API command-line tool, called pplx, is billed through API credits instead. Start with a small, reversible task in a test branch, such as adding a unit test to code you maintain. Review the resulting changes and run the project's tests before applying them to your main branch. That makes it easier to compare both models on exactly the same work.",
+      "heading": "Start on an existing project"
+    },
+    {
+      "text": "Ordinary Computer tasks use credits; Perplexity lists 100 credits at one dollar. Paying consumer Pro subscriptions normally include a weekly allowance, while Max includes 10,000 monthly Computer credits. The regular billing documentation explains that some effort settings and model choices require available credits, even on a paid plan. The new announcement does not explain what happens when an account has no remaining credits. Open Usage before submitting a task, and check the session again afterwards using the /usage command if you are working in the CLI. The new promotion is separate from Perplexity's API products. It does not establish a free API endpoint for another app you are building, and it does not cancel the price of the subscription itself.",
+      "heading": "Watch the costs outside the waiver"
+    },
+    {
+      "text": "If you use an agent from another provider, this is a reasonable time to run a side-by-side trial without changing your main coding workflow. Perplexity supports changing models between messages in the same engineering session, so you can use the same tools and project context for each comparison. Check the result, time to complete, number of retries and any remaining charges. Amazon Ergo is described in Perplexity's model help page as text-only, so a coding task that depends on viewing screenshots may be a better fit for another model. January 31 is the stated end date, but the company does not give a cutoff time or a price for these models inside Computer after the offer ends. Recheck the account before starting expensive work in February.",
+      "heading": "How to judge the offer"
+    }
+  ],
+  "kind": "story",
+  "lede": "On 27 December, Perplexity announced free coding usage with DeepSeek V4.1 Flash and Amazon Ergo 1.0 for eligible paying subscribers through 31 January. Select either as the main model in the desktop app or terminal tool to avoid its token charges during the promotion.",
+  "slug": "perplexity-free-deepseek-ergo-coding-january",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Paid Pro, Max and eligible Enterprise subscribers; check model availability in your account."
+    },
+    {
+      "label": "Price",
+      "value": "$0 for eligible model tokens during the offer; Pro costs $20/month or $200/year."
+    },
+    {
+      "label": "Ends",
+      "value": "31 January 2027; cutoff time not specified."
+    },
+    {
+      "label": "Where",
+      "value": "Perplexity for Mac, Windows and the Computer CLI."
+    },
+    {
+      "label": "Models",
+      "value": "DeepSeek V4.1 Flash and Amazon Ergo 1.0."
+    },
+    {
+      "label": "Condition",
+      "value": "Select an eligible model as the orchestrator; other usage is not covered by the announcement."
+    }
+  ],
+  "title": "Perplexity makes two coding models free for paid users through 31 January",
+  "topic": "dev-tools",
+  "claims": [
+    {
+      "text": "Perplexity announced free coding usage with DeepSeek V4.1 Flash and Amazon Ergo 1.0 through 31 January.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The model waiver applies when either eligible model is chosen as the orchestrator.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The model help page dated 25 December lists Ergo for consumer Pro and Max but not either Enterprise tier.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "Perplexity CLI uses Computer credits, whereas pplx is billed separately through the API Console.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "One hundred ordinary Computer credits are priced at one dollar.",
+      "source": 4,
+      "status": "confirmed"
+    },
+    {
+      "text": "The standard consumer Pro plan costs $20 monthly or $200 annually.",
+      "source": 5,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Two coding models now have no extra token fees.",
+    "long": "A month of coding without extra token charges from two models is a useful way to compare them on real projects. Perplexity says eligible paid subscribers can select DeepSeek V4.1 Flash or Amazon Ergo 1.0 as the main model in the desktop apps or CLI until 31 January 2027. It is a model token waiver, not a free subscription or free API. Enterprise access to Ergo is unclear because the model help page lists it for consumer Pro and Max only. Check your account's model menu and compare the usage receipt after a small task.",
+    "take": "For existing paid subscribers, we would compare the models on a small test branch first. The promotion should not be treated as a promise that all agent actions are free.",
+    "short": "Perplexity is waiving eligible DeepSeek V4.1 Flash and Amazon Ergo 1.0 coding token fees through 31 January for paid subscribers. Select one as the main model.",
+    "hashtags": [
+      "Perplexity",
+      "CodingAgents",
+      "DeepSeek",
+      "AmazonErgo"
+    ],
+    "keyFacts": [
+      "Two eligible coding models",
+      "Offer runs through 31 January 2027",
+      "Paid Pro starts at $20 per month",
+      "Select the model in desktop or CLI"
+    ],
+    "priority": 5,
+    "voiceover": "Two coding models now have no extra token fees. Perplexity is waiving eligible DeepSeek Flash and Amazon Ergo model usage for paid subscribers through January thirty-first. Choose either as the main model."
+  },
+  "sources": [
+    {
+      "url": "https://teapaw.org/perplexity_ai/status/2137306673471742213",
+      "date": "2026-12-27",
+      "title": "Perplexity offer announcement (archived company post)",
+      "publisher": "Perplexity"
+    },
+    {
+      "url": "https://teapaw.org/perplexity_ai/status/2137306685383598115",
+      "date": "2026-12-27",
+      "title": "Perplexity clarification on orchestrator selection (archived company post)",
+      "publisher": "Perplexity"
+    },
+    {
+      "url": "https://www.perplexity.ai/help-center/en/articles/10354919-what-advanced-ai-models-are-included-in-my-subscription",
+      "date": "2026-12-25",
+      "title": "Available models by subscription tier",
+      "publisher": "Perplexity Help Center"
+    },
+    {
+      "url": "https://www.perplexity.ai/help-center/en/articles/2026121106-perplexity-cli-credits-billing-and-plans",
+      "date": "2026-12-18",
+      "title": "Perplexity CLI credits, billing and plans",
+      "publisher": "Perplexity Help Center"
+    },
+    {
+      "url": "https://www.perplexity.ai/help-center/en/articles/13838041-how-credits-work-on-perplexity",
+      "date": "2026-12-28",
+      "title": "How Computer credits work",
+      "publisher": "Perplexity Help Center"
+    },
+    {
+      "url": "https://www.perplexity.ai/hub",
+      "date": "2026-12-28",
+      "title": "Perplexity product and pricing FAQ",
+      "publisher": "Perplexity"
+    },
+    {
+      "url": "https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max",
+      "date": "2026-12-22",
+      "title": "Perplexity Max price and billing",
+      "publisher": "Perplexity Help Center"
+    },
+    {
+      "url": "https://www.perplexity.ai/help-center/en/articles/2026121102-use-computer-from-your-terminal-with-the-perplexity-cli",
+      "date": "2026-12-28",
+      "title": "Use Computer from your terminal",
+      "publisher": "Perplexity Help Center"
+    }
+  ],
+  "eventDate": "2026-12-27",
+  "titleAccent": "two coding models free",
+  "buildersNote": "If you already subscribe, open the desktop app or run the Computer CLI and select DeepSeek V4.1 Flash or Amazon Ergo 1.0. Use a small repository task and compare the usage receipt before and after. The offer ends on 31 January 2027.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-28T06:17:49Z"
+}

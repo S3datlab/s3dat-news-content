@@ -1,0 +1,41 @@
+{
+  "engine": 2,
+  "template": "collage",
+  "headline": [
+    "TWO CODING MODELS",
+    "FREE FOR PAID USERS",
+    "THROUGH JANUARY 31"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Perplexity",
+      "icon": "perplexity"
+    }
+  ],
+  "mood": "up",
+  "seed": 364138,
+  "sources": {
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "$0",
+    "label": "eligible model tokens"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
