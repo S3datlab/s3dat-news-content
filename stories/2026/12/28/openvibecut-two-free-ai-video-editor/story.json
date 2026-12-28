@@ -1,0 +1,165 @@
+{
+  "dek": "The open-source desktop editing workflow uses your existing coding agent to find short clips and refine the timeline without a separate editing subscription.",
+  "body": [
+    {
+      "text": "The change in version 2.0 is more substantial than another set of caption templates. The clipper now lets you preview different headline and subtitle treatments before you commit to the sections recommended by your agent. It can use spoken lines to build an opening, connect graphics to the transcript and choose supporting shots based on both the picture and the words.\n\nFor example, a small business that records a ten-minute product explanation can ask for three standalone shorts. You choose a vertical or widescreen format, specify the length and check the proposed opening of each clip. The app waits for approval before editing those moments. This is not entirely new functionality: version 1.7 introduced long-video clipping on December 21. The new release improves the selection workflow and adds timeline exports for Final Cut Pro, Resolve and Premiere Pro. That last change matters when the first edit needs the finishing tools you already know.",
+      "heading": "Make short videos from a long recording"
+    },
+    {
+      "text": "OpenVibeCut is distributed under the AGPL-3.0 open-source license. Its developer describes it as free for personal videos and paid client projects, with no OpenVibeCut account, watermark or separate paid tier. There is no timed trial to activate. The installation guide supports macOS, desktop Linux and Windows 10 from version 1803, as well as Windows 11. It requires Node 22.18 or later, npm and Chrome. The listed requirements do not specify a country restriction for the editor itself.\n\nThe model is supplied by your coding agent. That means an existing Claude Code or Codex subscription can cover the editing requests within its applicable limits. If you configure that agent for metered billing, it can cost money. The developer priced six short test edits from December 5 and 6 at API list rates: the median was $0.69, with results ranging from $0.31 to $0.92. Those figures are a small historical sample, not a guaranteed price for long recordings or for version 2.0.",
+      "heading": "Who can use it and what it costs"
+    },
+    {
+      "text": "Read the installation page, check that the required software is present, then follow its npm installation steps. Start the editor with the openvibecut command and open the local address shown in the guide in Chrome. Create a project, and connect an agent in that specific project folder. The documentation includes a dedicated connection command for Claude Code and another for Codex. For supported alternatives such as Cursor, Antigravity and Grok Build, use the connection instructions supplied inside the editor. The agent needs file access and command execution; an ordinary chat window alone is not sufficient.\n\nFor your first run, import a recording you own and ask the agent to remove repeated lines and long silences. Review the timeline before requesting more effects. To cut shorts from a linked video, the editor may need to download a helper program. Give it only sources you have permission to use, and check the platform's download terms. If you already installed OpenVibeCut, the documentation lists updating through the package manager or its installer.",
+      "heading": "Set it up and make the first cut"
+    },
+    {
+      "text": "Unlike a service that returns only a finished clip, this editor shares its project with the coding agent. You can move a title, adjust caption timing or correct a cut manually without another model request. The editor's documentation lists finished video exports up to 4K at 60 frames per second. Version 2.0 also adds the option to transfer an editable project to another editor, although the release notes do not promise that every effect will transfer perfectly. Test that with a short project before using it on client work.\n\nThe important catch is privacy. According to the project's privacy explanation, the app keeps source footage, editing files, speech recognition and rendering on your computer. Your agent can still send transcripts, selected images from footage and instructions to its own provider. Check the plan's data terms before working with sensitive recordings. A local editor does not automatically make the entire AI workflow offline. For anyone already paying for a coding assistant, however, testing one short clip has a much lower barrier than adding another video subscription.",
+      "heading": "Keep the timeline and the final decision"
+    }
+  ],
+  "kind": "story",
+  "lede": "Independent developer Manoj Kumar released OpenVibeCut 2.0 on December 27, making its free AI video editor better suited to repurposing long recordings. Creators can approve suggested highlights, preview caption and headline styles, and continue editing the resulting timelines in three established editing applications.",
+  "slug": "openvibecut-two-free-ai-video-editor",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Mac, Windows 10/11 and desktop Linux users with a compatible coding agent"
+    },
+    {
+      "label": "Price",
+      "value": "Free editor; editing requests consume your existing agent allowance or incur its own charges"
+    },
+    {
+      "label": "Release",
+      "value": "Version 2.0.0, December 27, 2026"
+    },
+    {
+      "label": "Timeline export",
+      "value": "Final Cut Pro, DaVinci Resolve and Adobe Premiere Pro"
+    },
+    {
+      "label": "Video export",
+      "value": "Up to 4K at 60 fps; MP4, WebM, MOV or GIF"
+    },
+    {
+      "label": "License",
+      "value": "AGPL-3.0; personal and commercial video editing"
+    }
+  ],
+  "title": "OpenVibeCut 2.0 adds a redesigned clipper and editable exports to its free editor",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Version 2.0 was published on December 27 and adds timeline exports for Final Cut Pro, DaVinci Resolve and Premiere Pro.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The editor is free under AGPL-3.0 and has no separate account or watermark.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The documented installation requires Node 22.18 or later, npm and Chrome on a supported computer.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The developer measured six short edits at API list rates between $0.31 and $0.92 before version 2.0.",
+      "source": 4,
+      "status": "claimed"
+    },
+    {
+      "text": "The developer says source footage remains local in OpenVibeCut, while agent inputs can go to that agent's provider.",
+      "source": 5,
+      "status": "claimed"
+    },
+    {
+      "text": "The clipper lets the user review selected moments before editing and creates separately editable projects.",
+      "source": 6,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Your coding agent can edit your next video.",
+    "long": "A rough cut does not have to lock you into a new editor. OpenVibeCut 2.0 now previews headline and caption styles before you approve selected short clips, and exports editable timelines to Final Cut Pro, DaVinci Resolve and Premiere Pro. The open-source editor has no separate subscription or watermark. Its AI requests still count toward your coding agent's existing plan or metered charges. Footage stays local in the editor, but an agent may send transcripts and stills to its own provider.",
+    "take": "We would test one short recording with an existing coding agent before adding another subscription. Check caption accuracy and timeline transfer before sending a client a finished video.",
+    "short": "OpenVibeCut 2.0 improves the free clipper and adds editable exports for Final Cut Pro, DaVinci Resolve and Premiere Pro. Your coding agent uses its existing allowance.",
+    "hashtags": [
+      "OpenVibeCut",
+      "VideoEditing",
+      "Codex",
+      "ClaudeCode"
+    ],
+    "keyFacts": [
+      "Version 2.0 released on December 27",
+      "3 professional timeline export targets",
+      "Free editor, existing agent limits apply",
+      "Up to 4K and 60 fps video export"
+    ],
+    "priority": 4,
+    "voiceover": "Your coding agent can edit your next video. OpenVibeCut two point zero improves short clip selection and adds editable exports for three professional editors, with no separate editing fee."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/manoswe/OpenVibeCut/releases/tag/v2.0.0",
+      "date": "2026-12-27",
+      "title": "OpenVibeCut 2.0.0 release",
+      "publisher": "OpenVibeCut"
+    },
+    {
+      "url": "https://openvibecut.com/blog/free-open-source-ai-video-editor",
+      "date": "2026-12-26",
+      "title": "Free, open-source editor and license",
+      "publisher": "OpenVibeCut"
+    },
+    {
+      "url": "https://openvibecut.com/docs",
+      "date": "2026-12-28",
+      "title": "Installation documentation",
+      "publisher": "OpenVibeCut"
+    },
+    {
+      "url": "https://openvibecut.com/blog/edit-videos-with-claude-code",
+      "date": "2026-12-26",
+      "title": "Editing with Claude Code and Codex",
+      "publisher": "OpenVibeCut"
+    },
+    {
+      "url": "https://openvibecut.com/blog/what-a-video-costs",
+      "date": "2026-12-08",
+      "title": "Cost of six measured short edits",
+      "publisher": "OpenVibeCut"
+    },
+    {
+      "url": "https://openvibecut.com/blog/what-leaves-your-computer",
+      "date": "2026-12-09",
+      "title": "What leaves your computer",
+      "publisher": "OpenVibeCut"
+    },
+    {
+      "url": "https://openvibecut.com/docs/clip-a-long-video",
+      "date": "2026-12-28",
+      "title": "Clipping a long video documentation",
+      "publisher": "OpenVibeCut"
+    },
+    {
+      "url": "https://openvibecut.com/docs/editor",
+      "date": "2026-12-28",
+      "title": "Editor and export documentation",
+      "publisher": "OpenVibeCut"
+    }
+  ],
+  "eventDate": "2026-12-27",
+  "titleAccent": "editable exports",
+  "buildersNote": "Start with the 2.0 release and installation guide at openvibecut.com. Try one owned recording with your existing agent, check the transcript and timeline, then test an editable export into your usual editor before moving a real project.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-28T15:17:28Z"
+}
