@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-28T11:21:20Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-28T11:26:09Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Lovable offers up to 20 free credits for building a mobile app until 31 December
-- Address: https://news.s3dat.com/stories/lovable-mobile-app-free-20-credits-december
+- Piece: Flova launches Koda for Mac and Windows with editable AI video timelines
+- Address: https://news.s3dat.com/stories/flova-koda-desktop-ai-video-editor
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-28T11:26:09Z | published | Flova launches Koda for Mac and Windows with editable AI video timelines |
 | 2026-12-28T11:21:20Z | published | Lovable offers up to 20 free credits for building a mobile app until 31 December |
 | 2026-12-28T06:20:53Z | published | Perplexity makes two coding models free for paid users through 31 January |
 | 2026-12-27T15:19:23Z | published | Hover adds a stop button for Mac voice control, free through 31 December |
@@ -27,4 +28,3 @@ Updated 2026-12-28T11:21:20Z. Pieces are written in our office and published by 
 | 2026-12-24T11:05:43Z | published | Kiro offers 10,000 bonus coding credits to users who upgrade by 31 December |
 | 2026-12-24T06:04:12Z | published | Google Vids offers up to 25 free video generations until 31 January |
 | 2026-12-23T21:17:22Z | published | Claude adds 3D modeling and print exports to paid plans |
-| 2026-12-23T21:02:25Z | published | Grok Bot doubles weekly usage limits until 4 January |
