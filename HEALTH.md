@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-27T15:19:23Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-28T06:20:53Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Hover adds a stop button for Mac voice control, free through 31 December
-- Address: https://news.s3dat.com/stories/h-company-hover-free-mac-voice-control
+- Piece: Perplexity makes two coding models free for paid users through 31 January
+- Address: https://news.s3dat.com/stories/perplexity-free-deepseek-ergo-coding-january
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-28T06:20:53Z | published | Perplexity makes two coding models free for paid users through 31 January |
 | 2026-12-27T15:19:23Z | published | Hover adds a stop button for Mac voice control, free through 31 December |
 | 2026-12-27T11:20:34Z | published | Sybil offers free open-model chat and API access until 1 January |
 | 2026-12-27T07:20:12Z | published | GitHub adds 6 secret detectors including Anthropic OAuth and Baseten keys |
@@ -27,4 +28,3 @@ Updated 2026-12-27T15:19:23Z. Pieces are written in our office and published by 
 | 2026-12-23T21:17:22Z | published | Claude adds 3D modeling and print exports to paid plans |
 | 2026-12-23T21:02:25Z | published | Grok Bot doubles weekly usage limits until 4 January |
 | 2026-12-23T20:25:53Z | published | Anthropic doubles Claude usage until 3 January with a one-time reset |
-| 2026-12-23T01:40:10Z | published | US chip export bill would give Congress 15 days’ notice before approvals |
