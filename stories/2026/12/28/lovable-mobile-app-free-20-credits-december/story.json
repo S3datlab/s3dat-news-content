@@ -1,0 +1,151 @@
+{
+  "dek": "The offer covers one eligible message that creates an iPhone and Android app, including on the free plan, with separate costs for publishing.",
+  "body": [
+    {
+      "text": "Lovable has expanded from websites to installable phone apps. It generates the screens and navigation using Expo and React Native, which let the same project target iPhone and Android. The beta also supports native capabilities such as the camera and push notifications. If your app needs sign-in and saved records, a companion website can supply the backend. A business that already has a compatible Lovable website can add a phone app that uses the same accounts and database. Older Lovable sites built with React and Vite must be upgraded to TanStack Start in a separate, normally charged step first. The most practical starting point is a small app with a single clear purpose, such as letting staff record completed appointments. You can get a basic version in front of testers before deciding whether it is worth publishing.",
+      "heading": "What you can build"
+    },
+    {
+      "text": "The promotion is available on Free, Pro and Business plans, provided you have permission to create projects. The detailed terms limit it to one redemption per account across all workspaces. It applies automatically to the message in which Lovable actually adds a mobile app. A few credits must be available to start that message, because preliminary work may be charged before the system returns those credits as a bonus. Returned credits expire after 30 days. The ordinary Free plan offers five daily build credits, capped at 30 per month. The offer does not cover separate clarification messages, imported projects, projects created from templates, remixes or drafts. The announcement also excludes Goal Mode. If the app-adding step happens but the build fails afterwards, the promotion has still been used. Unused portions of the 20-credit allowance do not carry over.",
+      "heading": "How the free credits work"
+    },
+    {
+      "text": "Sign in to Lovable on the web or desktop and start a new project, or open the main chat of an eligible existing project. Specify that you want installable iPhone and Android apps, then describe the screens and user flow. Avoid adding optional imagery or video generation to the first request because those have separate charges. Near the 20-credit limit, Lovable pauses and offers a choice to continue at regular pricing or stop. The terms allow up to five extra credits without a charge for finishing the current step and wrapping up. Once a draft app exists, open the phone preview and walk through it with sample data. Workspaces on Free, Pro and Business have ten simulator credits each week, equivalent to roughly two hours according to Lovable. Test the main interaction before consuming more credits on refinements.",
+      "heading": "Try it with a small project"
+    },
+    {
+      "text": "A personal Android test build can be downloaded by scanning a QR code without obtaining a Google Play developer account. Testing through TestFlight on an iPhone requires an Apple Developer Program membership, which costs $99 per year. TestFlight builds expire after 90 days. Google Play charges a one-time $25 developer registration fee for publishing, and certain new personal developer accounts must complete a closed test with 12 testers for 14 consecutive days. Lovable can prepare store materials and sign the builds, but Apple and Google still review submissions. The offer does not pay either store. Simulator builds, device installation builds and store upload builds themselves do not use Lovable build credits; future edits, generated media and some running costs can. Review the project, its permissions and its privacy disclosures before sending it for store review.",
+      "heading": "Installing is different from publishing"
+    },
+    {
+      "text": "The time-limited benefit is a head start on building, not a finished product or a free year of hosting. For an existing website, ask whether a native app is necessary before duplicating the interface. A browser-based app may be enough if you only need it accessible on phones. Lovable's mobile beta creates one mobile app per project and cannot remove it afterwards without starting another project. Testing builds may also share the same database as the published site, so avoid using live customer data for your first experiment. A new project with fictional records is a safer way to see what the tool produces. The promotion ends on 31 December at 23:59 Central European Time. After that, even the first mobile app message uses ordinary build credits.",
+      "heading": "Spend the credits on the right thing"
+    }
+  ],
+  "kind": "story",
+  "lede": "On 17 December, Lovable opened native mobile app building in beta and introduced a temporary offer of up to 20 free credits. Until 31 December, eligible accounts can use it to start an app for both iPhone and Android or add one to a suitable web project.",
+  "slug": "lovable-mobile-app-free-20-credits-december",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Free, Pro and Business accounts with permission to create projects; one redemption per account."
+    },
+    {
+      "label": "Price",
+      "value": "Up to 20 build credits covered; subsequent work uses regular credits."
+    },
+    {
+      "label": "Ends",
+      "value": "31 December 2026, 23:59 CET."
+    },
+    {
+      "label": "Platforms",
+      "value": "iPhone and Android apps built with Expo and React Native."
+    },
+    {
+      "label": "Preview allowance",
+      "value": "10 simulator credits per week for eligible workspaces."
+    },
+    {
+      "label": "Store accounts",
+      "value": "Apple Developer Program $99/year; Google Play developer registration $25 once."
+    }
+  ],
+  "title": "Lovable offers up to 20 free credits for building a mobile app until 31 December",
+  "topic": "dev-tools",
+  "claims": [
+    {
+      "text": "Lovable introduced native mobile app building on 17 December 2026.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The promotion covers up to 20 credits once per account, on every plan except Enterprise, through 31 December at 23:59 CET.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "If the mobile app is added before a build fails, the offer still counts as used.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Apple developer membership costs $99 a year, while Google Play registration costs $25 once.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "Free workspaces receive five daily build credits up to 30 a month and ten weekly simulator credits.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "Installed app test builds can share the database of the published project.",
+      "source": 2,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Your first app can get a free head start.",
+    "long": "A small phone app is now a useful experiment even before you pay for a publishing account. Lovable opened native iPhone and Android app building on 17 December, and its offer covers up to 20 credits for one qualifying app-adding message. Free, Pro and Business accounts can use it once across their workspaces. Start a new project or open an eligible existing project, describe the mobile app, then test it in the phone preview. The offer ends on 31 December at 23:59 CET. Apple and Google developer registration, later edits and some running costs are separate.",
+    "take": "We would use the free credits to test one focused workflow with fictional records and check the preview before paying for a store account.",
+    "short": "Lovable covers up to 20 build credits for one eligible mobile app message through 31 December. Free accounts qualify, but store registration fees are separate.",
+    "hashtags": [
+      "Lovable",
+      "AppBuilding",
+      "ReactNative",
+      "NoCode"
+    ],
+    "keyFacts": [
+      "Up to 20 credits for one message",
+      "Ends 31 December at 23:59 CET",
+      "10 weekly simulator credits",
+      "Apple membership is $99 per year"
+    ],
+    "priority": 4,
+    "voiceover": "Your first app can get a free head start. Lovable is covering up to twenty build credits for one eligible iPhone and Android app message through December thirty-first."
+  },
+  "sources": [
+    {
+      "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
+      "date": "2026-12-17",
+      "title": "Create native mobile apps with Lovable",
+      "publisher": "Lovable"
+    },
+    {
+      "url": "https://docs.lovable.dev/promotions/mobile-app-promo-december",
+      "date": "2026-12-17",
+      "title": "December mobile app promotion terms",
+      "publisher": "Lovable Documentation"
+    },
+    {
+      "url": "https://docs.lovable.dev/features/mobile-apps",
+      "date": "2026-12-28",
+      "title": "Build iPhone and Android apps",
+      "publisher": "Lovable Documentation"
+    },
+    {
+      "url": "https://docs.lovable.dev/introduction/subscription-plans",
+      "date": "2026-12-28",
+      "title": "Subscription plans",
+      "publisher": "Lovable Documentation"
+    },
+    {
+      "url": "https://lovable.dev/pricing",
+      "date": "2026-12-28",
+      "title": "Pricing and usage",
+      "publisher": "Lovable"
+    }
+  ],
+  "eventDate": "2026-12-17",
+  "titleAccent": "20 free credits",
+  "buildersNote": "Open a new Lovable project and ask for an iPhone and Android app with one useful workflow. Use the main project chat before 31 December at 23:59 CET, then inspect the phone preview and stop at the spending prompt if you want to stay within the offer.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-28T11:18:16Z"
+}

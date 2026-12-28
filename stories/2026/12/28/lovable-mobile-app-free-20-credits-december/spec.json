@@ -1,0 +1,41 @@
+{
+  "engine": 2,
+  "template": "portrait",
+  "headline": [
+    "BUILD A PHONE APP",
+    "20 FREE CREDITS"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Lovable",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 204670,
+  "sources": {
+    "logo-1.png": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/46/7b/b6467b0a-91eb-c92b-c9dc-46abffa7cd6c/app-icon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "20",
+    "label": "credits until 31 Dec"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
