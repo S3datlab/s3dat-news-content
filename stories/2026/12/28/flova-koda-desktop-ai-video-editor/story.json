@@ -1,0 +1,157 @@
+{
+  "dek": "The new desktop app lets an agent edit existing footage and build effects while you adjust the same timeline by hand or export it to another editor.",
+  "body": [
+    {
+      "text": "Flova has previously focused on generating videos from prompts and assembling them online. Koda brings the work to a desktop application that can import or link media already on your computer. Its pitch is that an agent can operate on an actual edit, including individual video clips, captions and audio tracks. Instead of requesting a new video every time, you can ask for a change to a particular section of existing footage. Flova says the editor can search for a visual description among the clips and line up recordings from multiple cameras using their sound. It can also remove unwanted pauses from an interview and help prepare titles or visual effects. These are useful starting points when you already have material to edit. They are product capabilities described by Flova, not measurements of how reliably every edit will succeed.",
+      "heading": "An editor that works with your footage"
+    },
+    {
+      "text": "The desktop timeline lets you adjust clip placement, length and sound levels yourself. If you want an agent to change a specific visual detail, mark the relevant frame or select a range and explain the desired result. You can compare the revision with the earlier version by holding the V key. Flova says the original media files are preserved during editing. It also describes local speech transcription and voice noise reduction when the required models are installed. That does not mean all processing stays on your computer. Koda offers cloud models for generating material, and Flova's privacy policy covers uploaded media and prompts. Use footage you are allowed to process, especially when working for customers. For a first experiment, try one short clip that contains no confidential material, then check exactly what the agent modified.",
+      "heading": "Keep control of the cut"
+    },
+    {
+      "text": "Download the installer from the official Koda page. A Mac needs Apple silicon, starting with the M1 generation; the Windows release requires a 64-bit PC. The website does not list a country-by-country rollout or a specific minimum amount of memory. Once the application is running, you can use a connected local agent through its own account. Koda names Claude Code, Codex, Antigravity and WorkBuddy as supported examples. Other agents compatible with its connection protocol can be configured in the settings. Their existing account limits and permissions still apply. For teams working in another editor, Koda says it can export project drafts for CapCut and project files using FCPXML or OTIO. Standard clips stay editable, while elements and effects the export format cannot represent become rendered footage. Test an export before moving an important ongoing project.",
+      "heading": "Use your existing tools"
+    },
+    {
+      "text": "Koda's launch page shows Starter at a rounded $17 monthly equivalent with annual billing and 2,100 credits each month. The annual Starter card also lists a 10,000-credit first-month bonus, valid for three months. Flova's general personal plans start at $20 with monthly billing. The company advertises up to 90% off official API rates on two featured models and eligible annual subscriptions with a full credit rebate in the first year. A credit rebate is not a refund of your subscription payment. The exact credit cost depends on the model and work requested. The limited-time rebate campaign is active until 10 January 2027 at 16:00 UTC. The company offers a limited free allowance for its general creation service, but it does not spell out a separate guaranteed Koda allowance or a free export quota. Check the actual credit quote in the desktop application before starting a paid task.",
+      "heading": "What the plans cost"
+    },
+    {
+      "text": "Koda is an option for preparing a rough cut or effects while keeping technique and final selection in your hands. It differs from a standalone video generator because you can work with clips already recorded and continue refining a shared timeline. If you normally finish work in Premiere Pro, Final Cut Pro or another desktop editor, its export functions are more relevant than a catalogue of new generation models. A successful demonstration would be a short interview or product clip with timing, one visual change and a clean handoff. Review the original and exported project side by side, including captions and volume. Until the actual local-agent connection and output quality are tested on your setup, there is little reason to commit to an annual plan.",
+      "heading": "Where it fits in a real workflow"
+    }
+  ],
+  "kind": "story",
+  "lede": "On 28 December, Flova launched Koda, a desktop editor that turns written directions into cuts, motion graphics and visual effects. It supports Mac and Windows and can work with existing footage, while preserving the option to edit clips manually.",
+  "slug": "flova-koda-desktop-ai-video-editor",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Apple silicon Macs from M1 and 64-bit Windows PCs; Intel Macs are not supported."
+    },
+    {
+      "label": "Price",
+      "value": "Koda lists Starter at $17/month equivalent on annual billing; cloud tasks may use credits."
+    },
+    {
+      "label": "Local agents",
+      "value": "Claude Code, Codex, Antigravity, WorkBuddy and other ACP-compatible agents."
+    },
+    {
+      "label": "Export",
+      "value": "CapCut draft, FCPXML or OTIO; unsupported effects are rendered."
+    },
+    {
+      "label": "Starter credits",
+      "value": "2,100 per month; annual launch card shows a 10,000-credit first-month bonus."
+    },
+    {
+      "label": "Launch rebate",
+      "value": "Eligible annual plans advertise up to a full credit rebate in the first year."
+    }
+  ],
+  "title": "Flova launches Koda for Mac and Windows with editable AI video timelines",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Flova launched Koda on 28 December for Apple silicon Macs and 64-bit Windows PCs.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Koda offers manual timeline editing and supports connecting named local agents.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Koda can export CapCut drafts, FCPXML and OTIO projects, rendering unsupported effects.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Flova says transcription and voice noise reduction can run locally with the necessary models installed.",
+      "source": 0,
+      "status": "claimed"
+    },
+    {
+      "text": "The Starter annual card lists 2,100 monthly credits at $17 per month equivalent.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The launch announcement advertises a credit rebate of up to 365 days.",
+      "source": 2,
+      "status": "claimed"
+    }
+  ],
+  "social": {
+    "hook": "Your agent can work on the same timeline.",
+    "long": "A useful video agent should let you keep editing when its first cut is not right. Flova launched Koda for Mac and Windows on 28 December. The desktop editor can work on imported footage, use a local agent, and keep individual clips editable where its export formats support them. The annual Starter pricing card shows 2,100 monthly credits at a rounded $17 per month. Cloud tasks may consume credits and the first-year promotional rebate is not a cash refund. Try one short project before switching from your current editor.",
+    "take": "We would judge Koda by whether a revised clip remains easy to edit and export, before spending money on more generation capacity.",
+    "short": "Flova Koda is available on Apple silicon Macs and 64-bit Windows PCs. Edit existing footage with an agent, adjust the timeline yourself and export to other tools.",
+    "hashtags": [
+      "FlovaKoda",
+      "VideoEditing",
+      "MotionGraphics",
+      "PostProduction"
+    ],
+    "keyFacts": [
+      "M1 or later on Mac",
+      "64-bit Windows supported",
+      "2,100 monthly Starter credits",
+      "Export to CapCut, FCPXML or OTIO"
+    ],
+    "priority": 4,
+    "voiceover": "Your agent can work on the same timeline. Flova launched Koda on Mac and Windows, bringing written editing requests, manual cuts and project exports into one desktop app."
+  },
+  "sources": [
+    {
+      "url": "https://uk.advfn.com/stock-market/share-news/Flova-Launches-Koda-an-AI-Video-Editor-for-Creati/99968845",
+      "date": "2026-12-28",
+      "title": "Flova launches Koda desktop editor",
+      "publisher": "FLOVA PTE. LTD. via GlobeNewswire"
+    },
+    {
+      "url": "https://koda.flova.ai/",
+      "date": "2026-12-28",
+      "title": "Koda desktop workspace, download and pricing",
+      "publisher": "Flova"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HUIqmodLbfE",
+      "date": "2026-12-27",
+      "title": "Day 1: Koda desktop launch",
+      "publisher": "FlovaAI"
+    },
+    {
+      "url": "https://www.flova.ai/en/ai-info-page/",
+      "date": "2026-12-28",
+      "title": "Personal and team plans",
+      "publisher": "Flova"
+    },
+    {
+      "url": "https://www.flova.ai/en/docs/account-billing/subscription-credits/",
+      "date": "2026-12-28",
+      "title": "Subscriptions and credit rules",
+      "publisher": "Flova Documentation"
+    },
+    {
+      "url": "https://www.flova.ai/en/privacy-policy/",
+      "date": "2026-11-27",
+      "title": "Privacy policy",
+      "publisher": "Flova"
+    }
+  ],
+  "eventDate": "2026-12-28",
+  "titleAccent": "editable AI video timelines",
+  "buildersNote": "Download Koda from its official page for an M1-or-newer Mac or 64-bit Windows PC. Try a short clip, inspect the changes and the export, and review the credit estimate before enabling any paid cloud work.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-28T11:24:05Z"
+}
