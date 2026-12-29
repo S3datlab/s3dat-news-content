@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-29T07:21:08Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-29T11:20:07Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Unsloth Desktop beta brings local image, video and 8 audio tools into one studio
-- Address: https://news.s3dat.com/stories/unsloth-desktop-beta-local-image-video-audio-studio
+- Piece: Claude-Mem 18 adds personal memory with 35 categories to Claude Code and Codex
+- Address: https://news.s3dat.com/stories/claude-mem-personal-ai-35-memory-categories
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-29T11:20:07Z | published | Claude-Mem 18 adds personal memory with 35 categories to Claude Code and Codex |
 | 2026-12-29T07:21:08Z | published | Unsloth Desktop beta brings local image, video and 8 audio tools into one studio |
 | 2026-12-29T07:06:01Z | published | Aristotto adds 26 facial expressions and connected film cards to Director |
 | 2026-12-29T06:20:25Z | published | OpenAI adds iPhone and iPad app previews to Codex Cloud without Xcode setup |
@@ -27,4 +28,3 @@ Updated 2026-12-29T07:21:08Z. Pieces are written in our office and published by 
 | 2026-12-25T11:20:13Z | published | Picsart launches Firegoat Turbo for 15-second videos from 15 credits |
 | 2026-12-25T06:24:30Z | published | Ideogram Canvas connects AI models into reusable creative workflows from $10 |
 | 2026-12-25T06:19:56Z | published | Google Antigravity resets Gemini quota without moving the weekly refresh |
-| 2026-12-24T15:06:06Z | published | Devin offers $200 in cloud credits to ChatGPT subscribers for 30 days |
