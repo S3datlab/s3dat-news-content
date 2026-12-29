@@ -1,0 +1,160 @@
+{
+  "dek": "The free open-source memory tool adds an editable personal profile and dated stories, with separate permissions and an optional way to bring preferences into other projects.",
+  "body": [
+    {
+      "text": "Claude-Mem has been used to carry work decisions and technical context over to later coding sessions. Version 18 adds a different kind of record: the user's own preferences and how those preferences change. For example, an assistant might remember that someone previously preferred dark backgrounds for presentations but later switched to a lighter design.\n\nThe Personal AI workspace stores the current profile in me.md, permission choices in another file, and stories and their pictures in separate files. These are editable documents on the computer, supported by a browser page running on the local worker. A dated history can show how a preference developed instead of replacing an old observation with a new statement. The personal workspace is separate from coding projects, which is useful if you want work notes and private life to stay distinct.",
+      "heading": "A separate memory for the person"
+    },
+    {
+      "text": "Open the command in a supported coding agent or run npx claude-mem me from a terminal. Before setup, the local page shows a sample. New users can find the current installer on the official Personal AI page, which also explains how to start a new session after installation.\n\nThe feature has 35 categories and three permission states. You can allow an area, leave it unavailable for the time being or lock it. The maintainers say private categories do not open simply because you permit general topics. Old email, messages and files are potential sources only when the user allows access and the agent has a usable connection or file. Start with one harmless preference you enter yourself, correct it on the page and see if the next answer reflects your edit. There is no need to give the tool an entire mailbox to try the basic idea.",
+      "heading": "Choose what the assistant is allowed to read"
+    },
+    {
+      "text": "Personal memory does not have to appear in every coding task. A separate option, called Top of mind, connects the personal profile to the context the memory worker considers on each prompt. It is off until you enable it. That makes it possible to ask a question from another project and get an answer informed by preferences you have saved.\n\nThere is an important privacy distinction. The project's own instructions say enabling this option sends the contents of me.md to the model that writes memories for each prompt, including private categories you opened. Even if much of that input is cached, it can consume model usage. The maintainers also explain that locked entries are identified using words, so you should inspect what is in the file instead of treating the category lock as an impenetrable security boundary. Keep the cross-project option off if a local personal page is all you need.",
+      "heading": "How the profile follows you across projects"
+    },
+    {
+      "text": "The engine is free under the Apache 2.0 license. The project documents a way to use an existing ChatGPT subscription through a signed-in local Codex CLI as its memory provider, without supplying an OpenAI API key. That uses your existing plan's eligible allowance; it does not create extra Codex quota. Other providers can have their own prices and limits.\n\nYou can keep the local engine without purchasing Cloud Sync. The optional monthly sync plan costs $12 after its 30-day trial, and the annual option costs $99 with no trial. If you already use Cloud Sync, the personal workspace's captured notes can also go to your account. The personal setup guide explains that excluding the workspace stops automatic note capture, not merely its cloud upload. Check that distinction before importing personal records. The update has no advertised expiry, so there is no rush to enable broad access.",
+      "heading": "Free software does not mean free processing"
+    }
+  ],
+  "kind": "story",
+  "lede": "Claude-Mem released version 18.0.0 on December 28, 2026, adding a personal memory workspace for Claude Code and Codex. Users can keep an editable history of their preferences and choose which parts of their life the assistant is allowed to explore.",
+  "slug": "claude-mem-personal-ai-35-memory-categories",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Claude-Mem users with Claude Code or Codex installed locally."
+    },
+    {
+      "label": "Price",
+      "value": "Free open-source engine; model usage may cost money or consume existing quota."
+    },
+    {
+      "label": "Personal categories",
+      "value": "35 areas, each open, closed or locked."
+    },
+    {
+      "label": "How to open",
+      "value": "/me in Claude Code; $claude-mem:me in Codex."
+    },
+    {
+      "label": "Storage",
+      "value": "Editable plain files on your computer; model processing can be remote."
+    },
+    {
+      "label": "Cloud Sync",
+      "value": "Optional, $12/month after a 30-day trial, or $99/year with no trial."
+    }
+  ],
+  "title": "Claude-Mem 18 adds personal memory with 35 categories to Claude Code and Codex",
+  "topic": "agents",
+  "claims": [
+    {
+      "text": "The December 28 release introduces Personal AI with 35 categories and commands for Claude Code and Codex.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The personal workspace uses plain files and presents an editable local page.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The optional Top of mind feature sends the saved personal profile to the model writing memories for each prompt.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The free engine has optional Cloud Sync at $12 per month after a 30-day trial, or $99 annually.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "The Codex memory provider can use an existing ChatGPT subscription without an OpenAI API key.",
+      "source": 4,
+      "status": "confirmed"
+    },
+    {
+      "text": "The software is open source under Apache 2.0; model costs depend on configuration.",
+      "source": 5,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Keep your preferences beyond a single chat.",
+    "long": "A saved preference should be easy to inspect and correct. Claude-Mem 18 adds a personal workspace for Claude Code and Codex, with 35 permission categories, editable local files and dated records of changes. The engine is free. Optional Cloud Sync is $12 per month after a 30-day trial. Cross-project recall can send the personal profile to your configured memory model, so check which information is included before enabling it.",
+    "take": "For personal memory, we favor starting with one harmless editable preference and keeping cross-project context off until you understand what goes to the model.",
+    "short": "Claude-Mem 18 adds personal memory with 35 permission categories. The local engine is free, but model processing and optional cloud sync are separate.",
+    "hashtags": [
+      "ClaudeMem",
+      "ClaudeCode",
+      "Codex",
+      "AgentMemory"
+    ],
+    "keyFacts": [
+      "35 personal permission categories",
+      "Version 18.0.0 released December 28",
+      "Free engine under Apache 2.0",
+      "Optional Cloud Sync $12 per month",
+      "Cross-project recall is opt-in"
+    ],
+    "priority": 4,
+    "voiceover": "Keep your preferences beyond a single chat. Claude-Mem adds personal memory with thirty-five permission categories to Claude Code and Codex. The engine is free, while cross-project recall can send information to your model."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/thedotmack/claude-mem/releases/tag/v18.0.0",
+      "date": "2026-12-28",
+      "title": "Claude-Mem v18.0.0 release",
+      "publisher": "Claude-Mem"
+    },
+    {
+      "url": "https://github.com/thedotmack/claude-mem/pull/8320",
+      "date": "2026-12-28",
+      "title": "Personal AI release implementation",
+      "publisher": "Claude-Mem"
+    },
+    {
+      "url": "https://github.com/thedotmack/claude-mem/blob/v18.0.0/plugin/skills/me/SKILL.md",
+      "date": "2026-12-28",
+      "title": "Personal AI feature instructions at v18.0.0",
+      "publisher": "Claude-Mem"
+    },
+    {
+      "url": "https://cmem.ai/pricing",
+      "date": "2026-12-29",
+      "title": "Cloud Sync Pricing",
+      "publisher": "Claude-Mem"
+    },
+    {
+      "url": "https://github.com/thedotmack/claude-mem/blob/main/docs/codex-provider.md",
+      "date": "2026-12-29",
+      "title": "Codex Subscription Provider",
+      "publisher": "Claude-Mem"
+    },
+    {
+      "url": "https://github.com/thedotmack/claude-mem",
+      "date": "2026-12-29",
+      "title": "Claude-Mem repository and license",
+      "publisher": "Claude-Mem"
+    },
+    {
+      "url": "https://cmem.ai/me",
+      "date": "2026-12-29",
+      "title": "Personal AI product page",
+      "publisher": "Claude-Mem"
+    }
+  ],
+  "eventDate": "2026-12-28",
+  "titleAccent": "35 categories",
+  "buildersNote": "Open the official Personal AI page, install or update Claude-Mem and start a new session. Try the personal workspace with a single harmless preference first. Leave cross-project recall and Cloud Sync disabled unless you have checked what they send and decided you need them.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-29T11:18:03Z"
+}

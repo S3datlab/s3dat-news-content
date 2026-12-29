@@ -1,0 +1,42 @@
+{
+  "engine": 2,
+  "template": "portrait",
+  "headline": [
+    "CLAUDE-MEM 18",
+    "PERSONAL MEMORY",
+    "35 CATEGORIES"
+  ],
+  "accent": 2,
+  "brands": [
+    {
+      "name": "Claude-Mem",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "calm",
+  "seed": 274510,
+  "sources": {
+    "logo-1.png": "https://cmem.ai/world/icons/cmem-mark-180.png",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "35",
+    "label": "permission categories"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
