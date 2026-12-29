@@ -1,0 +1,42 @@
+{
+  "engine": 2,
+  "template": "cutout",
+  "headline": [
+    "DIRECT THE FACE",
+    "26 EXPRESSIONS",
+    "FILM ON A CANVAS"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Aristotto",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 297208,
+  "sources": {
+    "logo-1.png": "https://aristotto.ai/icon-512.png",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "26",
+    "label": "facial expressions"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}

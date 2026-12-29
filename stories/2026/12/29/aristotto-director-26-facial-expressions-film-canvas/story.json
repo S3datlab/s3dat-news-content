@@ -1,0 +1,160 @@
+{
+  "dek": "The browser-based film studio lets creators rehearse a character's performance and rearrange a film as connected cards before spending credits on generated shots.",
+  "body": [
+    {
+      "text": "A character can start a product demonstration with a neutral expression, react to a reveal, then smile at the end. In many prompt-based video tools, the creator has to communicate that sequence in words and hope the generated clip follows its timing. Director adds a separate way to specify those reactions on a virtual set.\n\nOpen the Stage for a scene, choose the character and find the facial expression control on their timeline. There are 26 preset expressions. You can adjust the face manually if a preset is too strong, or ask Aristotto's assistant Tuko to build an expression sequence from the shot description. Adjust the timing and replay the rehearsal until the reaction fits the scene.",
+      "heading": "Direct an expression before generating"
+    },
+    {
+      "text": "A preview of an animated figure is not the finished AI video. The acting guide specifically distinguishes between an ordinary generation, which follows the written shot description, and the performance-driven generation that uses your facial poses. Choose Act it out, or open Acting for the shot and select the Stage as its performance source. The browser prepares a simple gray reference clip using the scene's camera.\n\nPick a video model, resolution and available voice setting, then inspect the credit price for the output. Generation models differ in how closely they follow the reference. Aristotto's guide recommends keeping the face visible and avoiding tiny or obstructed features. A close-up of an original character is a sensible first test. Compare the timing, appearance and expression against the rehearsal before committing an entire production budget.",
+      "heading": "Turn the rehearsal into a real take"
+    },
+    {
+      "text": "The second addition is useful for a longer project. In Workflows, choose Film from the add menu and begin with your own script, an idea or an imported script. The workspace creates linked cards for the screenplay, cast, locations, scenes and final edit. The cards let you see which assets feed each part of the production.\n\nA reference picture can be attached to a character. A stage can supply the geometry and camera setup for a scene, while an existing clip can provide acting. Generate a scene when its inputs are ready and the selected take joins the cut. If you want to review a particular scene without it appearing in the final sequence, disconnect it from the cut. Changes carry across between the film canvas and Director.\n\nFor a small studio, this means you could lay out several scenes of an ad campaign and change the order before investing in the final outputs. The value is in planning and reuse, not a guarantee that the generated character will look identical in every shot.",
+      "heading": "See the whole film on a canvas"
+    },
+    {
+      "text": "Aristotto does not charge for arranging faces, rehearsing or organizing the film cards. Extra operations, including generating a shot or creating certain 3D assets, can cost credits. The service requires an account and its terms restrict access to adults. The free Base plan offers daily reward credits and supports one active job. Its pricing table excludes paid-tier workflow running and publishing, so do not assume that every workflow or model is available on Base.\n\nThe monthly Atelier plan starts at $9 for 8,000 credits before tax. Virtuoso starts at $29 for 25,000 credits. The number of videos those balances produce varies with duration, model and quality. Subscription balances reset each billing cycle, while separately purchased credit packs have no scheduled expiry. There is no announced end date for these Director features. Check the available controls and exact take price in your own account before upgrading.",
+      "heading": "What it costs and who can try it"
+    }
+  ],
+  "kind": "story",
+  "lede": "Aristotto added 26 facial expression presets and connected film cards to its Director studio on December 28, 2026. Creators can plan how a character reacts or how a scene fits into a film before paying for a video generation.",
+  "slug": "aristotto-director-26-facial-expressions-film-canvas",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Individual creators aged 18+ and teams; model and workflow access depends on plan."
+    },
+    {
+      "label": "Price",
+      "value": "Face rehearsal and card editing are free; generated takes use credits."
+    },
+    {
+      "label": "Starting plan",
+      "value": "Base is free; Atelier costs $9/month before taxes."
+    },
+    {
+      "label": "Paid credits",
+      "value": "8,000 monthly credits on the entry Atelier subscription."
+    },
+    {
+      "label": "Expression presets",
+      "value": "26, plus manual editing of facial control points."
+    },
+    {
+      "label": "Access",
+      "value": "Web studio; log in or create an account."
+    }
+  ],
+  "title": "Aristotto adds 26 facial expressions and connected film cards to Director",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "The December 28 announcement lists 26 expressions, manual facial editing and film cards connected to Director.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The acting guide distinguishes a normal Make from a Stage-driven Act it out reference.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The canvas guide explains how to attach inputs, generate scenes and change the cut.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The entry Atelier plan includes 8,000 monthly credits for $9 before local taxes.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "Stage rehearsal is free, while some 3D asset operations and AI takes have a credit cost.",
+      "source": 4,
+      "status": "confirmed"
+    },
+    {
+      "text": "Aristotto requires users to be at least 18 and applies plan and model limits.",
+      "source": 5,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Rehearse the acting before paying for a video.",
+    "long": "A smile at the wrong moment can ruin a generated scene. Aristotto's Director now lets creators arrange 26 facial expressions on a virtual stage and preview the timing before making a video. Its connected film cards also link the script, characters, locations, scenes and edit. The rehearsal and card layout are free. Generating the final take costs credits, with the price shown first. Atelier starts at $9 per month for 8,000 credits before tax. Model access varies by plan, so try a short original-character scene before upgrading.",
+    "take": "For character-driven ads, we prefer a free rehearsal of two distinct expressions and a single priced test take before paying for a complete film.",
+    "short": "Aristotto Director now has 26 facial expressions and a connected film canvas. Rehearse and arrange scenes for free, then pay credits for the generated take.",
+    "hashtags": [
+      "Aristotto",
+      "AIVideo",
+      "VirtualProduction",
+      "Filmmaking"
+    ],
+    "keyFacts": [
+      "26 facial expression presets",
+      "$9/month entry paid plan",
+      "8,000 monthly Atelier credits",
+      "Free rehearsal and card editing",
+      "Generated shots use credits"
+    ],
+    "priority": 4,
+    "voiceover": "Rehearse the acting before paying for a video. Aristotto adds twenty-six facial expressions and connected film cards to Director. Plan a character's performance for free, then check the credit price before generating."
+  },
+  "sources": [
+    {
+      "url": "https://aristotto.ai/creative-hub/official-news",
+      "date": "2026-12-28",
+      "title": "Faces on Stage, Films on Canvas",
+      "publisher": "Aristotto"
+    },
+    {
+      "url": "https://aristotto.ai/creative-hub/director/acting",
+      "date": "2026-12-28",
+      "title": "Acting from a clip",
+      "publisher": "Aristotto"
+    },
+    {
+      "url": "https://aristotto.ai/creative-hub/director/on-canvas",
+      "date": "2026-12-28",
+      "title": "On a canvas",
+      "publisher": "Aristotto"
+    },
+    {
+      "url": "https://aristotto.ai/pricing",
+      "date": "2026-12-29",
+      "title": "Pricing and plan comparison",
+      "publisher": "Aristotto"
+    },
+    {
+      "url": "https://aristotto.ai/creative-hub/director",
+      "date": "2026-12-29",
+      "title": "AI Director documentation",
+      "publisher": "Aristotto"
+    },
+    {
+      "url": "https://aristotto.ai/terms",
+      "date": "2026-12-22",
+      "title": "Terms of Use",
+      "publisher": "Aristotto"
+    },
+    {
+      "url": "https://aristotto.ai/app/workspace/hub/video-studio?start=director",
+      "date": "2026-12-29",
+      "title": "Open Director",
+      "publisher": "Aristotto"
+    }
+  ],
+  "eventDate": "2026-12-28",
+  "titleAccent": "26 facial expressions",
+  "buildersNote": "Open Director from the Aristotto studios page, create a short two-expression scene and rehearse it at no charge. Check the price and model on Act it out before generating one clip. Test the connected film canvas after that, and only pay for more credits if the first result fits your project.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-29T07:03:27Z"
+}
