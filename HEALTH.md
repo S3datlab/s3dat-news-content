@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-29T07:06:01Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-29T07:21:08Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Aristotto adds 26 facial expressions and connected film cards to Director
-- Address: https://news.s3dat.com/stories/aristotto-director-26-facial-expressions-film-canvas
+- Piece: Unsloth Desktop beta brings local image, video and 8 audio tools into one studio
+- Address: https://news.s3dat.com/stories/unsloth-desktop-beta-local-image-video-audio-studio
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-29T07:21:08Z | published | Unsloth Desktop beta brings local image, video and 8 audio tools into one studio |
 | 2026-12-29T07:06:01Z | published | Aristotto adds 26 facial expressions and connected film cards to Director |
 | 2026-12-29T06:20:25Z | published | OpenAI adds iPhone and iPad app previews to Codex Cloud without Xcode setup |
 | 2026-12-28T15:20:32Z | published | OpenVibeCut 2.0 adds a redesigned clipper and editable exports to its free editor |
@@ -27,4 +28,3 @@ Updated 2026-12-29T07:06:01Z. Pieces are written in our office and published by 
 | 2026-12-25T06:24:30Z | published | Ideogram Canvas connects AI models into reusable creative workflows from $10 |
 | 2026-12-25T06:19:56Z | published | Google Antigravity resets Gemini quota without moving the weekly refresh |
 | 2026-12-24T15:06:06Z | published | Devin offers $200 in cloud credits to ChatGPT subscribers for 30 days |
-| 2026-12-24T11:09:27Z | published | ChatGPT and Codex add stereo sound generation to paid plans |
