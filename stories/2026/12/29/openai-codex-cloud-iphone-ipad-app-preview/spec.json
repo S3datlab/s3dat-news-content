@@ -1,0 +1,41 @@
+{
+  "engine": 2,
+  "template": "portrait",
+  "headline": [
+    "CODEX CLOUD",
+    "IOS APP PREVIEWS",
+    "NO XCODE SETUP"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "OpenAI",
+      "icon": "openai"
+    }
+  ],
+  "mood": "up",
+  "seed": 283628,
+  "sources": {
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "2",
+    "label": "device families"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}

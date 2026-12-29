@@ -1,0 +1,163 @@
+{
+  "dek": "ChatGPT Plus, Pro and Business users with cloud access can now try an iOS app idea in a browser before moving to a Mac for a signed native build.",
+  "body": [
+    {
+      "text": "The new option addresses a familiar problem for anyone planning an iPhone app. An idea can be easy to describe, but difficult to judge from a mockup or a block of code. Codex can now present an interactive app preview beside the conversation, so you can try its controls before asking for the next improvement. Imagine a small ordering app with a menu, a basket and a checkout screen. Start with those three views and sample products. Try adding an item and changing its quantity, then ask Codex to fix anything that feels awkward. A founder can make some of those layout and flow decisions on the phone itself. The preview is a useful place to explore a design, not proof that the finished app handles payments or works on a real device.",
+      "heading": "Start with a screen you can touch"
+    },
+    {
+      "text": "OpenAI names ChatGPT Plus, Pro and Business subscribers with access to Codex Cloud in its preview announcement and support documentation. Plus is the lowest priced plan mentioned for this particular feature, at a standard US price of $20 per month. The amount charged in other markets can differ. ChatGPT is available in supported countries including Türkiye, but availability of a particular cloud environment also depends on rollout and account settings. Free and Go subscribers can use some forms of Codex, although those plans do not include Codex Cloud. Managed Business workspaces may have additional access controls. There is no separate preview subscription listed in the announcement, and no offer expiry was stated. Existing eligible subscribers can try it within their usage allowance without buying another subscription.",
+      "heading": "Which accounts get the feature"
+    },
+    {
+      "text": "Sign in to ChatGPT with the account that has Codex Cloud access. In the desktop or web interface, choose the Cloud work location when starting a task. On the mobile app, open Codex and select an available cloud environment. If you do not have one prepared, start with the default environment where it is offered, or configure and publish one from desktop or web. Describe the iPhone or iPad app you want, request a preview and specify which controls should work. Tap through the interface and ask for changes in that same conversation. To open the preview on a phone, use the private link from the chat while signed in as the cloud environment owner. Start with sample data and keep sensitive customer information out of an early prototype.",
+      "heading": "How to try it"
+    },
+    {
+      "text": "Previously, working on an Apple app from a phone could mean connecting to a computer where a development session and its tools were already running. That approach still has advantages for testing a real project with Xcode. With Codex Cloud, the coding task runs on OpenAI's infrastructure, so it can continue when your own computer sleeps. Each cloud task receives a separate working copy based on its prepared environment. Return to the original task for further edits instead of expecting a fresh task to contain its uncommitted changes. OpenAI documents a default seven-day recovery window for saved cloud machine state after the last turn starts or a task resumes. Save important code changes to your repository when ready. Review those changes and keep the prototype separate from a production release.",
+      "heading": "A cloud task is different from remote control"
+    },
+    {
+      "text": "Opening the preview link does not install an iOS application. OpenAI explicitly says that a Mac with Xcode is still needed to build, sign and install the native app. The feature supports iPhone and iPad previews, not Android or Apple Watch previews. You should still test a native candidate on actual devices, especially if it uses notifications, purchases, the camera or other system capabilities. Cloud tasks also draw on Codex usage. On accounts with shared allowances, intensive coding and other advanced ChatGPT activity can consume the same balance. Check Settings under Usage before starting a long iteration, and review the subscription or credit charges before approving additional spending. The sensible use is to settle a few important interaction decisions early, then bring the code into the normal native development and release process.",
+      "heading": "The preview is not an App Store build"
+    }
+  ],
+  "kind": "story",
+  "lede": "On December 28, OpenAI announced interactive previews for iPhone and iPad app development in Codex Cloud. Eligible subscribers can describe an app on their computer or phone, try the interface in the resulting preview and request changes in the same conversation.",
+  "slug": "openai-codex-cloud-iphone-ipad-app-preview",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "ChatGPT Plus, Pro and Business with Codex Cloud access"
+    },
+    {
+      "label": "Price",
+      "value": "Plus from $20/month; included usage limits apply"
+    },
+    {
+      "label": "Preview targets",
+      "value": "iPhone and iPad (2 device families)"
+    },
+    {
+      "label": "Where",
+      "value": "Browser preview; desktop or mobile Codex task"
+    },
+    {
+      "label": "Setup",
+      "value": "No local Xcode setup for the preview; Mac with Xcode for native installation"
+    },
+    {
+      "label": "Availability",
+      "value": "Subject to account eligibility and workspace settings"
+    }
+  ],
+  "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud without Xcode setup",
+  "topic": "dev-tools",
+  "claims": [
+    {
+      "text": "OpenAI announced iPhone and iPad app previews for Codex Cloud on December 28, 2026.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The preview is offered to eligible ChatGPT Plus, Pro and Business subscribers and opens in a browser.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Opening the link does not install an app; native build, signing and installation still require a Mac with Xcode.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The standard monthly ChatGPT Plus subscription is $20 in US dollars.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "Codex Cloud is not included on Free or Go.",
+      "source": 4,
+      "status": "confirmed"
+    },
+    {
+      "text": "Türkiye is listed as a supported country for ChatGPT access; individual feature access is subject to eligibility.",
+      "source": 5,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Try your app idea before opening Xcode.",
+    "long": "You can work through an iOS app idea on your phone before setting up the native build. OpenAI added interactive iPhone and iPad previews to Codex Cloud on December 28. Eligible ChatGPT Plus, Pro and Business subscribers can describe an app, try the controls, and revise the result in the same conversation. Plus starts at the standard US price of twenty dollars a month. Usage limits and workspace access still apply. The preview link does not install an app. You will still need a Mac with Xcode to build, sign and install the native version.",
+    "take": "A quick prototype is where we see the value. Settle navigation early, then use an actual native build to test purchases, notifications and device features.",
+    "short": "Try iPhone and iPad app ideas in a private browser preview within Codex Cloud. Eligible paid subscribers can iterate without local Xcode setup, but native installation still needs a Mac.",
+    "hashtags": [
+      "Codex",
+      "iOSDevelopment",
+      "AppPrototyping",
+      "SwiftUI"
+    ],
+    "keyFacts": [
+      "2 preview device families: iPhone and iPad",
+      "$20 per month for ChatGPT Plus in the US",
+      "Interactive browser preview, no Xcode setup",
+      "Native installation still needs a Mac with Xcode"
+    ],
+    "priority": 5,
+    "voiceover": "Try your app idea before opening Xcode. Codex Cloud now previews iPhone and iPad apps for eligible Plus, Pro and Business subscribers. Native installation still needs a Mac with Xcode."
+  },
+  "sources": [
+    {
+      "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+      "date": "2026-12-28",
+      "title": "Build and preview iPhone apps from your iPhone",
+      "publisher": "OpenAI Developer Community"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+      "date": "2026-12-28",
+      "title": "Using Codex Cloud",
+      "publisher": "OpenAI Help Center"
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/cloud",
+      "date": "2026-12-28",
+      "title": "Codex Cloud",
+      "publisher": "ChatGPT Learn"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "date": "2026-12-28",
+      "title": "What is ChatGPT Plus?",
+      "publisher": "OpenAI Help Center"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+      "date": "2026-12-26",
+      "title": "Using Codex with your ChatGPT plan",
+      "publisher": "OpenAI Help Center"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+      "date": "2026-12-28",
+      "title": "ChatGPT and OpenAI API supported countries and territories",
+      "publisher": "OpenAI Help Center"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+      "date": "2026-12-28",
+      "title": "Understanding ChatGPT and Codex shared usage limits",
+      "publisher": "OpenAI Help Center"
+    }
+  ],
+  "eventDate": "2026-12-28",
+  "titleAccent": "without Xcode setup",
+  "buildersNote": "If you already have eligible Cloud access, start a tiny app with two screens and ask for an interactive preview today. Test one navigation path on your phone, then request one change in the original chat. Keep the code, but do your native installation and device acceptance on a Mac with Xcode.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-29T06:17:52Z"
+}
