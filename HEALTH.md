@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-28T15:20:32Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-29T06:20:25Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: OpenVibeCut 2.0 adds a redesigned clipper and editable exports to its free editor
-- Address: https://news.s3dat.com/stories/openvibecut-two-free-ai-video-editor
+- Piece: OpenAI adds iPhone and iPad app previews to Codex Cloud without Xcode setup
+- Address: https://news.s3dat.com/stories/openai-codex-cloud-iphone-ipad-app-preview
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-29T06:20:25Z | published | OpenAI adds iPhone and iPad app previews to Codex Cloud without Xcode setup |
 | 2026-12-28T15:20:32Z | published | OpenVibeCut 2.0 adds a redesigned clipper and editable exports to its free editor |
 | 2026-12-28T11:26:09Z | published | Flova launches Koda for Mac and Windows with editable AI video timelines |
 | 2026-12-28T11:21:20Z | published | Lovable offers up to 20 free credits for building a mobile app until 31 December |
@@ -27,4 +28,3 @@ Updated 2026-12-28T15:20:32Z. Pieces are written in our office and published by 
 | 2026-12-24T15:06:06Z | published | Devin offers $200 in cloud credits to ChatGPT subscribers for 30 days |
 | 2026-12-24T11:09:27Z | published | ChatGPT and Codex add stereo sound generation to paid plans |
 | 2026-12-24T11:05:43Z | published | Kiro offers 10,000 bonus coding credits to users who upgrade by 31 December |
-| 2026-12-24T06:04:12Z | published | Google Vids offers up to 25 free video generations until 31 January |
