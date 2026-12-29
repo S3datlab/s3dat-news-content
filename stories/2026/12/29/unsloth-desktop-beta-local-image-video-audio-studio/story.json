@@ -1,0 +1,148 @@
+{
+  "dek": "The free desktop app puts media creation in a shared workspace and adds lighter video model options, although capable hardware and large downloads are still needed.",
+  "body": [
+    {
+      "text": "If you create reference images in one app and animate them in another, much of the work involves downloading files and remembering the original settings. This release makes the Images, Video and Audio areas part of the same studio. You can keep media and favorites together, then use an existing picture as the starting point for a motion clip.\n\nThe December 28 release also adds a way to queue video generations, extend a clip using its final frame and reopen a clip's generation parameters. These controls are useful when testing variations of an advertisement or building several short scenes. The beta enables video with compatible GGUF models even for installations originally configured for chat. GGUF is a format that can reduce the memory needed to load certain models. It does not make every video model suitable for a basic laptop.",
+      "heading": "A shared workspace for media"
+    },
+    {
+      "text": "Download Unsloth Desktop from its website. The published installers cover Apple Silicon Macs, Windows 10 or 11, and Ubuntu or Debian Linux. The initial Mac installer is around 43 MB, but it does not contain all the models. Those are downloaded separately when you choose them.\n\nTo make an image, open Images and press Select model. Start with the recommended model size for your computer instead of the largest file. Unsloth's image guide suggests its Fast FP8 options for graphics cards with at least 24 GB of dedicated memory. It recommends GGUF for Macs, machines with smaller graphics cards or CPU-only image generation. The app warns about model sizes that may fit poorly or not load at all. For a computer without a graphics card, begin with a 512 by 512 image and the default generation settings. Record the time and inspect the result before increasing resolution.",
+      "heading": "Start with the model that fits"
+    },
+    {
+      "text": "Do not interpret the small installer as a sign that high-end video generation is lightweight. For example, Unsloth's MiniMax-H3 guide lists a roughly 34 GB GGUF download and around 26 GB of free system memory for its low-bit configuration on older NVIDIA graphics cards such as the RTX 20 series. The guide lists Macs with 48 GB of memory, or 24 GB with a newer software version, for that model. Other models have different requirements.\n\nUnsloth reports a speed increase of about three times for its Qwen-Image GGUFs on T4 and RTX 20 graphics cards. It also reports a two-to-four-times speedup for full LTX-2.5 using a distilled adapter. Those are company measurements for specific configurations, not a promised render time for every video. Choose a short, low-resolution clip and measure its actual completion time first.",
+      "heading": "Video is the bigger hardware test"
+    },
+    {
+      "text": "The expanded Audio page offers eight tools. Its uses range from generating speech and sound effects to cleaning recordings and producing transcripts. Story and podcast modes can use different voices for different speakers. Transcription can identify speakers, accept corrections and export a document in Word or PDF format. If you are creating content for clients, use recordings and voices you have permission to use.\n\nUnsloth charges no subscription fee for the desktop software. Once a supported local model is downloaded, local generation does not consume a provider's paid credits. Running it still requires electricity, available disk space and time. The company says the desktop app can operate offline and does not collect usage telemetry. Optional online model connections are separate: when you choose a cloud service, its terms, data handling and billing still apply. Check each model's license before distributing client work. There is no stated promotion deadline because the desktop app is offered as free software.",
+      "heading": "Audio, privacy and the real cost"
+    }
+  ],
+  "kind": "story",
+  "lede": "Unsloth released Desktop beta v0.1.943-beta on December 28, 2026, bringing its image, video and redesigned audio tools into a common creative workspace. The free app lets creators run compatible models on their own computers instead of paying for every local generation.",
+  "slug": "unsloth-desktop-beta-local-image-video-audio-studio",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Mac, Windows and Linux users with hardware suitable for their chosen models."
+    },
+    {
+      "label": "Price",
+      "value": "Free, open-source software; optional cloud providers can charge separately."
+    },
+    {
+      "label": "Release",
+      "value": "v0.1.943-beta, released December 28, 2026."
+    },
+    {
+      "label": "Audio workspace",
+      "value": "8 tools, including speech creation, voice editing and transcription."
+    },
+    {
+      "label": "Video models",
+      "value": "GGUF video support for chat-only installs; individual models have specific requirements."
+    },
+    {
+      "label": "Mac download",
+      "value": "Apple Silicon installer; model files are separate."
+    }
+  ],
+  "title": "Unsloth Desktop beta brings local image, video and 8 audio tools into one studio",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "The December 28 beta combines media creation and adds eight audio tools.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The free desktop app supports local AI models on macOS, Windows and Linux.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The download page provides installers for Apple Silicon, Windows 10/11 and Ubuntu/Debian.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The image guide recommends Fast FP8 for GPUs with 24 GB or more VRAM and GGUF for smaller configurations.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "MiniMax-H3 GGUF requires a roughly 34 GB download, with memory requirements varying by hardware.",
+      "source": 4,
+      "status": "confirmed"
+    },
+    {
+      "text": "Unsloth reports approximately 3x Qwen-Image GGUF speed on T4 and RTX 20 and 2–4x for LTX-2.5 with a distilled adapter.",
+      "source": 0,
+      "status": "claimed"
+    }
+  ],
+  "social": {
+    "hook": "Create media without a bill for every local render.",
+    "long": "Local media generation is getting easier to organize. Unsloth Desktop beta brings image editing, video queues and eight audio tools into one app for Mac, Windows and Linux. The software is free, but models can be demanding: MiniMax-H3 GGUF alone is a roughly 34 GB download. Cloud providers can still charge if you connect them. Begin with a small image, check your available memory, and try a short video before committing to a larger production.",
+    "take": "When generation costs add up, we think a local trial is worthwhile. Benchmark a small model on your own hardware before assuming it can replace a fast cloud video service.",
+    "short": "Unsloth Desktop's free beta combines images, videos and 8 audio tools. Choose a model that fits your machine before downloading or attempting a large video.",
+    "hashtags": [
+      "Unsloth",
+      "LocalAI",
+      "AIVideo",
+      "OpenSource"
+    ],
+    "keyFacts": [
+      "8 audio tools in the beta",
+      "24 GB VRAM suggested for Fast FP8 image models",
+      "34 GB MiniMax-H3 GGUF download",
+      "Free desktop app",
+      "Apple Silicon, Windows and Linux"
+    ],
+    "priority": 4,
+    "voiceover": "Create media without a bill for every local render. Unsloth Desktop brings images, video and eight audio tools together in its free beta. Model downloads and hardware requirements still matter."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta",
+      "date": "2026-12-28",
+      "title": "Unsloth Dynamic v3.5 + Reimagined Images + Audio + Video",
+      "publisher": "Unsloth"
+    },
+    {
+      "url": "https://unsloth.ai/docs/desktop",
+      "date": "2026-12-29",
+      "title": "Introducing Unsloth Desktop",
+      "publisher": "Unsloth"
+    },
+    {
+      "url": "https://unsloth.ai/download",
+      "date": "2026-12-29",
+      "title": "Download Unsloth Desktop",
+      "publisher": "Unsloth"
+    },
+    {
+      "url": "https://unsloth.ai/docs/basics/diffusion-image",
+      "date": "2026-12-29",
+      "title": "How to Run Image Diffusion Models Locally with Unsloth",
+      "publisher": "Unsloth"
+    },
+    {
+      "url": "https://unsloth.ai/docs/models/minimax-h3",
+      "date": "2026-12-29",
+      "title": "MiniMax-H3: How to Run Locally",
+      "publisher": "Unsloth"
+    }
+  ],
+  "eventDate": "2026-12-28",
+  "titleAccent": "8 audio tools",
+  "buildersNote": "Install the desktop beta from Unsloth's download page and try one small local image before adding a video model. Check its download size, free memory and license; then test a short clip or audio file. Keep cloud connections off if the goal is local generation without a provider bill.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-29T07:18:04Z"
+}
