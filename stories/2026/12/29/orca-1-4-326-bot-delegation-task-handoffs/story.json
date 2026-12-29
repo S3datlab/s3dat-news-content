@@ -1,0 +1,160 @@
+{
+  "dek": "The free desktop agent workspace now lets users decide which bots delegate jobs, start chats without a project, and hand GitLab, Linear and Jira tasks to a bot.",
+  "body": [
+    {
+      "text": "Orca brings coding assistants into a shared desktop workspace. A bot can have its own role, context and schedule, even when it uses the same model subscription as another bot. Until now, sending a simple request to a bot could also involve the tools designed for longer jobs. The December release gives those behaviors separate switches. You can disable worker delegation and task or question tracking for the entire app or for an individual bot, including from the phone. Keep a research assistant focused on answering a question in its current chat, for example, while leaving a software-maintenance bot free to organize larger work. The update also introduces an optional sidebar that combines open conversations and workspaces, and lets you begin a chat before deciding which project it belongs to. Both experimental conveniences require switching on Unified sidebar in the experimental settings.",
+      "heading": "Choose how a bot works"
+    },
+    {
+      "text": "Teams that keep their work in GitLab, Linear or Jira can hand an item to a bot directly. Pick the task, select Send to bot and choose the recipient. The job starts in a separate conversation, so the bot's earlier chats remain available. GitHub task handoffs were added the day before. Orca says the three new handoff integrations also reach its mobile companion following a desktop update. People who use Telegram or Feishu can now respond to a bot waiting on their answer without returning to the desktop. The provider list changes too: ZCode gains native conversations, bot support and session history, and Muse Code receives an updated native integration. This is a change to the way existing agents are managed, not a new model release.",
+      "heading": "Send work without moving between apps"
+    },
+    {
+      "text": "The desktop application is available without a license fee under MIT. Its download page offers Mac packages for Apple Silicon and Intel, Windows 10 or 11 installers and a Linux AppImage. Orca's companion apps for iOS and Android are in beta. Start by downloading Orca, then use an agent already installed and authenticated on the host computer, such as Claude Code or Codex. Create a bot in the sidebar, choose the computer and agent that should do the work, and describe its role. That first chat is a good place to try a low-risk question about a test project. Set the bot's worker and tracking switches to suit that job before adding a task tracker or messenger. The app itself is free, but any AI requests still count against the connected provider account. Running several bots does not give that account additional usage.",
+      "heading": "What it costs and how to begin"
+    },
+    {
+      "text": "Orca's approach differs from opening several unrelated terminal or chat windows: it organizes sessions and recurring jobs in one place. There are limits to the convenience. A bot's host must be awake and connected to execute its jobs, and a paired phone controls the existing host rather than running the coding agent itself. The vendor's security guide explains that the default bot permission can allow commands and file changes without a prompt. Choose Ask for approval where supported before connecting outside messages or granting access to important repositories. Giving a bot fewer worker tasks is not the same thing as reducing the files or accounts it can reach. Orca's privacy policy also separates local workspace storage from provider inference and online integrations. A locally hosted bot can still send the context its model needs to that model provider. Relay connections and connected services can also process relevant data. Test the workflow on a disposable project before involving private customer files.",
+      "heading": "The computer and permissions still matter"
+    }
+  ],
+  "kind": "story",
+  "lede": "On December 28, Stably AI released Orca 1.4.326, introducing more control over how bots handle work and new task handoffs from GitLab, Linear and Jira. People running multiple coding agents can keep a quick request simple or send a larger job directly to a chosen bot.",
+  "slug": "orca-1-4-326-bot-delegation-task-handoffs",
+  "facts": [
+    {
+      "label": "Version",
+      "value": "1.4.326"
+    },
+    {
+      "label": "Who can use it",
+      "value": "Individuals and small teams with a supported agent installed and signed in"
+    },
+    {
+      "label": "Price",
+      "value": "Free, MIT-licensed app; model provider plans and usage are separate"
+    },
+    {
+      "label": "Desktop",
+      "value": "macOS, Windows and Linux"
+    },
+    {
+      "label": "Mobile",
+      "value": "iOS and Android beta companion, paired to a computer or remote host"
+    },
+    {
+      "label": "New task sources",
+      "value": "GitLab, Linear and Jira"
+    }
+  ],
+  "title": "Orca adds per-bot controls and task handoffs from 3 project trackers",
+  "topic": "agents",
+  "claims": [
+    {
+      "text": "Orca 1.4.326 was released on December 28 and includes per-bot worker and tracking settings.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "GitLab, Linear and Jira tasks can initiate a new bot chat, including from paired phones after a desktop update.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The desktop app is MIT-licensed and free; connected agent usage counts against the provider plan.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The experimental combined sidebar and project-free chat start are disabled by default.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "New bot conversations can inherit Full access; the provider and permission configuration determine what a bot may do.",
+      "source": 5,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Give each bot a different job.",
+    "long": "One bot can answer ordinary questions while another handles longer jobs. Orca's December 28 update lets you decide which bots enlist workers and track tasks, with controls on desktop and paired phones. GitLab, Linear and Jira items can now start separate bot conversations. The desktop app is free and open source, with existing model accounts supplying the intelligence. Keep approval prompts enabled on bots that receive outside requests, and try a disposable project first.",
+    "take": "For teams working with several agent subscriptions, we like the ability to keep quick conversations separate from jobs that need workers. A smaller delegation tree does not replace permission controls.",
+    "short": "Orca 1.4.326 adds per-bot delegation and tracking controls, a new sidebar option, and direct task handoffs from GitLab, Linear and Jira. Agent usage still counts against your plan.",
+    "hashtags": [
+      "Orca",
+      "CodingAgents",
+      "ClaudeCode",
+      "Codex"
+    ],
+    "keyFacts": [
+      "Version 1.4.326 released December 28",
+      "3 new project tracker handoffs",
+      "Desktop app is free and MIT licensed",
+      "Per-bot worker and tracking controls"
+    ],
+    "priority": 4,
+    "voiceover": "Give each bot a different job. Orca now lets you control worker delegation individually and turn GitLab, Linear and Jira tasks into bot chats. The desktop app remains free."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.326",
+      "date": "2026-12-28",
+      "title": "Orca 1.4.326 release",
+      "publisher": "Orca on GitHub"
+    },
+    {
+      "url": "https://orca.dev/changelog/1-4-326",
+      "date": "2026-12-28",
+      "title": "Start a chat anywhere and tailor your Bots",
+      "publisher": "Orca"
+    },
+    {
+      "url": "https://github.com/stablyai/orca",
+      "date": "2026-12-29",
+      "title": "Orca source and MIT license",
+      "publisher": "Orca on GitHub"
+    },
+    {
+      "url": "https://orca.dev/download",
+      "date": "2026-12-29",
+      "title": "Desktop and mobile downloads",
+      "publisher": "Orca"
+    },
+    {
+      "url": "https://orca.dev/docs/bots",
+      "date": "2026-12-29",
+      "title": "Bots quickstart",
+      "publisher": "Orca Docs"
+    },
+    {
+      "url": "https://orca.dev/docs/bots/security",
+      "date": "2026-12-29",
+      "title": "Bot security",
+      "publisher": "Orca Docs"
+    },
+    {
+      "url": "https://orca.dev/docs/mobile",
+      "date": "2026-12-29",
+      "title": "Mobile companion",
+      "publisher": "Orca Docs"
+    },
+    {
+      "url": "https://orca.dev/privacy",
+      "date": "2026-12-29",
+      "title": "Privacy policy",
+      "publisher": "Orca"
+    }
+  ],
+  "eventDate": "2026-12-28",
+  "titleAccent": "3 project trackers",
+  "buildersNote": "Download version 1.4.326 from Orca's site, connect an existing supported agent and create one bot with a narrow purpose. Disable delegation and task tracking on that bot, then compare its behavior with a separate bot intended for longer projects. Keep approval prompts on and add outside integrations only after the first test.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-29T15:02:42Z"
+}

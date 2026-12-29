@@ -1,0 +1,41 @@
+{
+  "engine": 2,
+  "template": "cutout",
+  "headline": [
+    "ORCA BOT CONTROL",
+    "3 TASK TRACKERS"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Orca",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 209520,
+  "sources": {
+    "logo-1.png": "https://orca.dev/icon.png?icon.1e_4jw24bwnvz.png",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "3",
+    "label": "new task trackers"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
