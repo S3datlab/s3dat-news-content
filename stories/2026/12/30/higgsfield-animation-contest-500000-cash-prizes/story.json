@@ -1,0 +1,146 @@
+{
+  "dek": "Individual animators and teams of up to four can start new films now, with optional project credits and a 26 January submission deadline.",
+  "body": [
+    {
+      "text": "The competition is structured around a complete animated short with its own story. The rules permit any animation style and technique, including a mix of traditional animation and AI-generated footage. A film must run for at least three minutes and no more than twenty, with a widescreen 16:9 or 21:9 frame. An entrant can submit multiple distinct films, each with its own project and public posts. The winner of first place receives $150,000, followed by $75,000 and $55,000 for second and third. There is also a $55,000 audience award, twelve category awards of $10,000 each and nine $5,000 honorable mentions. These are cash prizes for selected winners, not credits handed to everyone who enters.",
+      "heading": "Make a film, not a single clip"
+    },
+    {
+      "text": "The full rules allow individuals to enter on their own behalf, with either a free or paid Higgsfield account in good standing. A film can be made alone or by a team of up to four adults. Companies and agencies cannot enter on their own behalf. Participation is worldwide subject to local law, sanctions and the ability to post on all three required social platforms. There is no subscription requirement or entry fee, but producing a film can consume considerable credits. Higgsfield lists a free tier with zero recurring monthly credits and a US Starter subscription at $19 a month for 270 credits. Model availability and local prices vary. Do not assume an entire film can be generated with a free account.",
+      "heading": "Who can enter and what it costs"
+    },
+    {
+      "text": "Open the Animation Contest page, read the official rules and join to create a dedicated film project. You can work now; the window for submitting a finished film does not open until 15 January at 20:00 UTC. The optional Create in Public feature lets you publish a work in progress. Higgsfield may provide up to 100,000 credits per project based on its assessment of the work, without a separate application. The award is discretionary and the credits cannot be transferred to other projects, converted to cash or carried past the deadline. A project receiving a grant must remain published through the submission deadline. If you are working on a small budget, start with a manageable story and assess actual generation costs before committing to a longer film.",
+      "heading": "Start before submissions open"
+    },
+    {
+      "text": "Make the AI visuals and visual references within the dedicated project during the competition window. Previously generated AI imagery from another tool or another project cannot be brought in as a visual reference. Traditional editing and animation tools remain useful for assembly, compositing and color, and limited external upscaling and frame interpolation are allowed. The rules require AI-generated music, voices and dialogue; outside AI audio tools are allowed if the output can be used commercially and licensed as required. Avoid real-person voice imitations or existing songs. Keep the underlying assets and records so the project can be verified. At submission, post the complete film publicly on YouTube and Instagram, and the film or a preview on X, using the required branding and captions. Upload the film and all three links to the contest project.",
+      "heading": "The production rules are stricter than a normal edit"
+    },
+    {
+      "text": "Creators retain their rights in the film, but the contest terms grant Higgsfield broad, permanent rights to use submitted or published material for promotion and service improvement, including paid advertisements. The submitted project also becomes public, including its prompts, generation history and stored assets. This is a meaningful difference from making a private video for a client. Use an original concept and references you can share, not confidential product designs or customer footage. The final deadline is 26 January at 20:00 UTC, and the preliminary result schedule runs to 9 February. The contest can be a useful production deadline even without a prize, provided the project is one you would be comfortable publishing anyway.",
+      "heading": "Your project becomes part of the entry"
+    }
+  ],
+  "kind": "story",
+  "lede": "Higgsfield opened its $500,000 Animation Contest on 29 December, inviting creators to make original animated films between three and twenty minutes long. Entry is free, and projects published during production may receive up to 100,000 generation credits.",
+  "slug": "higgsfield-animation-contest-500000-cash-prizes",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Individuals aged 18 or above local majority age, solo or in teams of up to 4"
+    },
+    {
+      "label": "Price",
+      "value": "Free entry; generation costs depend on available credits and models"
+    },
+    {
+      "label": "Ends",
+      "value": "26 January 2027, 20:00 UTC"
+    },
+    {
+      "label": "Prize pool",
+      "value": "$500,000 across 25 cash awards"
+    },
+    {
+      "label": "Production support",
+      "value": "Up to 100,000 project credits, awarded at Higgsfield's discretion"
+    },
+    {
+      "label": "Submissions open",
+      "value": "15 January 2027, 20:00 UTC"
+    }
+  ],
+  "title": "Higgsfield opens a $500,000 animation contest with free entry",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "The contest opens on 29 December 2026 at 20:00 UTC and submissions close on 26 January 2027 at 20:00 UTC.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Entry requires no payment; eligible adults enter personally, alone or in groups of up to four.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The prize pool consists of 25 cash awards totaling $500,000, including $150,000 for first place.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Public work-in-progress projects may receive up to 100,000 non-transferable credits at Higgsfield's discretion.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Submitting makes the project assets and generation record public; entrants grant perpetual promotional and service improvement rights.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The US Starter plan is $19 monthly with 270 monthly credits; regional prices vary.",
+      "source": 3,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Your animated short could earn a cash prize.",
+    "long": "The chance to fund an original animated short comes with a specific production agreement. Higgsfield's new $500,000 contest accepts individual creators and teams of up to four, with 25 cash awards. Eligible public projects may receive up to 100,000 generation credits, but support is not automatic. Make AI visuals inside the contest project, finish the film, and provide the required public posts by 26 January. Review the rights terms before choosing a concept, because submitted project assets and prompts become public.",
+    "take": "For independent animators, we see the grant as a production opportunity, not a reason to chase prizes. Pick a story you can finish and comfortably share in public.",
+    "short": "Higgsfield has opened a $500,000 animation contest. Entry is free, films run 3–20 minutes, and selected public projects may receive up to 100,000 credits. Submissions close 26 January.",
+    "hashtags": [
+      "Higgsfield",
+      "Animation",
+      "IndieFilm",
+      "AIFilmmaking"
+    ],
+    "keyFacts": [
+      "$500,000 across 25 cash awards",
+      "$150,000 for first place",
+      "3–20 minute finished films",
+      "Up to 100,000 project credits",
+      "26 January submission deadline"
+    ],
+    "priority": 5,
+    "voiceover": "Your animated short could earn a cash prize. Higgsfield has opened a five hundred thousand dollar contest, with free entry and optional production credits. Finished films are due January twenty-six."
+  },
+  "sources": [
+    {
+      "url": "https://higgsfield.ai/contests/animation-contest?tab=rules",
+      "date": "2026-12-29",
+      "title": "Animation Contest official rules",
+      "publisher": "Higgsfield"
+    },
+    {
+      "url": "https://higgsfield.ai/contests/animation-contest",
+      "date": "2026-12-29",
+      "title": "Animation Contest overview and prize breakdown",
+      "publisher": "Higgsfield"
+    },
+    {
+      "url": "https://higgsfield.ai/creator-hub/help-center/community/how-do-contests-work",
+      "date": "2026-11-18",
+      "title": "How do Higgsfield contests work?",
+      "publisher": "Higgsfield"
+    },
+    {
+      "url": "https://higgsfield.ai/pricing.md",
+      "date": "2026-12-30",
+      "title": "Higgsfield pricing and monthly credits",
+      "publisher": "Higgsfield"
+    }
+  ],
+  "eventDate": "2026-12-29",
+  "titleAccent": "$500,000",
+  "buildersNote": "Start in the Animation Contest page. Read the eligibility, production and rights sections before creating a project. Scope a three-minute original film, review generation costs and decide whether to publish a progress cut for possible credit support. Submit between 15 and 26 January at 20:00 UTC.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-30T06:17:49Z"
+}
