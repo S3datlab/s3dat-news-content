@@ -1,0 +1,41 @@
+{
+  "engine": 2,
+  "template": "cutout",
+  "headline": [
+    "QWEN IMAGE 3.5",
+    "10 REFERENCES",
+    "1.2¢ PER IMAGE"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Qwen",
+      "icon": "qwen"
+    }
+  ],
+  "mood": "up",
+  "seed": 262676,
+  "sources": {
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "$0.012",
+    "label": "1K text-to-image on fal"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}

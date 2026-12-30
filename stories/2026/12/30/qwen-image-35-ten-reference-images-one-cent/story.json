@@ -1,0 +1,165 @@
+{
+  "dek": "Alibaba combines generation, precise edits and transparent output in one model, with a browser playground on fal and separate charges for reference images on QwenCloud.",
+  "body": [
+    {
+      "text": "The new release is particularly interesting for people who already have a good image and need to change a few details. Instead of generating an entirely different product photo to change the background, you can direct the model to edit the original. It accepts references for different parts of a composition, such as a particular product, a location or a visual treatment. Alibaba also says the model preserves unchanged parts of an image across more than one hundred successive edits. That is a company capability claim, not a guarantee that a real product label will survive every revision. Keep the original reference and compare each important output before using it in a campaign.",
+      "heading": "Keep the pieces that work"
+    },
+    {
+      "text": "The model can produce an image with a transparency channel, useful for product mockups, icons and assets that will be placed against a new background. It is also designed to render lettering in multiple languages, which matters when adapting artwork for a second market. There is an important distinction between the two editing modes. In Alibaba's API, the option for keeping areas unchanged through repeated edits cannot be combined with the setting that forces transparent output. To continue a consistent edit, use the previous image as the next reference. If you want a cutout instead, request transparent output separately. Check edges and typography by hand, especially on material meant for print.",
+      "heading": "Transparent images without a separate cutout"
+    },
+    {
+      "text": "At QwenCloud's Singapore International rates, an output without references costs $0.012 at 1K or $0.024 at 2K. Each uploaded reference adds $0.008. One reference and one 1K result therefore cost $0.020; ten references and one 2K result cost $0.104. These figures are before any applicable free quota. The same region lists lower Global-scope rates, so match the calculation to your actual workspace. For comparison, Qwen-Image-3.0-Pro costs $0.003 per reference and $0.04 per 1K output at the International rates. Its three-reference limit is also lower. The new model is cheaper for a plain generation, but a large reference set can change the total. Check the cost of the whole editing sequence.",
+      "heading": "What the price looks like on a real project"
+    },
+    {
+      "text": "For a simple browser test, open the Qwen Image 3.5 text-to-image playground on fal, sign in, enter a description and choose your output resolution in the additional settings. It shows the generation price before you run. Select one output for the first attempt; the model supports up to six images per request and resolutions of about 4.2 megapixels. Fal's model catalog also lists an editing endpoint, while Alibaba provides its own documented editing API. QwenCloud lists availability in Singapore, Beijing, Frankfurt, Hong Kong, Tokyo and Virginia, with different deployment scopes. These are service locations, not a list of customer countries. Check that your account can access your selected service before buying credits.",
+      "heading": "Where to try it today"
+    },
+    {
+      "text": "QwenCloud's pricing table lists ten combined input and output images for eligible free-quota accounts. The platform limits that benefit to Singapore and documents payment verification for new account activation. The allowance lasts ninety days from the applicable activation, model release or approval date, whichever is later. After that or once the allowance is used, calls can become paid. Open Benefits, select Model Invocation Quota in Singapore and turn on Free quota only for this model before testing if you do not want further charges. Five edits with one input and one output would consume ten image units, not five. Do not assume that the free quota transfers to fal or other providers.",
+      "heading": "Try the free quota without running up a bill"
+    }
+  ],
+  "kind": "story",
+  "lede": "Alibaba released Qwen-Image-3.5 on December 30, combining image generation, editing and up to ten reference images in one request. A single 1K image generated from text costs $0.012 at fal and at QwenCloud's Singapore International rate, while reference-based edits have their own input charges.",
+  "slug": "qwen-image-35-ten-reference-images-one-cent",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Individual creators and developers with a fal or eligible QwenCloud account."
+    },
+    {
+      "label": "Price",
+      "value": "$0.012 per 1K output or $0.024 per 2K output on fal text-to-image."
+    },
+    {
+      "label": "QwenCloud input price",
+      "value": "$0.008 per reference at the Singapore International rate."
+    },
+    {
+      "label": "Reference images",
+      "value": "Up to 10 per edit request."
+    },
+    {
+      "label": "Free allowance",
+      "value": "Eligible QwenCloud Singapore accounts: 10 input/output images combined, valid for 90 days."
+    }
+  ],
+  "title": "Qwen-Image-3.5 launches with 10 reference images and 1.2-cent generation",
+  "topic": "models",
+  "claims": [
+    {
+      "text": "QwenCloud's December 30 release log lists Qwen-Image-3.5 with up to ten reference images and native transparency.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Alibaba says the model preserves unchanged regions across more than 100 rounds of edits.",
+      "source": 0,
+      "status": "claimed"
+    },
+    {
+      "text": "The fal text-to-image playground lists $0.012 for 1K and $0.024 for 2K outputs.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The Singapore International rate adds $0.008 per reference image; generation and input are billed separately.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "Alibaba's API exposes separate consistency and forced transparency options that cannot be enabled together.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "New-user free quota is only usable in the Singapore region, with a free-only setting to prevent overage.",
+      "source": 5,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Make an image for just over one cent.",
+    "long": "Product images do not have to start from scratch every time a background changes. Alibaba's Qwen-Image-3.5 combines generation and editing, takes up to 10 references and can output transparent images. Fal lists $0.012 per 1K generation and $0.024 per 2K generation. At QwenCloud's Singapore International rate, each reference adds $0.008. An eligible free allowance covers 10 input and output images combined, so check the billing mode before running.",
+    "take": "For small creative teams, we see the best use in controlled revisions. Count the reference images as well as the outputs and compare the finished result against the original.",
+    "short": "Qwen-Image-3.5 starts at $0.012 per 1K text-to-image output on fal. It accepts up to 10 references for editing, with separate QwenCloud input charges.",
+    "hashtags": [
+      "QwenImage",
+      "ImageEditing",
+      "GenerativeDesign",
+      "ProductPhotography"
+    ],
+    "keyFacts": [
+      "$0.012 per 1K text-to-image output on fal",
+      "Up to 10 reference images per request",
+      "$0.008 input price at Singapore International rate",
+      "Transparent image output supported"
+    ],
+    "priority": 4,
+    "voiceover": "Make an image for just over one cent. Qwen Image three point five adds up to ten references and transparent output, with a browser playground and separate reference charges on QwenCloud."
+  },
+  "sources": [
+    {
+      "url": "https://docs.qwencloud.com/changelog/models",
+      "date": "2026-12-30",
+      "title": "December 30 model release log",
+      "publisher": "QwenCloud"
+    },
+    {
+      "url": "https://fal.ai/models/alibaba/qwen-image-3.5/text-to-image",
+      "date": "2026-12-30",
+      "title": "Qwen Image 3.5 text-to-image playground",
+      "publisher": "fal"
+    },
+    {
+      "url": "https://docs.qwencloud.com/models/qwen-image-3-5",
+      "date": "2026-12-30",
+      "title": "Qwen-Image-3.5 capabilities and prices",
+      "publisher": "QwenCloud"
+    },
+    {
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference",
+      "date": "2026-12-30",
+      "title": "Qwen-Image generation and editing API reference",
+      "publisher": "Alibaba Cloud"
+    },
+    {
+      "url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+      "date": "2026-12-30",
+      "title": "Model pricing and image free quotas",
+      "publisher": "QwenCloud"
+    },
+    {
+      "url": "https://docs.qwencloud.com/resources/free-quota",
+      "date": "2026-12-30",
+      "title": "Free quota rules and activation",
+      "publisher": "QwenCloud"
+    },
+    {
+      "url": "https://docs.qwencloud.com/developer-guides/getting-started/pricing",
+      "date": "2026-12-30",
+      "title": "Image billing rules",
+      "publisher": "QwenCloud"
+    },
+    {
+      "url": "https://fal.ai/explore?categories=image-to-video",
+      "date": "2026-12-30",
+      "title": "Model catalog with Qwen Image 3.5 edit",
+      "publisher": "fal"
+    }
+  ],
+  "eventDate": "2026-12-30",
+  "titleAccent": "10 reference images",
+  "buildersNote": "Test one product image with a small, specific edit before sending a batch. Count every reference and output, inspect any text and transparency, and save the result you want to keep. On QwenCloud, check your quota and enable the model's free-only switch before calling it.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-30T15:17:43Z"
+}
