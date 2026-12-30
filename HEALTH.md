@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-30T06:20:23Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-30T11:20:11Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Higgsfield opens a $500,000 animation contest with free entry
-- Address: https://news.s3dat.com/stories/higgsfield-animation-contest-500000-cash-prizes
+- Piece: CPM-o Desktop adds one-click local voice agents on Apple Silicon Macs
+- Address: https://news.s3dat.com/stories/cpm-o-desktop-minicpm-55-local-voice-agent-mac
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-30T11:20:11Z | published | CPM-o Desktop adds one-click local voice agents on Apple Silicon Macs |
 | 2026-12-30T06:20:23Z | published | Higgsfield opens a $500,000 animation contest with free entry |
 | 2026-12-29T15:04:46Z | published | Orca adds per-bot controls and task handoffs from 3 project trackers |
 | 2026-12-29T11:20:07Z | published | Claude-Mem 18 adds personal memory with 35 categories to Claude Code and Codex |
@@ -27,4 +28,3 @@ Updated 2026-12-30T06:20:23Z. Pieces are written in our office and published by 
 | 2026-12-26T11:20:45Z | published | OpenAI schedules a second Codex holiday usage reset for 26 December |
 | 2026-12-26T06:04:47Z | published | Manus offers 25% more credits on eligible holiday purchases and upgrades |
 | 2026-12-25T15:19:48Z | published | Exa opens grants of up to $10,000 in monthly credits for open-source projects |
-| 2026-12-25T11:20:13Z | published | Picsart launches Firegoat Turbo for 15-second videos from 15 credits |
