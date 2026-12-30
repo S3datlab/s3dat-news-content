@@ -1,0 +1,159 @@
+{
+  "dek": "The free desktop app connects live conversations with background coding tasks, and its new setup can run MiniCPM-o 5.5 locally on a suitably equipped Mac.",
+  "body": [
+    {
+      "text": "Most coding assistants make you wait for a task to finish or type another instruction into a chat. CPM-o Desktop takes a different approach. A voice model handles the ongoing conversation while a separate task model deals with longer work. You can ask for a correction, explain a change of mind or start another task without waiting for the first one to finish. The app tracks the work and shows questions, results and tool activity. It also accepts camera or screen input during supported voice sessions. OpenBMB released the model weights on December 29; the next day's desktop update adds a way to set up the voice model locally without putting together your own inference server.",
+      "heading": "A conversation that keeps going"
+    },
+    {
+      "text": "The application and the MiniCPM-o 5.5 weights use the Apache 2.0 license, so there is no software subscription needed for a local installation. The downloadable desktop packages for version 0.2.75 cover Apple Silicon Macs running macOS 13 or newer and x86-64 Linux; this release does not include an Intel Mac package. Windows packages are experimental; the release workflow has not established that they work on real Windows hardware. The new built-in deployment option targets Apple Silicon only. Its documentation recommends 32 GB of unified memory. The compressed model and its components total about 23 GiB, and the initial conversion needs additional room. Budget 50 GiB of free storage. Do not buy extra hardware based on the promise of uninterrupted speech alone.",
+      "heading": "What you need to run it"
+    },
+    {
+      "text": "Download version 0.2.75 from GitHub and check the package against the published checksum. On a Mac, move the app into Applications before opening it. Install the Xcode command-line tools and uv if they are missing; the first setup may need internet access to fetch build dependencies. In the app's Models and endpoints settings, choose the local MiniCPM-o 5.5 Q4_K_M deployment option. Start deployment and wait until it reports that the model is ready. You still need to configure the task model separately. That can be a local model served through Ollama, or a compatible remote model service with its own billing. Once both models connect, start a voice session and allow microphone access.",
+      "heading": "How to try the local voice model"
+    },
+    {
+      "text": "CPM-o Desktop has profiles for six local command-line agents, including Claude Code, Codex, Grok and OpenCode. Set up and authenticate the coding tool according to its own instructions, then enable the profile under Tasks and tools. Select a workspace and review its permissions. The app sends work to that tool and displays the resulting changes. Claude Code and Codex also have alternative native connection modes. The desktop app does not supply free access to paid coding models and does not remove the usage restrictions of existing subscriptions. For a first test, work on a disposable copy of a small project, ask for a simple edit and then interrupt with a different instruction.",
+      "heading": "Use the coding tools you already have"
+    },
+    {
+      "text": "The December 30 update also introduces LivePilot for macOS. You can give voice instructions while a background agent navigates an application, then correct those instructions as it works. It requires Accessibility access; enabling screenshots additionally requires screen recording permission on macOS 14 or later. The selected instruction model can receive screen content, so a remote endpoint is not a private local session. The app's guide also warns that local voice deployment handles one session at a time and may run slower when calling tools. Keep sensitive windows closed for early experiments. Local voice processing and local task processing are separate choices, and neither guarantees that an external coding tool keeps your data on your machine.",
+      "heading": "Desktop control is a separate permission"
+    }
+  ],
+  "kind": "story",
+  "lede": "OpenBMB released CPM-o Desktop 0.2.75 on December 30, adding a guided local setup for MiniCPM-o 5.5 on Apple Silicon Macs and voice-controlled desktop actions. You can speak to the assistant, interrupt it and redirect a coding task while the work continues in the background.",
+  "slug": "cpm-o-desktop-minicpm-55-local-voice-agent-mac",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Individuals and teams on compatible Mac or Linux computers; Windows is experimental."
+    },
+    {
+      "label": "Price",
+      "value": "Free Apache-2.0 app and model; external model or coding service costs are separate."
+    },
+    {
+      "label": "Local Mac recommendation",
+      "value": "32 GB unified memory"
+    },
+    {
+      "label": "Model download",
+      "value": "About 23 GiB; allow 50 GiB for initial preparation."
+    },
+    {
+      "label": "Version",
+      "value": "0.2.75"
+    }
+  ],
+  "title": "CPM-o Desktop adds one-click local voice agents on Apple Silicon Macs",
+  "topic": "agents",
+  "claims": [
+    {
+      "text": "OpenBMB published CPM-o Desktop version 0.2.75 on December 30.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The December 30 project announcement adds local MiniCPM-o 5.5 deployment and LivePilot on macOS.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The local deployment recommends 32 GB unified memory, about 23 GiB of downloads and 50 GiB of initial free space.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The task model still requires a separate configuration; Ollama is a supported local preset.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "Six coding-agent profiles are documented, and their available models depend on the external tool and account.",
+      "source": 4,
+      "status": "confirmed"
+    },
+    {
+      "text": "LivePilot requires macOS Accessibility access and can send selected screen content to the configured instruction model.",
+      "source": 5,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Talk to a coding agent while it works.",
+    "long": "A coding task does not have to end the conversation. CPM-o Desktop connects live voice and background work, so you can interrupt a reply or change a task while another agent works. The December 30 release adds a local MiniCPM-o 5.5 setup for Apple Silicon Macs. The recommended memory is 32 GB, with about 23 GiB of model downloads and a separate task model required. The app is free; any external model costs and existing coding subscriptions remain separate.",
+    "take": "For a first trial, we favor an isolated workspace and a local voice endpoint. Check the task model costs and test interruptions before allowing access to important files.",
+    "short": "CPM-o Desktop adds local MiniCPM-o 5.5 voice setup on Apple Silicon Macs. The free app lets you redirect background coding tasks by speaking.",
+    "hashtags": [
+      "MiniCPM",
+      "CPMoDesktop",
+      "LocalModels",
+      "VoiceAgents"
+    ],
+    "keyFacts": [
+      "32 GB unified memory recommended",
+      "About 23 GiB of model downloads",
+      "Version 0.2.75 released December 30",
+      "Free open-source desktop app"
+    ],
+    "priority": 4,
+    "voiceover": "Talk to a coding agent while it works. CPM-o Desktop now offers local voice model setup on Apple Silicon Macs, with thirty-two gigabytes of memory recommended, and connects to existing coding tools."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop/releases/tag/v0.2.75",
+      "date": "2026-12-30",
+      "title": "CPM-o Desktop 0.2.75 release",
+      "publisher": "OpenBMB"
+    },
+    {
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop",
+      "date": "2026-12-30",
+      "title": "CPM-o Desktop announcement and project",
+      "publisher": "OpenBMB"
+    },
+    {
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop/blob/main/docs/local-o55.md",
+      "date": "2026-12-30",
+      "title": "Local MiniCPM-o 5.5 deployment guide",
+      "publisher": "OpenBMB"
+    },
+    {
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop/blob/main/docs/user-guide.md",
+      "date": "2026-12-30",
+      "title": "Desktop user guide and model setup",
+      "publisher": "OpenBMB"
+    },
+    {
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop/blob/main/docs/sub-agents.md",
+      "date": "2026-12-30",
+      "title": "Local coding agent integrations",
+      "publisher": "OpenBMB"
+    },
+    {
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop/blob/main/docs/livepilot-cua.md",
+      "date": "2026-12-30",
+      "title": "LivePilot desktop control guide",
+      "publisher": "OpenBMB"
+    },
+    {
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "date": "2026-12-29",
+      "title": "MiniCPM-o 5.5 model weights announcement",
+      "publisher": "OpenBMB"
+    }
+  ],
+  "eventDate": "2026-12-30",
+  "titleAccent": "one-click local voice agents",
+  "buildersNote": "Start with a single voice session and an isolated workspace. Choose local endpoints if avoiding inference fees is your goal, then measure response time, memory usage and interruption behavior before connecting important projects. The free download has no stated expiry.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-30T11:18:08Z"
+}
