@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-31T11:20:19Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-31T15:21:00Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: FreeVideo adds 8 speed options for local AI video on Windows and Linux
-- Address: https://news.s3dat.com/stories/freevideo-eight-speed-options-local-minimax-h3
+- Piece: Raptra adds spreadsheet replay without AI fees and a reader for 1,000 files
+- Address: https://news.s3dat.com/stories/raptra-spreadsheet-replay-batch-file-reading
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-31T15:21:00Z | published | Raptra adds spreadsheet replay without AI fees and a reader for 1,000 files |
 | 2026-12-31T11:20:19Z | published | FreeVideo adds 8 speed options for local AI video on Windows and Linux |
 | 2026-12-31T06:20:03Z | published | TinyDictate adds live offline dictation in a free 38 MB Mac download |
 | 2026-12-30T15:20:17Z | published | Qwen-Image-3.5 launches with 10 reference images and 1.2-cent generation |
@@ -27,4 +28,3 @@ Updated 2026-12-31T11:20:19Z. Pieces are written in our office and published by 
 | 2026-12-27T07:20:12Z | published | GitHub adds 6 secret detectors including Anthropic OAuth and Baseten keys |
 | 2026-12-27T06:19:38Z | published | Render offers $15 in cloud credits for apps and AI agents until 2 January |
 | 2026-12-26T15:19:53Z | published | ZCode offers 100 million free GLM-5.4 tokens in its Christmas giveaway |
-| 2026-12-26T11:26:36Z | published | ZenMux offers up to $500 back in AI credits through 7 January |
