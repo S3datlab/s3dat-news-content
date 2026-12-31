@@ -1,0 +1,139 @@
+{
+  "dek": "Raptra can copy spreadsheet entries into a form without a model, while turning a folder of receipts into a spreadsheet can incur charges.",
+  "body": [
+    {
+      "text": "Suppose a club has a spreadsheet of new members and a desktop application that accepts one person at a time. The names change with each row, but the boxes and the order you fill them in stay the same. That's the sort of job Raptra's new replay tool can take over.\n\nIf the app already imports a spreadsheet, use that first. A built-in importer can save you the trouble of teaching anything where to click. Raptra earns its place when the only way in is through the same form you've filled out a hundred times.\n\nThe difference from asking a chatbot to handle the list is who decides what happens next. You supply the exact sequence. Raptra says it matches the values you entered to the corresponding columns and repeats the steps locally. It won't decide which membership type someone qualifies for.",
+      "heading": "When the form has no import button"
+    },
+    {
+      "text": "Open the 1.4.0 release on GitHub and look under Assets. The Windows installer is RaptraSetup.exe. The Mac preview has separate downloads for Apple silicon and Intel machines. The Windows download is unsigned and Apple hasn't notarized the Mac preview. Check the file against the published checksum before considering access to your screen or keyboard. A match identifies the download, not whether the software is safe.\n\nOn Windows, make a small spreadsheet called Contacts with three fictional people. Give each a different name and town so you can spot a mix-up. Use a disposable copy of the form. Hold Ctrl, Shift and Space to speak a command and release the keys when you finish. Say “watch me,” enter the first person's details and say “done.”\n\nRead the steps Raptra shows you. If it picked the right fields, say “do that for every row in Contacts.” Check the row count and actions before confirming. Then compare all three records with your sheet, including the one you entered yourself.",
+      "heading": "A three-row test before the real list"
+    },
+    {
+      "text": "The handbook says Raptra pauses on a row it can't complete. You can continue, skip that row or end the run. It also flags actions it can't repeat, including dragging. Leave those out of the first exercise.\n\nKeep the test away from real mailing lists. The initial confirmation can cover a sequence that sends or deletes something, so don't count on another prompt at each row. The developer says the release hasn't had prolonged testing in everyday applications. A short trial with throwaway records tells you more about your own form than a large batch limit does.",
+      "heading": "Where replay stops"
+    },
+    {
+      "text": "Now imagine the club's expenses arrived as separate PDF receipts. The dates and amounts sit in different places on each page. That calls for interpretation, and Raptra's new batch reader uses a model to do it.\n\nYou can ask it to put the merchant, date and total from each receipt into an Excel table. Before it starts, Raptra says it shows the file count and who will read them. Check that destination before sharing anything confidential.\n\nA folder of 100 short documents means at least 101 model calls under the project's accounting: one per file and another for the answer. Long files can take more. The price depends on the service you connect with your own key. Running a model locally through Ollama avoids that provider bill, but it handles files one at a time. A hosted provider may handle up to 32 at once.\n\nCompare several totals with the original receipts and check the list of unreadable files before using the spreadsheet. A neat column of figures can still contain a misread decimal point.",
+      "heading": "Reading invoices has a different bill"
+    }
+  ],
+  "kind": "story",
+  "lede": "Raptra released version 1.4.0 of its free desktop assistant on 31 December, adding a way to teach it a repetitive task by doing it once. It can then enter the remaining rows of an Excel or CSV file without calling an AI model. A separate tool can read up to 1,000 documents and images in a batch.",
+  "slug": "raptra-spreadsheet-replay-batch-file-reading",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "64-bit Windows 10 (version 2004) or 11, plus a preview for macOS 14 and newer"
+    },
+    {
+      "label": "Price",
+      "value": "Free app and row replay. Document reading needs a model, with separate charges for paid services."
+    },
+    {
+      "label": "Batch size",
+      "value": "Up to 1,000 files per job, with up to 32 processed at once depending on the provider"
+    },
+    {
+      "label": "Stop command",
+      "value": "Press Escape twice to stop the task"
+    }
+  ],
+  "title": "Raptra adds spreadsheet replay without AI fees and a reader for 1,000 files",
+  "topic": "agents",
+  "claims": [
+    {
+      "text": "Raptra 1.4.0 adds local replay of demonstrated steps across Excel and CSV rows without a model call.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The batch reader accepts up to 1,000 files. A local model reads one at a time, while some providers can process up to 32 in parallel.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Each file takes at least one model call, followed by another for the combined answer.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Raptra is free and open source. Hosted model usage is billed separately by the provider.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The release includes a Windows installer and separate Mac archives for Intel and Apple silicon.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "The Mac preview requires macOS 14 or newer and has not been notarized by Apple.",
+      "source": 4,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "One sample row can teach a computer the rest.",
+    "long": "A customer list in a spreadsheet is easy to move until the destination app makes you enter each record by hand. Raptra 1.4.0 can watch one example, match the fields to columns and replay the sequence on your computer. Start with three dummy rows. Its separate reader accepts up to 1,000 files and uses at least one model call per file, plus another for the answer. Check who will receive those files before you confirm.",
+    "take": "For a form with no import button, we see more value in the free replay tool than in the headline file limit. Test three rows before trusting a full list.",
+    "short": "Show Raptra how to fill one form and it can repeat the steps across an Excel or CSV file without an AI bill. Reading a folder of invoices uses a model instead.",
+    "hashtags": [
+      "Raptra",
+      "DesktopAutomation",
+      "Excel",
+      "DocumentProcessing"
+    ],
+    "keyFacts": [
+      "1 example teaches the steps",
+      "Excel and CSV replay needs no model",
+      "Up to 1,000 files per reading job",
+      "Up to 32 in parallel with a suitable provider"
+    ],
+    "priority": 4,
+    "voiceover": "One sample row can teach a computer the rest. Raptra now repeats form entries from a spreadsheet without model fees. Its separate document reader can cost money."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/mahasufwazeed/raptra/releases/tag/v1.4.0",
+      "date": "2026-12-31",
+      "title": "Raptra 1.4.0 release notes",
+      "publisher": "Raptra"
+    },
+    {
+      "url": "https://github.com/mahasufwazeed/raptra/blob/v1.4.0/docs/orders.md",
+      "date": "2026-12-31",
+      "title": "Raptra handbook: teaching a task and reading a batch",
+      "publisher": "Raptra"
+    },
+    {
+      "url": "https://github.com/mahasufwazeed/raptra/blob/v1.4.0/README.md",
+      "date": "2026-12-31",
+      "title": "Desktop requirements, model choices and costs",
+      "publisher": "Raptra"
+    },
+    {
+      "url": "https://github.com/mahasufwazeed/raptra/releases/expanded_assets/v1.4.0",
+      "date": "2026-12-31",
+      "title": "Version 1.4.0 downloads and checksums",
+      "publisher": "Raptra"
+    },
+    {
+      "url": "https://github.com/mahasufwazeed/raptra/blob/v1.4.0/docs/mac.md",
+      "date": "2026-12-31",
+      "title": "Mac preview requirements and permissions",
+      "publisher": "Raptra"
+    }
+  ],
+  "eventDate": "2026-12-31",
+  "titleAccent": "1,000 files",
+  "buildersNote": "Start with a copy of a form and three sample rows in Raptra 1.4.0. Keep the folder reader for jobs where the information still needs to be extracted, and check the model destination before approving a batch.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-31T15:17:56Z"
+}
