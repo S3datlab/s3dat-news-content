@@ -1,0 +1,143 @@
+{
+  "dek": "Mac users can watch a sentence take shape as they speak, with three languages in the default model and an important security warning before installation.",
+  "body": [
+    {
+      "text": "Imagine dictating a reply to a client and watching the wrong product name appear halfway through the first line. You might be tempted to reach for the keyboard. Give it a moment. TinyASR, the speech engine inside TinyDictate, can revise the current sentence as it hears more of it.\n\nThat changes the rhythm of writing a long message. You can see whether the app is keeping up without stopping after every few words to paste a fresh block of text. The moving waveform means the app is still working, even after you take your finger off the key. Wait for it to disappear before making edits.",
+      "heading": "You can spot a mistake before you finish speaking"
+    },
+    {
+      "text": "GitHub lists a 38 MB disk image with the speech model included. The software runs on Macs with an M1 chip or newer and needs at least macOS 15. Intel Macs miss out. The developer distributes it directly through GitHub without a subscription or account. The download page lists no country restrictions.\n\nThe standard model covers English, Russian and Ukrainian. Someone writing in Turkish, for example, should not count on Turkish live typing from this download. The project supports building other language packs into the app, which is a different proposition from clicking a language in a menu.\n\nOn macOS 26 or later, TinyDictate also lets you select Apple Speech for a supported language. That option inserts the whole passage when you release the key. Only TinyASR streams words into the document.",
+      "heading": "Three languages come with the download"
+    },
+    {
+      "text": "The release notes flag a catch. The developer used an ad hoc signature for this build and Apple has not notarized it. That means macOS cannot verify it has passed Apple’s usual malware checks for downloaded apps. If you cannot establish that you trust the software, leave it unopened.\n\nApple already includes Dictation on the Mac. Under System Settings, open Keyboard and look for Dictation. Once it is enabled, the text below it tells you whether the Mac processes general dictation locally. Start there if all you need is hands-free typing.\n\nIf you decide to try TinyDictate, get the disk image from the developer’s release page. Drag the app into Applications and open it from there. It lives in the menu bar. The setup guide asks for microphone access and permission to detect the shortcut and insert text. On macOS 15 through 26, that second permission falls under Accessibility.",
+      "heading": "Check the permissions before installing"
+    },
+    {
+      "text": "Start in the practice field with a sentence that contains a tricky name. Practice skips clipboard use and vocabulary learning. In a regular document, you can add a spelling immediately under Personal Vocabulary. The optional learning feature is on by default and can use repeated corrections in supported English text fields to suggest spellings later.\n\nFor a useful comparison, dictate the same sentence twice in a blank note. On the second pass, switch off Stream While Speaking in Settings. This brings back a single paste at the end and can help if your editor leaves stray characters around accents or emoji.\n\nKeep the cursor in one place during the test. Changing apps stops live typing, and cancellation can leave words behind if TinyDictate cannot verify exactly what it inserted.",
+      "heading": "Try a name that usually comes out wrong"
+    }
+  ],
+  "kind": "story",
+  "lede": "TinyDictate’s developer released version 0.3.0 on 30 December, adding live transcription to the free Mac dictation app. Hold the Option key in a text field and the words appear as you speak. Release it and the app makes one last pass over the sentence.",
+  "slug": "tinydictate-live-offline-dictation-mac",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Apple silicon Macs from M1 onward running macOS 15 or later"
+    },
+    {
+      "label": "Price",
+      "value": "Free GitHub download with no account or subscription"
+    },
+    {
+      "label": "Download",
+      "value": "38 MB including the offline speech model"
+    },
+    {
+      "label": "Default languages",
+      "value": "English, Russian and Ukrainian"
+    },
+    {
+      "label": "Installation",
+      "value": "The developer signs the app locally. Apple has not notarized this build."
+    }
+  ],
+  "title": "TinyDictate adds live offline dictation in a free 38 MB Mac download",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "TinyDictate 0.3.0 adds live insertion with TinyASR and a final revision on key release.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "GitHub lists the disk image at 38 MB.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The default model covers English, Russian and Ukrainian. Apple Speech uses one paste on macOS 26 or later.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The developer says recognition runs on the Mac without an account or subscription.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The distributed disk image contains an ad hoc signed app without Apple notarization.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Apple explains where to check on-device processing for general Dictation.",
+      "source": 4,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Your sentence can change while you speak.",
+    "long": "Hold Option and watch the words appear in your document. TinyDictate can revise the sentence as you talk and takes one more look when you let go. The free Mac download includes English, Russian and Ukrainian. It needs Apple silicon and macOS 15 or later. Before installing, consider the permissions and the lack of Apple notarization. Built-in Mac Dictation is a useful first comparison.",
+    "take": "For occasional notes, we prefer the built-in option first. Live corrections and a personal vocabulary are the reasons to consider another app.",
+    "short": "TinyDictate 0.3.0 brings offline live typing to Apple silicon Macs in a free 38 MB download. The default model covers three languages. The app lacks Apple notarization.",
+    "hashtags": [
+      "TinyDictate",
+      "TinyASR",
+      "MacApps",
+      "SpeechRecognition"
+    ],
+    "keyFacts": [
+      "38 MB download with the model included",
+      "Apple silicon and macOS 15 or newer",
+      "3 languages in the standard model",
+      "No Apple notarization"
+    ],
+    "priority": 3,
+    "voiceover": "Your sentence can change while you speak. TinyDictate now types live on Apple silicon Macs and makes a final correction when you release the Option key. Apple has not notarized the app."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/caliperdynamics/TinyDictate/releases/tag/v0.3.0",
+      "date": "2026-12-30",
+      "title": "TinyDictate 0.3.0 live dictation release notes",
+      "publisher": "caliperdynamics"
+    },
+    {
+      "url": "https://github.com/caliperdynamics/TinyDictate/releases/expanded_assets/v0.3.0",
+      "date": "2026-12-30",
+      "title": "Download files and sizes for version 0.3.0",
+      "publisher": "caliperdynamics on GitHub"
+    },
+    {
+      "url": "https://github.com/caliperdynamics/TinyDictate/blob/v0.3.0/README.md",
+      "date": "2026-12-30",
+      "title": "TinyDictate 0.3.0 installation, models and vocabulary guide",
+      "publisher": "caliperdynamics"
+    },
+    {
+      "url": "https://support.apple.com/en-us/102445",
+      "date": "2026-05-27",
+      "title": "Safely open apps on your Mac",
+      "publisher": "Apple"
+    },
+    {
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mh40584/mac",
+      "date": "2026-12-31",
+      "title": "Dictate messages and documents on Mac",
+      "publisher": "Apple"
+    }
+  ],
+  "eventDate": "2026-12-30",
+  "titleAccent": "live offline dictation",
+  "buildersNote": "Open the 0.3.0 release notes before downloading. Compare a short, non-sensitive draft with the Mac’s built-in Dictation, then check the final spelling before sending either version.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-31T06:17:30Z"
+}
