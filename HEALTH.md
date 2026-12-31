@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2026-12-30T15:20:17Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2026-12-31T06:20:03Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Qwen-Image-3.5 launches with 10 reference images and 1.2-cent generation
-- Address: https://news.s3dat.com/stories/qwen-image-35-ten-reference-images-one-cent
+- Piece: TinyDictate adds live offline dictation in a free 38 MB Mac download
+- Address: https://news.s3dat.com/stories/tinydictate-live-offline-dictation-mac
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2026-12-31T06:20:03Z | published | TinyDictate adds live offline dictation in a free 38 MB Mac download |
 | 2026-12-30T15:20:17Z | published | Qwen-Image-3.5 launches with 10 reference images and 1.2-cent generation |
 | 2026-12-30T11:20:11Z | published | CPM-o Desktop adds one-click local voice agents on Apple Silicon Macs |
 | 2026-12-30T06:20:23Z | published | Higgsfield opens a $500,000 animation contest with free entry |
@@ -27,4 +28,3 @@ Updated 2026-12-30T15:20:17Z. Pieces are written in our office and published by 
 | 2026-12-26T15:19:53Z | published | ZCode offers 100 million free GLM-5.4 tokens in its Christmas giveaway |
 | 2026-12-26T11:26:36Z | published | ZenMux offers up to $500 back in AI credits through 7 January |
 | 2026-12-26T11:20:45Z | published | OpenAI schedules a second Codex holiday usage reset for 26 December |
-| 2026-12-26T06:04:47Z | published | Manus offers 25% more credits on eligible holiday purchases and upgrades |
