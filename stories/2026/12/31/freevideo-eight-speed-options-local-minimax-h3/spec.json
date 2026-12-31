@@ -1,0 +1,42 @@
+{
+  "engine": 2,
+  "template": "portrait",
+  "headline": [
+    "FREEVIDEO ADDS",
+    "8 SPEED OPTIONS",
+    "ON WINDOWS AND LINUX"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "FreeVideo",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 334165,
+  "sources": {
+    "logo-1.png": "https://github.com/fluidicon.png",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "8",
+    "label": "acceleration methods"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}

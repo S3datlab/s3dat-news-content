@@ -1,0 +1,149 @@
+{
+  "dek": "Creators can save separate settings for a rough cut and a final render, with hardware and licensing limits to check before downloading MiniMax H3.",
+  "body": [
+    {
+      "text": "Suppose you want a close-up of a watch turning under a studio light. The first thing to check is whether the reflection moves across the dial in the right direction. You might try three camera angles before you care about the lettering on the watch face.\n\nFreeVideo already let you turn a description or reference image into a clip with sound. The change is how much control you have over the time your computer spends on each attempt. The new Speed panel lets you choose a processing method and adjust how many steps the model takes to make a clip.\n\nSave that combination under a name you recognize. You can select it when making a clip, arranging shots on the canvas or editing the sequence. On Windows, that selection took effect in version 0.8.1 on 31 December; before that, a video could still be made with the recommended method, and saved levels might not be selectable. If you prefer the look of an earlier take, open its details and choose Reuse settings to bring back its method and step count.",
+      "heading": "Save the settings behind a good take"
+    },
+    {
+      "text": "You can download the studio for free and use your own hardware without buying video credits. FreeVideo publishes its application code under Apache 2.0. The MiniMax H3 video model comes with a separate agreement that excludes the United States, the United Kingdom, the European Union and South Korea. MiniMax directs people in those locations to contact it about a separate license.\n\nTürkiye is outside that exclusion list. Other terms still apply, including restrictions on how the model can be used. A studio offering a generation service to clients should read the commercial and service provisions before building a product around it.\n\nFor Windows and Linux, the project specifies NVIDIA graphics from the RTX 30 series onward. The team says some setups can run H3 with 8 GB of video memory and 16 GB of system memory. An older RTX 2070 with 8 GB does not meet the listed generation requirement.",
+      "heading": "Check the license before the graphics card"
+    },
+    {
+      "text": "On the GitHub release page, pick the 129 MB Windows installer or the 152 MB Linux AppImage. On Windows, choose an installation folder and select Automatic install. The launcher opens the workspace in your browser, even though your own computer processes the video.\n\nThe first generation prompts you to download the model. If you already have the files, open Models and choose Use existing models. The team says upgrading to this release does not require downloading the whole model again. Switching methods can still pull in additional files.\n\nOpen Speed in the launcher or in the browser workspace settings. Try one short shot with the default settings first. Change one setting, keep the prompt and resolution fixed, then compare elapsed time and motion before saving a preset.",
+      "heading": "The installer is only the first download"
+    },
+    {
+      "text": "A community result from version 0.4.0 gives a sense of the wait. An RTX 3060 with 12 GB of video memory and 32 GB of system memory took 755 seconds for a ten-second clip at 960 by 544 pixels on the Light setting. That is nearly thirteen minutes on an older build, not a benchmark for this update.\n\nThe experimental Mac edition requires Apple silicon and macOS 14 or later. The project warns that Apple has not notarized this build. Its guide reports about 22 minutes for the same duration and resolution on an M5 with 24 GB of memory. The team says older chips take longer. The release notes reserve the new speed controls for Windows and Linux.",
+      "heading": "Eight options do not mean eight times faster"
+    }
+  ],
+  "kind": "story",
+  "lede": "The FreeVideo team released version 0.8.0 on 30 December, giving Windows and Linux users eight ways to speed up local AI video generation. You can now save a setup for quick drafts and reuse a different one for finished shots.",
+  "slug": "freevideo-eight-speed-options-local-minimax-h3",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "New speed controls: Windows 10 or 11 and x86-64 Linux with supported NVIDIA graphics"
+    },
+    {
+      "label": "Price",
+      "value": "Free desktop download. Local renders use your own hardware, storage and electricity."
+    },
+    {
+      "label": "Graphics card",
+      "value": "The project lists the GeForce RTX 30 series or newer for Windows and Linux."
+    },
+    {
+      "label": "Model license",
+      "value": "The MiniMax H3 community license excludes the US, UK, EU and South Korea."
+    },
+    {
+      "label": "Mac version",
+      "value": "Experimental on Apple silicon with macOS 14 or later. The new Speed panel is for Windows and Linux."
+    }
+  ],
+  "title": "FreeVideo adds 8 speed options for local AI video on Windows and Linux",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Version 0.8.0 offers eight acceleration methods and custom levels on Windows and Linux. On Windows, version 0.8.1, released on 31 December, made the chosen speed method apply to generation and allowed saved levels to be selected.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The project lists NVIDIA RTX 30 series cards or newer for Windows and Linux.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The MiniMax H3 community agreement excludes the US, UK, EU and South Korea.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The Windows installer is 129 MB and the Linux AppImage is 152 MB.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "A community entry records 755 seconds for a ten-second 960 by 544 clip on an RTX 3060 with version 0.4.0.",
+      "source": 4,
+      "status": "confirmed"
+    },
+    {
+      "text": "The team reports about 22 minutes for a ten-second 960 by 544 clip on a 24 GB M5 Mac.",
+      "source": 5,
+      "status": "claimed"
+    }
+  ],
+  "social": {
+    "hook": "A rough cut can have its own speed setting.",
+    "long": "Start with one short shot and time the render. FreeVideo now saves custom speed settings that you can reuse across its creator, canvas and editor. On Windows, choosing those saved settings works from version 0.8.1. The new controls are for Windows and Linux. The team lists RTX 30 series graphics or newer, and the MiniMax H3 community license excludes the US, UK, EU and South Korea.",
+    "take": "For a small studio, we see more value in reproducing the settings behind a good take than in counting the available speed options.",
+    "short": "FreeVideo adds 8 ways to tune local video generation on Windows and Linux. Check both your NVIDIA card and the MiniMax H3 license before downloading.",
+    "hashtags": [
+      "FreeVideo",
+      "MiniMaxH3",
+      "VideoEditing",
+      "LocalVideo"
+    ],
+    "keyFacts": [
+      "8 acceleration methods",
+      "RTX 30 series or newer on Windows and Linux",
+      "129 MB Windows installer, model downloaded separately",
+      "Separate territory limits for MiniMax H3"
+    ],
+    "priority": 3,
+    "voiceover": "A rough cut can have its own speed setting. FreeVideo now lets Windows and Linux users choose from eight processing methods and save different settings for drafts and final shots."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/FlashML-org/FreeVideo/releases/tag/v0.8.0",
+      "date": "2026-12-30",
+      "title": "FreeVideo v0.8.0 release notes",
+      "publisher": "FlashML"
+    },
+    {
+      "url": "https://github.com/FlashML-org/FreeVideo",
+      "date": "2026-12-31",
+      "title": "FreeVideo hardware, setup and license guide",
+      "publisher": "FlashML"
+    },
+    {
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+      "date": "2026-08-02",
+      "title": "MiniMax H3 Community License Agreement",
+      "publisher": "MiniMax"
+    },
+    {
+      "url": "https://github.com/FlashML-org/FreeVideo/releases/expanded_assets/v0.8.0",
+      "date": "2026-12-30",
+      "title": "FreeVideo v0.8.0 download files",
+      "publisher": "FlashML"
+    },
+    {
+      "url": "https://github.com/FlashML-org/FreeVideo/blob/main/docs/community-results.md",
+      "date": "2026-12-31",
+      "title": "Community results by GPU and software version",
+      "publisher": "FreeVideo"
+    },
+    {
+      "url": "https://github.com/FlashML-org/FreeVideo/blob/main/docs/Mac.md",
+      "date": "2026-12-31",
+      "title": "Experimental Mac edition and generation times",
+      "publisher": "FreeVideo"
+    }
+  ],
+  "eventDate": "2026-12-30",
+  "titleAccent": "8 speed options",
+  "buildersNote": "Check the MiniMax H3 license and your GPU model first. If both fit, use the free release to time a single draft before scheduling a batch of client work.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2026-12-31T11:18:16Z"
+}
