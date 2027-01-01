@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2027-01-01T06:05:30Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2027-01-01T11:20:19Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: Phosphene turns one photo into a 3D film set on Mac for $19 a month
-- Address: https://news.s3dat.com/stories/phosphene-3d-director-one-photo-film-set-mac
+- Piece: PixAI offers 50% off annual plans and one free New Year image a day
+- Address: https://news.s3dat.com/stories/pixai-new-year-annual-plans-free-daily-image
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2027-01-01T11:20:19Z | published | PixAI offers 50% off annual plans and one free New Year image a day |
 | 2027-01-01T06:05:30Z | published | Phosphene turns one photo into a 3D film set on Mac for $19 a month |
 | 2026-12-31T15:21:00Z | published | Raptra adds spreadsheet replay without AI fees and a reader for 1,000 files |
 | 2026-12-31T11:20:19Z | published | FreeVideo adds 8 speed options for local AI video on Windows and Linux |
@@ -27,4 +28,3 @@ Updated 2027-01-01T06:05:30Z. Pieces are written in our office and published by 
 | 2026-12-27T15:19:23Z | published | Hover adds a stop button for Mac voice control, free through 31 December |
 | 2026-12-27T11:20:34Z | published | Sybil offers free open-model chat and API access until 1 January |
 | 2026-12-27T07:20:12Z | published | GitHub adds 6 secret detectors including Anthropic OAuth and Baseten keys |
-| 2026-12-27T06:19:38Z | published | Render offers $15 in cloud credits for apps and AI agents until 2 January |
