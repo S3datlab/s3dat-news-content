@@ -1,0 +1,142 @@
+{
+  "dek": "The one-time payment covers four AI tools and six TeamUp assistants, but you can try a cloud computer on the free plan before spending anything.",
+  "body": [
+    {
+      "text": "Imagine you spend Friday afternoon opening three suppliers’ websites, copying prices and looking for changes in delivery dates. That is a good first assignment for Omi TeamUp, because you already know how to check the result.\n\nOpen TeamUp on a free account and give one assistant the three public links. Ask it to return the price, shipping date and source for each item, leaving missing details blank. Watch the browser in the conversation and take over if the assistant picks the wrong size or currency.\n\nBuildItOmi extended the cloud computer to free accounts on January 1. The company lists three computer jobs a day on Free, with up to eight minutes for each one. You can see whether the assistant finishes your comparison before you buy a longer plan.",
+      "heading": "Try the job that would earn its keep"
+    },
+    {
+      "text": "A price hidden behind a particular menu can be harder to explain than to find. TeamUp lets you share a browser tab for up to five minutes while you demonstrate the steps. On a phone, you can supply up to 12 screenshots instead.\n\nThe assistant writes a set of instructions for you to correct before it repeats the job. Use a public page for the demonstration and keep customer details out of the pictures. BuildItOmi says the assistant asks for approval before it sends, pays, publishes or deletes anything.",
+      "heading": "Show the steps once"
+    },
+    {
+      "text": "Free includes one AI teammate and five background runs a week. A comparison every weekday could fill that entire weekly allocation, leaving no spare run for another scheduled job. Plus raises those numbers to six teammates and 60 background runs a week.\n\nThose six teammates are software assistants, not six paid accounts for colleagues. Your coding work in Omi CLI, document research in Omi Work, browser tasks in Omi Done and routines in TeamUp all draw on the same allowance.\n\nBoth a five-hour limit and a weekly limit apply. Check the dashboard after a typical job to see how much it used. A spare background run is little help if a long research session has already used up your shared budget.",
+      "heading": "Six assistants still share one allowance"
+    },
+    {
+      "text": "One month of Plus costs $5 in the sale, down from $20. Four months at that discounted rate would equal the $20 annual payment, but the deal does not lock in a $5 monthly renewal. If all you need is one short project, the month saves you $15 today.\n\nThe earlier New Year promotion ended at noon UTC on January 1. The new sale started two hours later and excludes the second plan, passes for friends and bonus Arka API credit. BuildItOmi treats payments as final, with corrections for billing errors.",
+      "heading": "Which price makes sense"
+    },
+    {
+      "text": "Open the January sale page, choose Plus and select one year or one month. Enter the email address for your plan, choose your billing country and check the amount on the payment button. Existing subscribers should sign in and look at their plan page first to see which changes are available.\n\nBuildItOmi lists prices in US dollars. Customers in India can pay in rupees and pay an additional 18% in goods and services tax. Elsewhere, the company calls for a card that supports online payments in US dollars.\n\nFor a new purchase, the activation link appears after payment and arrives by email. The sale page gives buyers until December 31, 2027 to start the plan. When the purchased term ends, the account returns to Free.",
+      "heading": "How to get the January price"
+    }
+  ],
+  "kind": "story",
+  "lede": "BuildItOmi opened its January sale on January 1, cutting a year of Plus from $200 to $20. That buys one person access to four AI tools for the usual price of a single month, with no automatic renewal.",
+  "slug": "builditomi-plus-january-sale-year-teamup-cloud-computer",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Individuals, including existing customers with eligible options on their plan page"
+    },
+    {
+      "label": "Price",
+      "value": "Plus costs $20 for a year or $5 for a month during the sale, before applicable tax."
+    },
+    {
+      "label": "Ends",
+      "value": "7 January 2027 at 12:00 UTC"
+    },
+    {
+      "label": "Start free",
+      "value": "1 TeamUp assistant and 5 background runs a week, no card required"
+    },
+    {
+      "label": "Plus allowance",
+      "value": "6 AI assistants and 60 background runs a week, subject to shared usage limits"
+    }
+  ],
+  "title": "BuildItOmi cuts a year of Plus from $200 to $20 until January 7",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "The January sale runs from 14:00 UTC on January 1 to 12:00 UTC on January 7, 2027, with no automatic renewal.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "Plus is listed at $20 for one year or $5 for one month during the sale.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The four tools share usage limits. TeamUp has five weekly background runs on Free and 60 on Plus.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "BuildItOmi says TeamUp pauses for approval before sending, paying, publishing or deleting.",
+      "source": 3,
+      "status": "claimed"
+    },
+    {
+      "text": "The free cloud computer is listed for three jobs a day, each lasting up to eight minutes.",
+      "source": 4,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "A year now costs what a month usually does.",
+    "long": "Give an assistant eight minutes to compare prices on three supplier pages. You can do that on Omi TeamUp without a card. Free gives you one AI teammate and five background runs a week. BuildItOmi’s January sale raises that to six teammates and sixty weekly background runs on Plus for $20 a year or $5 for one month. The four tools share usage limits. Both deals end January 7 at 12:00 UTC and neither renews automatically.",
+    "take": "Before paying for six assistants, we recommend timing one ordinary job on Free and checking every source it returns.",
+    "short": "BuildItOmi Plus costs $20 for a year until January 7 at 12:00 UTC. Try the free TeamUp computer first. The sale purchase does not renew.",
+    "hashtags": [
+      "BuildItOmi",
+      "OmiTeamUp",
+      "BrowserAgents"
+    ],
+    "keyFacts": [
+      "$20 for one year of Plus",
+      "$5 for a single month",
+      "5 weekly background runs on Free",
+      "60 weekly background runs on Plus",
+      "Sale ends January 7 at 12:00 UTC"
+    ],
+    "priority": 4,
+    "voiceover": "A year now costs what a month usually does. BuildItOmi cut Plus to twenty dollars for a year through January seventh. Try a browser task free before paying."
+  },
+  "sources": [
+    {
+      "url": "https://builditomi.com/legal/terms",
+      "date": "2027-01-01",
+      "title": "Terms of Service: January sale and billing rules",
+      "publisher": "BuildItOmi"
+    },
+    {
+      "url": "https://builditomi.com/sale",
+      "date": "2027-01-01",
+      "title": "January sale prices and activation deadline",
+      "publisher": "BuildItOmi"
+    },
+    {
+      "url": "https://builditomi.com/one-plan",
+      "date": "2027-01-01",
+      "title": "Plan comparison, shared usage limits and refunds",
+      "publisher": "BuildItOmi"
+    },
+    {
+      "url": "https://builditomi.com/news/omi-teamup-own-computer-and-show-it-once",
+      "date": "2026-12-31",
+      "title": "TeamUp cloud computers and demonstrations, updated January 1",
+      "publisher": "BuildItOmi"
+    },
+    {
+      "url": "https://teamup.builditomi.com/",
+      "date": "2027-01-01",
+      "title": "Omi TeamUp: free computer limits and controls",
+      "publisher": "BuildItOmi"
+    }
+  ],
+  "eventDate": "2027-01-01",
+  "titleAccent": "$20",
+  "buildersNote": "Try a familiar browser task in TeamUp first. If you need more weekly runs, choose the term on BuildItOmi’s sale page before 12:00 UTC on January 7, 2027. Keep the activation email if you plan to start later.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2027-01-01T15:16:58Z"
+}

@@ -1,0 +1,37 @@
+{
+  "engine": 2,
+  "template": "cutout",
+  "headline": [
+    "BUILDITOMI PLUS",
+    "$20 FOR A YEAR",
+    "UNTIL JAN 7"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "BuildItOmi",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 259281,
+  "sources": {
+    "logo-1.png": "https://builditomi.com/brand/official/logo-192.png",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated"
+  },
+  "stat": {
+    "value": "90%",
+    "label": "off annual Plus"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    }
+  ]
+}
