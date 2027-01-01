@@ -1,0 +1,42 @@
+{
+  "engine": 2,
+  "template": "portrait",
+  "headline": [
+    "PIXAI CUTS ANNUAL",
+    "PLANS BY 50%",
+    "ONE FREE IMAGE A DAY"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "PixAI",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 313698,
+  "sources": {
+    "logo-1.png": "https://pixai.art/apple-icon-180.png",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "50%",
+    "label": "off eligible annual plans"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "dek": "Starter costs $60 for the year on the web, and existing members can keep their remaining days by renewing the same plan manually before the deadline.",
+  "body": [
+    {
+      "text": "PixAI’s web pricing page lists the discounted Starter plan at $60 for the year, equivalent to $5 a month paid up front. The membership guide lists the regular monthly price at $9.99. Six individual months at that rate cost $59.94, six cents less than the sale price for a year. If you expect to make illustrations for seven months or more, the annual offer starts to save you money at those prices. If you only need artwork for a January launch, a single month costs much less. Compare the total in your own checkout before deciding. PixAI says prices can vary by region and that its mobile stores charge more than the web.",
+      "heading": "The six-month test for Starter"
+    },
+    {
+      "text": "Open the New Year event page and look for One-Click Recipes. Choose a seasonal design, enter a character’s name or describe the scene in a few lines, then generate the picture. You get one free attempt each day with those templates. PixAI offers another 3,000 credits for the first piece you share each day, but sharing is separate from the free attempt. For a small shop trying to make a holiday card, start with a description of a fictional storefront. Check whether the result leaves enough room for your greeting before you spend anything on more variations.",
+      "heading": "Try a scene before buying credits"
+    },
+    {
+      "text": "Suppose your annual Starter membership runs until March and you want another year at the same level. PixAI says a manual renewal adds the extra time after March, so you keep the weeks you already paid for. Switch to a higher annual tier instead and the event rules start a new 365-day cycle immediately. Check the upgrade amount as well as the new expiry date. The web guide says an annual upgrade costs the prorated difference, while moving from monthly to annual billing costs the full annual price. PixAI also rules out switching from annual to monthly billing during the sale.",
+      "heading": "A renewal and an upgrade start on different days"
+    },
+    {
+      "text": "On the web, open Membership Plans & Pricing, select annual billing and compare the amount due for each tier. Starter includes 300,000 credits a month, Plus includes 1 million and Premium includes 2 million. If you already pay through an app, stay on the platform where you subscribed. On iOS, open the membership page inside PixAI. Purchasing directly from the App Store listing does not qualify. The payment must go through before midnight in Japan at the start of January 12. That puts the deadline at 3 p.m. UTC on January 11. Waiting until January 12 in Europe or North America would be too late.",
+      "heading": "Where to find the offer"
+    }
+  ],
+  "kind": "story",
+  "lede": "PixAI announced a New Year sale on December 31 that cuts the price of eligible annual memberships by 50%. You can also make one image a day with its New Year templates without paying. If you already subscribe, letting your plan renew automatically will miss the discount.",
+  "slug": "pixai-new-year-annual-plans-free-daily-image",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "New annual members, eligible upgraders and current annual members who renew manually"
+    },
+    {
+      "label": "Price",
+      "value": "Annual web billing in US dollars: $60 for Starter, $180 for Plus and $300 for Premium"
+    },
+    {
+      "label": "Ends",
+      "value": "12 January 2027 at 00:00 JST, equivalent to 11 January 2027 at 15:00 UTC"
+    },
+    {
+      "label": "Free option",
+      "value": "One New Year Recipe generation per day during the event"
+    },
+    {
+      "label": "Renewal rule",
+      "value": "Automatic renewals do not qualify, even if the charge falls within the sale"
+    }
+  ],
+  "title": "PixAI offers 50% off annual plans and one free New Year image a day",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "PixAI announced 50% off eligible annual purchases, upgrades and manual renewals, excluding automatic renewals.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The promotion closes at 00:00 JST on January 12, 2027, which is 15:00 UTC on January 11.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The web page lists annual US dollar charges of $60 for Starter, $180 for Plus and $300 for Premium.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The regular monthly Starter price in PixAI’s membership guide is $9.99, subject to regional variation.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "PixAI offers one free New Year Recipe generation a day and 3,000 credits for the first share each day.",
+      "source": 3,
+      "status": "confirmed"
+    },
+    {
+      "text": "Renewing the same plan manually adds time, while an upgrade starts a new 365-day period immediately.",
+      "source": 0,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "Automatic renewal skips the discount.",
+    "long": "Six months of PixAI Starter at the regular $9.99 monthly rate cost $59.94. The New Year offer puts a full year at $60 on the web. Existing annual members can renew the same plan manually and keep their remaining time. An upgrade starts a new cycle immediately. For a one-off holiday card, try the free daily New Year Recipe before committing. The offer ends January 11 at 15:00 UTC.",
+    "take": "For a single holiday card, we’d start with the free daily recipe. At the listed US dollar rates, Starter makes more sense annually once you expect to use it for seven months.",
+    "short": "PixAI lists Starter at $60 for a year. Renew manually to get the sale price before 15:00 UTC on January 11. Automatic renewals miss the discount.",
+    "hashtags": [
+      "PixAI",
+      "DigitalArt",
+      "ImageGeneration",
+      "CreatorTools"
+    ],
+    "keyFacts": [
+      "50% off eligible annual purchases",
+      "Starter costs $60 a year on the web",
+      "1 free New Year Recipe generation per day",
+      "Ends January 11 at 15:00 UTC",
+      "Automatic renewals excluded"
+    ],
+    "priority": 4,
+    "voiceover": "Automatic renewal skips the discount. PixAI is offering half off eligible annual plans, including manual renewals. You can also try one New Year image recipe free each day."
+  },
+  "sources": [
+    {
+      "url": "https://blog.pixai.art/en/pixai-new-year-2027-offers/",
+      "date": "2026-12-31",
+      "title": "New Year offers and annual membership rules",
+      "publisher": "PixAI"
+    },
+    {
+      "url": "https://pixai.art/membership/plans",
+      "date": "2027-01-01",
+      "title": "Membership plans and annual billing amounts",
+      "publisher": "PixAI"
+    },
+    {
+      "url": "https://docs.pixai.art/docs/pricing/membership",
+      "date": "2027-01-01",
+      "title": "Membership guide, regular prices and upgrade policies",
+      "publisher": "PixAI"
+    },
+    {
+      "url": "https://blog.pixai.art/en/pixai-new-year-2027-fortune-smiles-on-you/",
+      "date": "2026-12-31",
+      "title": "New Year event and free daily image recipes",
+      "publisher": "PixAI"
+    },
+    {
+      "url": "https://pixai.art/event/new-year-2027",
+      "date": "2027-01-01",
+      "title": "New Year event page",
+      "publisher": "PixAI"
+    }
+  ],
+  "eventDate": "2026-12-31",
+  "titleAccent": "50% off annual plans",
+  "buildersNote": "If you already subscribe, open your membership page and check the renewal date before 15:00 UTC on January 11. Look for a manual renewal at the discounted price. Check the next automatic charge separately because the sale does not carry over.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2027-01-01T11:17:46Z"
+}
