@@ -1,0 +1,42 @@
+{
+  "engine": 2,
+  "template": "collage",
+  "headline": [
+    "PHOSPHENE TURNS",
+    "ONE PHOTO INTO",
+    "A 3D FILM SET"
+  ],
+  "accent": 2,
+  "brands": [
+    {
+      "name": "Phosphene",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 284792,
+  "sources": {
+    "logo-1.png": "https://phosphene.video/brand/mark_180.png?v=de7a53d197",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "$19",
+    "label": "per month for Pro"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}

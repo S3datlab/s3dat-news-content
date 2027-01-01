@@ -1,0 +1,149 @@
+{
+  "dek": "The new 3D Director beta lets Mac users move a camera around a scene, change a character’s gaze and save several shots without rebuilding the room.",
+  "body": [
+    {
+      "text": "Imagine filming an interview in a bakery. Your only reference photo shows the counter and a rack of bread. For the second shot, you want to look over the baker’s shoulder at the customer. Somewhere behind that customer, you need a wall. Phosphene lets you describe it before the software draws the missing parts of the room. You could ask for a blue door with a coat hanging beside it. If the first attempt looks wrong, you can turn to that side and redraw it without losing the counter. That makes the feature useful for planning a fictional scene. For a tour of an actual bakery, take a second photo. The software has no way to establish what was really behind you.",
+      "heading": "The wall behind the photographer"
+    },
+    {
+      "text": "Open About This Mac in the Apple menu and look at the chip and memory. The base app supports Apple silicon starting with the M1, and some free tools run on machines with 8 GB. Phosphene designed this particular beta for Macs with at least 24 GB of memory. A Mac that handles the free image editor may therefore be a poor fit for the stage. The developer lists Pro at $19 a month or $149 a year. Both plans include the same tools and renew until canceled. Start free if you only need to remove an object, split an image into layers or export a Photoshop file. Those jobs don’t require a subscription.",
+      "heading": "Check the Mac before buying Pro"
+    },
+    {
+      "text": "Download the Mac app from Phosphene’s website. Existing Mac installations should update at launch, while Pinokio users can select Update and restart. With Pro active, open Images, select New 3D Stage and choose a picture you own. Pick Only the room for a first pass. Phosphene says the initial build takes a few minutes on the Mac and shows a time estimate as it works. Drag across the picture to inspect the growing scene. For a character, try an original illustration with a clear full-length view against a plain background. The app offers to download LTX-2.5 if it needs that model to turn a person into a 3D figure. Phosphene requires documented consent for the specific use of an identifiable person’s likeness.",
+      "heading": "Build the room before bringing in the cast"
+    },
+    {
+      "text": "With separate image prompts, you might spend several attempts getting the customer to look back at the baker. Here you can aim their eyes at each other, select one character for a close-up and press Flip 180° to frame the other. Try the 35 mm and 85 mm lenses before settling on the framing. Under Capture, choose As staged to keep what you see. Cinema HD redraws the people and can change small details in their hands, according to the guide. Compare the cup in both shots before sending either one to Animate in Video. If you later drop Pro, the project opens as a flat image. Phosphene says it preserves the stage so you can edit it again if you return.",
+      "heading": "Keep an eye on the coffee cup"
+    }
+  ],
+  "kind": "story",
+  "lede": "Phosphene released 3D Director in the Pro edition of its Mac app on December 31. You can start with one photograph of a room, position two characters inside it and film the conversation from both sides. The software invents the parts of the room your camera never saw.",
+  "slug": "phosphene-3d-director-one-photo-film-set-mac",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Phosphene Pro users on Apple silicon Macs, with 24 GB of memory or more needed for 3D Director"
+    },
+    {
+      "label": "Price",
+      "value": "$19 monthly or $149 annually, before any applicable taxes"
+    },
+    {
+      "label": "Free option",
+      "value": "Edit flat images and export PSD files without Pro, but moving the camera requires Pro"
+    },
+    {
+      "label": "Lens choices",
+      "value": "24, 35, 50 and 85 mm"
+    },
+    {
+      "label": "Character setup",
+      "value": "Converting people into 3D characters requires the LTX-2.5 video model"
+    }
+  ],
+  "title": "Phosphene turns one photo into a 3D film set on Mac for $19 a month",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Phosphene released the 3D Director Pro beta with version 5.4.0 on December 31.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "The developer says 3D Director needs 24 GB of memory or more and requires LTX-2.5 for 3D people.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The two recurring Pro plans cost $19 a month or $149 a year.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "Phosphene says the first room build takes a few minutes on the Mac.",
+      "source": 1,
+      "status": "claimed"
+    },
+    {
+      "text": "The guide warns that objects in characters’ hands can change in Cinema HD.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Phosphene requires documented consent to depict identifiable people.",
+      "source": 5,
+      "status": "confirmed"
+    }
+  ],
+  "social": {
+    "hook": "The camera turns around and the software invents a wall.",
+    "long": "Try filming a customer from behind the bakery counter when your only photo faces the shelves. Phosphene’s new 3D Director beta lets you describe the missing wall, position your characters and reverse the camera. It runs on Apple silicon, and the developer says this feature needs at least 24 GB of memory. Pro costs $19 a month or $149 a year. For a real location tour, take another photo instead of letting the software guess.",
+    "take": "For storyboards, we like the freedom to invent a room. For a property listing, we want a photograph of every wall the buyer will see.",
+    "short": "One bakery photo can give you both sides of a conversation. Phosphene’s 3D Director beta fills in the missing wall on your Mac. Pro costs $19 a month.",
+    "hashtags": [
+      "Phosphene",
+      "VirtualProduction",
+      "AppleSilicon",
+      "Storyboarding"
+    ],
+    "keyFacts": [
+      "One photo becomes a 3D stage",
+      "4 lens choices from 24 to 85 mm",
+      "24 GB of memory required",
+      "Pro costs $19 monthly or $149 yearly"
+    ],
+    "priority": 4,
+    "voiceover": "The camera turns around and the software invents a wall. Phosphene’s new Mac beta turns one photo into a film set with four lenses and a subscription starting at nineteen dollars a month."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/mrbizarro/Phosphene/releases/tag/v5.4.0",
+      "date": "2026-12-31",
+      "title": "Phosphene 5.4.0: 3D Director",
+      "publisher": "Phosphene"
+    },
+    {
+      "url": "https://phosphene.video/docs/cinema-stage/",
+      "date": "2027-01-01",
+      "title": "3D Director: building a stage and capturing a shot",
+      "publisher": "Phosphene"
+    },
+    {
+      "url": "https://phosphene.video/pricing/",
+      "date": "2027-01-01",
+      "title": "Pro plans and 3D Director requirements",
+      "publisher": "Phosphene"
+    },
+    {
+      "url": "https://phosphene.video/mac-requirements/",
+      "date": "2027-01-01",
+      "title": "Mac memory and chip requirements",
+      "publisher": "Phosphene"
+    },
+    {
+      "url": "https://phosphene.video/docs/install/",
+      "date": "2027-01-01",
+      "title": "Installing the Mac app or using Pinokio",
+      "publisher": "Phosphene"
+    },
+    {
+      "url": "https://phosphene.video/terms/",
+      "date": "2026-11-18",
+      "title": "Terms of service: content and consent",
+      "publisher": "Phosphene"
+    }
+  ],
+  "eventDate": "2026-12-31",
+  "titleAccent": "3D film set",
+  "buildersNote": "Before committing to an annual plan, try one room and two camera angles on a monthly plan. Save both shots as stills and check the background, eye lines and anything the characters hold before spending time on animation.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2027-01-01T06:02:56Z"
+}
