@@ -1,0 +1,42 @@
+{
+  "engine": 2,
+  "template": "collage",
+  "headline": [
+    "AUDJUST AI CUTS",
+    "ANNUAL LITE TO $84",
+    "THROUGH JANUARY 4"
+  ],
+  "accent": 1,
+  "brands": [
+    {
+      "name": "Audjust AI",
+      "logo": "logo-1.png"
+    }
+  ],
+  "mood": "up",
+  "seed": 331352,
+  "sources": {
+    "logo-1.png": "https://audjust.ai/icons/audjust-favicon-96.png",
+    "hero.webp": "generated",
+    "prop-1.webp": "generated",
+    "prop-2.webp": "generated"
+  },
+  "stat": {
+    "value": "30%",
+    "label": "off the first year"
+  },
+  "cutouts": [
+    {
+      "src": "hero.webp",
+      "role": "hero"
+    },
+    {
+      "src": "prop-1.webp",
+      "role": "prop"
+    },
+    {
+      "src": "prop-2.webp",
+      "role": "prop"
+    }
+  ]
+}
