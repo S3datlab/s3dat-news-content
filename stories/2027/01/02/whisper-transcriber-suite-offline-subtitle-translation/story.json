@@ -1,0 +1,126 @@
+{
+  "dek": "The desktop app can fill gaps in a second language without replacing captions you already wrote, and Windows users can now dictate into other apps.",
+  "body": [
+    {
+      "text": "Imagine a product demo where the team has signed off on the opening pitch and the exact wording of a refund policy. The presenter also spends several minutes walking through settings. You need a second language for all of it, but the last thing you want is a machine rewriting those two approved passages.\n\nThe new version lets you enter those translations first. Telegram’s TinyTranslate model then drafts only the blank rows in the translation column. The software keeps each caption tied to its original time in the video. Compared with pasting a transcript into a chat window, that saves you the job of matching the translated answers back to the right moments on screen.",
+      "heading": "Keep the lines you already got right"
+    },
+    {
+      "text": "Open the project’s GitHub release and pick the download for your computer. The standard Windows installer is 244 MB. The project says its GitHub builds for Windows are unsigned and its Mac app lacks Apple notarization. If your computer blocks the download, check your device policy before installing.\n\nIf you already have captions, go straight to File, choose Translate subtitles and open an SRT or WebVTT file. You can skip speech recognition entirely.\n\nPick the target language, open the editor and type any translations you want to preserve. Choose the source language and make sure the app supports your language pair. Select Translate missing lines and allow the model files to download the first time. The translation itself runs on your computer.\n\nIf all you have is a recording, choose a language and a speech model at startup. Drop the recording into the Transcribe tab and press Transcribe. The project estimates about 500 MB for the Small speech model, with some larger choices approaching 3 GB. That download is separate from the app and the translation model.",
+      "heading": "Start with a subtitle file, even without the video"
+    },
+    {
+      "text": "Play back a passage where the speaker talks quickly. A phrase that takes a second to say in the original language may need a whole sentence in the translation. The editor flags lines that might be too long to read in the time available. It still lets you save them.\n\nCheck names, prices and dates against the recording, then look for gaps before you save. If a row is still blank, the app offers to put the original words in the exported file. Choose that option by accident and your audience may see the language change halfway through a sentence.\n\nSaving creates a separate file. A Spanish translation of an English SRT keeps the same timings, for example, so you can offer both tracks. The export drops styling and position information. If you placed captions above a product label to keep it visible, check that scene in your video editor.",
+      "heading": "A correct translation can still be too long"
+    },
+    {
+      "text": "On Windows, switch on Hold to dictate in the Live tab. Click inside a text box in another program, hold F9 and speak. The app types the result at the cursor. That works offline too, so you can dictate a description for the same video without copying it out of a transcript.\n\nMac users get a different improvement. The developers say the app now uses Apple silicon graphics for transcription. They also say the packaged Apple silicon build has had automated tests only. The Linux download runs on the processor without graphics acceleration. The project lists Ubuntu 22.04 as one compatible example.",
+      "heading": "Windows gets a shortcut that Macs don’t"
+    }
+  ],
+  "kind": "story",
+  "lede": "On January 1, the developers of Whisper Transcriber Suite released version 2.9.0 with offline subtitle translation. You can write the lines that need a human touch, let the app draft the rest and keep the timing of the original recording.",
+  "slug": "whisper-transcriber-suite-offline-subtitle-translation",
+  "facts": [
+    {
+      "label": "Who can use it",
+      "value": "Windows 10 or 11, Apple silicon Macs on macOS 14+, Intel Macs on macOS 12+ and compatible x86-64 Linux PCs"
+    },
+    {
+      "label": "Price",
+      "value": "$0 for the open-source desktop app and local translation, with no account required"
+    },
+    {
+      "label": "Subtitle files",
+      "value": "Open SRT, WebVTT or transcript JSON and save a separate SRT or WebVTT file"
+    },
+    {
+      "label": "Windows dictation",
+      "value": "Hold F9 to put speech into a text field in another app"
+    },
+    {
+      "label": "Mac download",
+      "value": "402 MB for Apple silicon or 310 MB for Intel, before model downloads"
+    }
+  ],
+  "title": "Whisper Transcriber Suite 2.9 translates missing subtitles offline for free",
+  "topic": "apps",
+  "claims": [
+    {
+      "text": "Version 2.9.0 adds offline subtitle translation and Windows dictation with F9.",
+      "source": 0,
+      "status": "confirmed"
+    },
+    {
+      "text": "TinyTranslate fills empty translation rows without overwriting existing entries.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "Subtitle export retains timing and omits styles and positions.",
+      "source": 1,
+      "status": "confirmed"
+    },
+    {
+      "text": "The project offers free local transcription without an account and lists a separate first-use speech model download.",
+      "source": 2,
+      "status": "confirmed"
+    },
+    {
+      "text": "The developers report GPU acceleration on Apple silicon and only automated testing for that build.",
+      "source": 0,
+      "status": "claimed"
+    }
+  ],
+  "social": {
+    "hook": "Your translated captions can keep their timing.",
+    "long": "A client approved the translated product names and the final pitch. The rest of the demo still needs subtitles. With Whisper Transcriber Suite 2.9, you can enter the approved lines, then use TinyTranslate to fill only the blanks on your computer. The free app saves a separate subtitle file with the original timing. Check the fastest lines before you export. The editor warns when a caption might be hard to read, but it still lets you save it.",
+    "take": "We like the option to preserve approved wording. We still recommend watching the busiest scene because the export loses caption placement.",
+    "short": "Write the captions that need exact wording first. Whisper Transcriber Suite 2.9 fills the gaps offline for free and keeps your original timing.",
+    "hashtags": [
+      "WhisperTranscriberSuite",
+      "Subtitles",
+      "VideoEditing",
+      "TinyTranslate"
+    ],
+    "keyFacts": [
+      "Version 2.9 adds offline translation",
+      "$0 for local subtitle drafts",
+      "Windows users can dictate with F9",
+      "Export keeps timing, not styling"
+    ],
+    "priority": 4,
+    "voiceover": "Your translated captions can keep their timing. Whisper Transcriber Suite now drafts missing lines offline for free, leaving your own translations alone. Check the fast dialogue before you export."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/Milomilo777/whisper-transcriber-suite/releases/tag/v2.9.0",
+      "date": "2027-01-01",
+      "title": "Whisper Transcriber Suite 2.9.0 release and downloads",
+      "publisher": "Milomilo777"
+    },
+    {
+      "url": "https://github.com/Milomilo777/whisper-transcriber-suite/blob/v2.9.0/docs/TRANSLATE_SUBTITLES.md",
+      "date": "2027-01-01",
+      "title": "Translate subtitles: draft, review and export in version 2.9.0",
+      "publisher": "Whisper Transcriber Suite"
+    },
+    {
+      "url": "https://github.com/Milomilo777/whisper-transcriber-suite",
+      "date": "2027-01-01",
+      "title": "Desktop app overview, quick start and dictation instructions",
+      "publisher": "Whisper Transcriber Suite"
+    }
+  ],
+  "eventDate": "2027-01-01",
+  "titleAccent": "translates missing subtitles offline",
+  "buildersNote": "Start with a copy of a short SRT. Translate one line yourself, run Translate missing lines, then watch the fastest exchange with the new captions before you process a full episode.",
+  "format": 2,
+  "video": {
+    "width": 1080,
+    "height": 608,
+    "titleInVideo": true
+  },
+  "corrections": [],
+  "publishedAt": "2027-01-02T11:16:53Z"
+}
