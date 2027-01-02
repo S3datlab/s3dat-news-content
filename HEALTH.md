@@ -1,13 +1,14 @@
 # S3DAT News desk: OK
 
-Updated 2027-01-01T15:19:02Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
+Updated 2027-01-02T06:20:45Z. Pieces are written in our office and published by the Oracle server (tools/daily-desk).
 
 - Result: published
-- Piece: BuildItOmi cuts a year of Plus from $200 to $20 until January 7
-- Address: https://news.s3dat.com/stories/builditomi-plus-january-sale-year-teamup-cloud-computer
+- Piece: Audjust AI cuts a year of Lite audio editing to $84 until January 4
+- Address: https://news.s3dat.com/stories/audjust-ai-new-year-lite-audio-editor-annual-discount
 
 | Time (UTC) | Result | Piece |
 | --- | --- | --- |
+| 2027-01-02T06:20:45Z | published | Audjust AI cuts a year of Lite audio editing to $84 until January 4 |
 | 2027-01-01T15:19:02Z | published | BuildItOmi cuts a year of Plus from $200 to $20 until January 7 |
 | 2027-01-01T11:20:19Z | published | PixAI offers 50% off annual plans and one free New Year image a day |
 | 2027-01-01T06:05:30Z | published | Phosphene turns one photo into a 3D film set on Mac for $19 a month |
@@ -27,4 +28,3 @@ Updated 2027-01-01T15:19:02Z. Pieces are written in our office and published by 
 | 2026-12-28T11:21:20Z | published | Lovable offers up to 20 free credits for building a mobile app until 31 December |
 | 2026-12-28T06:20:53Z | published | Perplexity makes two coding models free for paid users through 31 January |
 | 2026-12-27T15:19:23Z | published | Hover adds a stop button for Mac voice control, free through 31 December |
-| 2026-12-27T11:20:34Z | published | Sybil offers free open-model chat and API access until 1 January |
